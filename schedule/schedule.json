@@ -10,7 +10,7 @@
   "officialNoticeSeen": true,
   "telegramMonitor": {
     "channel": "https://t.me/s/poltavaOE",
-    "checkedAt": "2026-12-21T20:41:31.432673+02:00",
+    "checkedAt": "2026-12-21T20:57:50.178783+02:00",
     "available": true,
     "recentPosts": [
       {
@@ -630,14 +630,43 @@
     ]
   },
   "scheduleCorrections": {
-    "checkedAt": "2026-12-21T20:41:31.432673+02:00",
-    "count": 4,
+    "checkedAt": "2026-12-21T20:57:50.178783+02:00",
+    "count": 7,
     "notices": [
+      {
+        "channel": "Головні новини Полтави",
+        "url": "https://t.me/poltava_tg1/25914",
+        "publishedAt": "2026-12-21T18:28:58+00:00",
+        "text": "💡 О 20:28 «Полтаваобленерго» оновили графік відключень на сьогодні. Для черг 1.1, 1.2, 2.1, 2.2, 3.1, 3.2, 6.1, 6.2 — зменшили відключення. Полтава | Підписатися",
+        "kind": "reduced_outages",
+        "affectedQueues": [
+          "1.1",
+          "1.2",
+          "2.1",
+          "2.2",
+          "3.1",
+          "3.2",
+          "6.1",
+          "6.2"
+        ],
+        "hasImage": true,
+        "status": "awaiting_ocr"
+      },
       {
         "channel": "Труха Полтава",
         "url": "https://t.me/truexapoltava/78549",
         "publishedAt": "2026-12-21T18:28:18+00:00",
         "text": "💡 Оновлено графіки відключень на Полтавщині. О 20:28 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+        "kind": "schedule_updated",
+        "affectedQueues": [],
+        "hasImage": true,
+        "status": "awaiting_ocr"
+      },
+      {
+        "channel": "Головні новини Полтави",
+        "url": "https://t.me/poltava_tg1/25913",
+        "publishedAt": "2026-12-21T17:01:57+00:00",
+        "text": "💡 Оновлено графіки відключень на Полтавщині Полтава | Підписатися",
         "kind": "schedule_updated",
         "affectedQueues": [],
         "hasImage": true,
@@ -650,6 +679,24 @@
         "text": "💡 Оновлено графіки відключень на Полтавщині. О 18:51 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
         "kind": "schedule_updated",
         "affectedQueues": [],
+        "hasImage": true,
+        "status": "awaiting_ocr"
+      },
+      {
+        "channel": "Головні новини Полтави",
+        "url": "https://t.me/poltava_tg1/25908",
+        "publishedAt": "2026-12-21T13:05:58+00:00",
+        "text": "💡 О 15:03 «Полтаваобленерго» оновили графіки відключень на сьогодні. Для черги 1.2 — збільшили відключення. Для черг 1.1, 3.2, 5.1, 5.2, 6.1, 6.2 — зменшили. Полтава | Підписатися",
+        "kind": "increased_outages",
+        "affectedQueues": [
+          "1.1",
+          "1.2",
+          "3.2",
+          "5.1",
+          "5.2",
+          "6.1",
+          "6.2"
+        ],
         "hasImage": true,
         "status": "awaiting_ocr"
       },
@@ -676,7 +723,7 @@
     ]
   },
   "emergencyOutageMonitoring": {
-    "checkedAt": "2026-12-21T20:41:31.432673+02:00",
+    "checkedAt": "2026-12-21T20:57:50.178783+02:00",
     "count": 0,
     "notices": []
   },
@@ -684,7 +731,7 @@
     {
       "name": "Полтаваобленерго",
       "channel": "https://t.me/s/poltavaOE",
-      "checkedAt": "2026-12-21T20:41:31.432673+02:00",
+      "checkedAt": "2026-12-21T20:57:50.178783+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -1306,7 +1353,7 @@
     {
       "name": "Труха Полтава",
       "channel": "https://t.me/s/truexapoltava",
-      "checkedAt": "2026-12-21T20:41:31.432673+02:00",
+      "checkedAt": "2026-12-21T20:57:50.178783+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -1654,11 +1701,359 @@
           "relevant": true
         }
       ]
+    },
+    {
+      "name": "Головні новини Полтави",
+      "channel": "https://t.me/s/poltava_tg1",
+      "checkedAt": "2026-12-21T20:57:50.178783+02:00",
+      "available": true,
+      "recentPosts": [
+        {
+          "id": "25895",
+          "url": "https://t.me/poltava_tg1/25895",
+          "text": "❗ У Полтаві створюють загін цивільного захисту на 40 осіб через посилення обстрілів. Його завданням буде оперативне закриття вибитих вікон і дверей після атак, щоб запобігти подальшим руйнуванням та захистити майно мешканців. Лише за 2026 рік у громаді пошкоджено 369 житлових об'єктів. Майже 29,7 млн грн компенсацій за програмою «єВідновлення» отримала 441 людина. Полтава | Підписатися",
+          "date": "2026-12-21T09:33:27+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/nZDv95GPTmUyIrf-m1VnFfte74zXA9f1yXQ4t3A48HUtwV5tcDmNp9Z-eFvuPuwv7k9KiUrFimQyPd4dfQzH6jEnZ918B6pCedxwirNrp5CNHyUCNNC8jj0q-irRFMNpiT9xIczyaX6KNisJs1aeZWcDOW_y7D0isitRHe-slSjYxS_iKS4NJisFL-sVBnx6nUdvSBMaeMG5LKHRZUh_wIa8qXZIhFysgZs9oj431jrPXgrzYi4yynBjhnLHhtURo3AkYvCnVbavpfbOd0J5xl7fSkBzodmAl3IgHQWqPLYyujRBNFVASdsP9Xz7LoyfdKkSanaB4Nm5hG8O-N-LWA.jpg",
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "25896",
+          "url": "https://t.me/poltava_tg1/25896",
+          "text": "🤯 У Полтаві біля РАЦСу прорвало воду: вода витікає просто з-під асфальту, утворюючи струмок Полтава | Підписатися",
+          "date": "2026-12-21T09:49:28+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/AjMuOXhjDRtoARhHOZtj5gWgTlFXVk_S1oR33vd4g1fMbkKMNwFBIunyCmg_iXIhgKQow3xokG3YaYuccPmgBxX9cY9J26ep1EndQYE154urXenG6BJac65ZJkzfXMzrBlPXcL5Iv8mIHtZkABh54xE-KO0KLTC9qicJLzrgd4-x4H12bE-a_kssN9TsVbvbDZkDHkajuY0dJ_6TbDF2pHAox6hThkbQK7wmqB4gdu_4l7KbCTQjFl__3920vvTmTx-4QL3j7I7I6eUhZz6Ed05uhDzKjSEP3C8JF8hL-LVMLGHrdgc3PWPJYgJJR4YaG9KFsJCFuv96pBhbhW2U8g",
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "25897",
+          "url": "https://t.me/poltava_tg1/25897",
+          "text": "❗️ Ворог атакував енергетичну інфраструктуру: є знеструмлення на Полтавщині, – Укренерго Полтава | Підписатися",
+          "date": "2026-12-21T10:14:56+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "25898",
+          "url": "https://t.me/poltava_tg1/25898",
+          "text": "Пошкоджені будинки та понівечені автівки: наслідки обстрілу у Малому Кобелячку на Полтавщині У селі Малий Кобелячок зафіксували наслідки нічного обстрілу. Вибуховою хвилею та уламками пошкоджені житлові будинки, господарська споруда та автомобілі. Полтава | Підписатися",
+          "date": "2026-12-21T10:55:00+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/Ab5U26FLN6Ma4GV3m8Xe_uIfRhGP7fIKKsbMhF5Zsm4ZRCEoBqvJlXhNDj4r-PyHiJGPKo3oM3uwXpsB0ZM9UNcInwYeYUA38w1tUv1-K3zTZRsnZtgSOCKdjSJHl94zdEfNykRqHRP0oFK4LcPofqnd9v9BtTi6DyMr4zuVqcFahpetxiwH4HOfFAuuX7gDhyoCQqEeh_jKtq2jDvGSkvgWVMMRMqxj6VWJW-rTk4LrBRCjDbaTs-DSPfeBCdBMghLbcOgc7YzDNyQlJdVQ26xRhg9Fn8CDFHxZ4xiLEouo0m_AlXSOBRSsUuaB3ySRes4CVMrpmKCbtiF6ld35zA.jpg",
+            "https://cdn4.telesco.pe/file/eTTVWm_bJER0E609cQeryUv4wqBypQKoEJ0iqHC8yOFgP2knZOGLgxMlIxj23nTS6eIx30Gdf4qvZQ-KnzhIoXptXDwzk8thSYiIEPhfyCzxIj_7tTjRU3Nq5YKrszxv9LYlf4I_BO3Sa5VEOdUkPgYcOh9ndXT3OAfFK-9nlXmcVU29dSxEM26Z0EihL8iblbxtgHSgv17K7C7_wHtFDg-vWbcj8fX0mxnJZVGRSxzx40GdhkyW58hhQ4czIKTnHFkrJH4O47a-nw1ogrtl7kdckpKVTdTbuto2CnUggKmetRbEATt1TpIZf7NuTzk4L7vnd55pThgG9wDDnTNCkA.jpg",
+            "https://cdn4.telesco.pe/file/ldBAwmqyvOqZ9I8emD5Y5m3ERvQycyDy8eOv0PV7mrNqRBmfpCDzUF7CXVJ1Ff1VjS8p8zfnVI31VOrH_Puv_38Mag1pKllyqeYvO-dABrgMV4ZbfzAYTg0bRnWxYacTulXgv2bc0MIq6j7CVOKz4i2LG6RwCQ-e8Z-zjnANP4Fe1FL1yPB8i86ZhqEz5uncA5cgyNV3hdgs2j4GSxY1V78bdSFA-fNt6JLyYlblxX6sbg8WpJkShCjPGDum9hM9N3IoQsH_g2erYky-h2lmlUGVjej2ZGorbfqvWwC9fVBoy6aiaOVQ-2_57PVJYJxI-0T21ajyW_m2mT5bff4U7g.jpg",
+            "https://cdn4.telesco.pe/file/XEfSYa1kATeOHP5q338wRaGWBA4cteOk90jcVZJ6LOrXQE4B02I8SvWiwKYDBSdueFKr-L-xu0lGeNEJZSgEG0SRC7760oGFnUSvVa5vLtJjRye1jAKlKJEH8Zo0Gm_aY2w77zqNWKL2MLQ-XNFw2V3qRcu5st6ky4H5l-gVWKdRwZgn_S-w2goPj0DTr-uwU9kBLteSwFS7VGOWR82VQjkyGg7S0eR24JJ0hBhEng9XfFyn9dx2CkkVr7FD2R3Y3V2Dte2in9SrLcVtbdkA9VtsM6MHZoSCKPxXxsr2DxtHLUJRwq1QBKHTzoadgn0K5bd_adGyjSYlCvH-NPnkhA.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "25906",
+          "url": "https://t.me/poltava_tg1/25906",
+          "text": "Оновлення Полтава | Підписатися",
+          "date": "2026-12-21T11:26:26+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/GGmZ7EMfGrU0971w_rTLcgx7qO4_iZkYFG_5g_sRLSFB_vmB7hFTmq7Rcd9jhz-ZsIwF77CZZWzA0KuSNv4WPBF-c050--KLf1iHiJ8zRijkkRRkMSObxH4U5-hJH92Fk4iDH_siniTAMqMm48IJvoB3h50g8proQC2EhZIiwkKD9NR2isZIN_-S96FrZOGE3F01TGV_oDVF04j-hr3lzCKpYmhxaKVyEYJ3BlNICisaXEYbEB92PDs_nfNbPrI_ib8CfIHyJ-U5YpHEGxyqOj-lPWFKs-mU2EBUU2veZEc74ERmCwJNGCdGmQREwzNN3SQzRdxwfiXBYKu-OhMI0g.jpg",
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "25907",
+          "url": "https://t.me/poltava_tg1/25907",
+          "text": "На Полтавщині внаслідок вибуху в приватному будинку загинула жінка У селі Білухівка Полтавського району стався вибух у приватному будинку, після чого спалахнула пожежа. Загинула 79-річна власниця оселі. Попередньо причиною вибуху міг стати витік природного газу. Поліція з'ясовує обставини трагедії. Полтава | Підписатися",
+          "date": "2026-12-21T12:44:57+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/mEFV1JLKbx5kA6VcBCWHjvP5nJmyWMIIVb4iBx0zemEGtHYP1qjDBN9NHGMV8erHv7yhjK5AGiLYXxj-pgrbKEC7pFvssvnSU3Zl8FmYn4-jr6fevMbjX5vwVaoxty_pPZtxYqtXVVU8WE4aEtAh0bUPJMl2LFnG-xC4daF3lAa6R_2WDod30xygI76Fyh0a1BF17Te-CbmDGEh5T2-V5ictP03J9dglpyqBzmuh0oBQbuehHXNOwnUdIvFX74K2BrZZZ3V6smhOOlHHRe7FIbTsmtC8O67EWiAXmkf-StXpcgWYQO-F9fzaNGq2_w94LKn8sK-fl1uWp3eQzeUpZg.jpg",
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "25908",
+          "url": "https://t.me/poltava_tg1/25908",
+          "text": "💡 О 15:03 «Полтаваобленерго» оновили графіки відключень на сьогодні. Для черги 1.2 — збільшили відключення. Для черг 1.1, 3.2, 5.1, 5.2, 6.1, 6.2 — зменшили. Полтава | Підписатися",
+          "date": "2026-12-21T13:05:58+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/g7wj6ph3d34HovWYVePIQjY6mg3o80gf7-k_2aaGHM7xTMpyuMSXL3tk5RfwNs4hPTK-ywUPeNb6lzsXrr39Goi8Sx3iZhlDTkUuSJxgwAhfCMbevuglzGEmERHr4Nd2NdoNGeez50CpMNJgJ4ePA1mDwTRiC4ZFS7_ApjAQuEkumOXZhO7J3TGkvx7hIL0qVjK0Ogf_JmI2JaYh4f9HFv_XyDyS-6kiFTvxbNcJHt5x4jBmtwawMBtJKWpHKaR4BywrUE1AUD-N-nwi7CDC3RZv1lrZ23yhlFJ3WxB6fWkxAxmXCihzWiywlcDmWNbe_x7R3TbbdRnzA4q6vQ76pg.jpg",
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "increased_outages",
+          "affectedQueues": [
+            "1.1",
+            "1.2",
+            "3.2",
+            "5.1",
+            "5.2",
+            "6.1",
+            "6.2"
+          ],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "25909",
+          "url": "https://t.me/poltava_tg1/25909",
+          "text": "🚨 Полтавська область — повітряна тривога Полтава | Підписатися",
+          "date": "2026-12-21T14:19:25+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "25910",
+          "url": "https://t.me/poltava_tg1/25910",
+          "text": "❎ Полтавська область — відбій тривоги Полтава | Підписатися",
+          "date": "2026-12-21T14:41:27+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "25911",
+          "url": "https://t.me/poltava_tg1/25911",
+          "text": "💡 Зменшили тривалість відключень світла на сьогодні Зміни у графіках станом на 16:50: ▪️ 1.2, 2.1, 2.2 – на 1,5 години менше; ▪️ 3.1 – на 1 годину менше; ▪️ 1.1 – на 30 хвилин менше. Полтава | Підписатися",
+          "date": "2026-12-21T14:51:58+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/LZwyR23CgjaBm8oC6ur2KKmleszzNbc-y1PSADRndYs6ZSNq6DBj5v0K9AtLZNhj2IvuZ-8LTCkY-jOhvSAWXTER7FNVlwBRAWwucjGuSMeuGXhZXw1YykCxU2-aS24fZQMGaD_XPtswsvQnZIWDmT8F84r4azq9xpfrLk6BHEP9Lbm3vPbVumwImtjepPzP2zRyW2kzZkn7DgJbOpzxkFaFq5LywIhR2zrX44cgN2gyl6gAPF8LDaidqLMfRvzskw-DwxNOHSmoI6yGyFGU-lHFQ0HJg1Rfi-eVTrue-01Ob-Bg_dRrdyI9wP3AzZ_iUhcGxGfZnao-BhIaBjoqeA.jpg",
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "25912",
+          "url": "https://t.me/poltava_tg1/25912",
+          "text": "⚡ На підключення трьох приватних новобудов «Полтавтрансбуду» до міського водопостачання хочуть виділити 2,2 млн грн із бюджету. Будинки вже заселені, але підключені до старої мережі заводу, через що мешканці платять за воду дорожче. Остаточне рішення щодо фінансування ухвалюватимуть депутати облради на сесії. Полтава | Підписатися",
+          "date": "2026-12-21T15:21:29+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/cm0k7A7Gq1CyPXNZC6WGbI7zC01Y7AcDAQFaLfarCZ65CBxJKM9JAstCx9MXndlBoHVWFpJAOWAv32suixnkN4a4i8aOg5BrDIDcT2JsPoVUDgHSXvbYkExti-h-Zl0cRa416Ftj2ewV9Z7etUKK5Cm64L-9VOU_cXWCgMuR695NtPUgpIJh9HSl7-Yo4uiUN7UYe2XJugMGmWGb0wn6sTXlMihEazGKtlOf1Pq9y_wfUfQ8ReIBR7XQeJRu0GQb24KCONn0l4MUc7FmWJczeW0yJ3w3Z0XmFHMXGOjcDFiRbbtfjRDN30fJBcQeYFcE10BNpIDZa77hcsN0cZUHmw.jpg",
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "25913",
+          "url": "https://t.me/poltava_tg1/25913",
+          "text": "💡 Оновлено графіки відключень на Полтавщині Полтава | Підписатися",
+          "date": "2026-12-21T17:01:57+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/aEF4lslvmCRvaQGpsJ0oAokiDi-QPXwojVPgfa9FHyWEdX8AxvdgRHDwfVUAYcE1YEQQm_Tj2AgEUiLxc6xf-OsxzAAYk-i0LdMcbPAj8CfcFQr1RXHgl4sc4XERfMchmZ0fkuB5xBE2PJvbnGUX3n3etxenSnZaIx-vLP45QpzMznkm6a3bXUMRt48lyDOBCWYdoCR5HghFNg5Boku5--loWBib0S_5SYG-VW_s_CDdTYIY0CS3cQvzt9mvrl7wF_D_xkznljZ6QAbQI_3uKI3i3IMJTYAJUjlvBlrAJIQmg2bW3TPI61jfiTdZ23UAsltaImWyWEe_W2n58jZY9A.jpg",
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "schedule_updated",
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "25914",
+          "url": "https://t.me/poltava_tg1/25914",
+          "text": "💡 О 20:28 «Полтаваобленерго» оновили графік відключень на сьогодні. Для черг 1.1, 1.2, 2.1, 2.2, 3.1, 3.2, 6.1, 6.2 — зменшили відключення. Полтава | Підписатися",
+          "date": "2026-12-21T18:28:58+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/uXXKfrNDbrjKkWe23aS8qCslbYNUdlSkoOyuhbG_HH37Bn3VfIHJUxwf200ffeZlykWE57cbG3tz3SBCQAsg46PEIEMLhTRM4zHJxMOJH7YskgeC6cIyOUrdM8i-xYwmqpcwqC2nh3tLCBB0r2biJPwLUthUmFivpUbas4MfM2x7gImDcWvxNd6PnxW28sMu2Da_tqWxSn0GBDu7YEc4rDFGPEvnMOZxlbIkuiFiW52VJs5XF75rS7uRCt8icIKzMhXmYmoRUpy5vh4hna4s8vk1R9euPPqp4OatJmPxMIzlBgyInl13BnSimtnjgB_MTxXUUtvxBwj2RA1UnEjoLA.jpg",
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "reduced_outages",
+          "affectedQueues": [
+            "1.1",
+            "1.2",
+            "2.1",
+            "2.2",
+            "3.1",
+            "3.2",
+            "6.1",
+            "6.2"
+          ],
+          "emergencyIntervals": [],
+          "relevant": true
+        }
+      ],
+      "relevantPosts": [
+        {
+          "id": "25897",
+          "url": "https://t.me/poltava_tg1/25897",
+          "text": "❗️ Ворог атакував енергетичну інфраструктуру: є знеструмлення на Полтавщині, – Укренерго Полтава | Підписатися",
+          "date": "2026-12-21T10:14:56+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "25908",
+          "url": "https://t.me/poltava_tg1/25908",
+          "text": "💡 О 15:03 «Полтаваобленерго» оновили графіки відключень на сьогодні. Для черги 1.2 — збільшили відключення. Для черг 1.1, 3.2, 5.1, 5.2, 6.1, 6.2 — зменшили. Полтава | Підписатися",
+          "date": "2026-12-21T13:05:58+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/g7wj6ph3d34HovWYVePIQjY6mg3o80gf7-k_2aaGHM7xTMpyuMSXL3tk5RfwNs4hPTK-ywUPeNb6lzsXrr39Goi8Sx3iZhlDTkUuSJxgwAhfCMbevuglzGEmERHr4Nd2NdoNGeez50CpMNJgJ4ePA1mDwTRiC4ZFS7_ApjAQuEkumOXZhO7J3TGkvx7hIL0qVjK0Ogf_JmI2JaYh4f9HFv_XyDyS-6kiFTvxbNcJHt5x4jBmtwawMBtJKWpHKaR4BywrUE1AUD-N-nwi7CDC3RZv1lrZ23yhlFJ3WxB6fWkxAxmXCihzWiywlcDmWNbe_x7R3TbbdRnzA4q6vQ76pg.jpg",
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "increased_outages",
+          "affectedQueues": [
+            "1.1",
+            "1.2",
+            "3.2",
+            "5.1",
+            "5.2",
+            "6.1",
+            "6.2"
+          ],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "25911",
+          "url": "https://t.me/poltava_tg1/25911",
+          "text": "💡 Зменшили тривалість відключень світла на сьогодні Зміни у графіках станом на 16:50: ▪️ 1.2, 2.1, 2.2 – на 1,5 години менше; ▪️ 3.1 – на 1 годину менше; ▪️ 1.1 – на 30 хвилин менше. Полтава | Підписатися",
+          "date": "2026-12-21T14:51:58+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/LZwyR23CgjaBm8oC6ur2KKmleszzNbc-y1PSADRndYs6ZSNq6DBj5v0K9AtLZNhj2IvuZ-8LTCkY-jOhvSAWXTER7FNVlwBRAWwucjGuSMeuGXhZXw1YykCxU2-aS24fZQMGaD_XPtswsvQnZIWDmT8F84r4azq9xpfrLk6BHEP9Lbm3vPbVumwImtjepPzP2zRyW2kzZkn7DgJbOpzxkFaFq5LywIhR2zrX44cgN2gyl6gAPF8LDaidqLMfRvzskw-DwxNOHSmoI6yGyFGU-lHFQ0HJg1Rfi-eVTrue-01Ob-Bg_dRrdyI9wP3AzZ_iUhcGxGfZnao-BhIaBjoqeA.jpg",
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "25913",
+          "url": "https://t.me/poltava_tg1/25913",
+          "text": "💡 Оновлено графіки відключень на Полтавщині Полтава | Підписатися",
+          "date": "2026-12-21T17:01:57+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/aEF4lslvmCRvaQGpsJ0oAokiDi-QPXwojVPgfa9FHyWEdX8AxvdgRHDwfVUAYcE1YEQQm_Tj2AgEUiLxc6xf-OsxzAAYk-i0LdMcbPAj8CfcFQr1RXHgl4sc4XERfMchmZ0fkuB5xBE2PJvbnGUX3n3etxenSnZaIx-vLP45QpzMznkm6a3bXUMRt48lyDOBCWYdoCR5HghFNg5Boku5--loWBib0S_5SYG-VW_s_CDdTYIY0CS3cQvzt9mvrl7wF_D_xkznljZ6QAbQI_3uKI3i3IMJTYAJUjlvBlrAJIQmg2bW3TPI61jfiTdZ23UAsltaImWyWEe_W2n58jZY9A.jpg",
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "schedule_updated",
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "25914",
+          "url": "https://t.me/poltava_tg1/25914",
+          "text": "💡 О 20:28 «Полтаваобленерго» оновили графік відключень на сьогодні. Для черг 1.1, 1.2, 2.1, 2.2, 3.1, 3.2, 6.1, 6.2 — зменшили відключення. Полтава | Підписатися",
+          "date": "2026-12-21T18:28:58+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/uXXKfrNDbrjKkWe23aS8qCslbYNUdlSkoOyuhbG_HH37Bn3VfIHJUxwf200ffeZlykWE57cbG3tz3SBCQAsg46PEIEMLhTRM4zHJxMOJH7YskgeC6cIyOUrdM8i-xYwmqpcwqC2nh3tLCBB0r2biJPwLUthUmFivpUbas4MfM2x7gImDcWvxNd6PnxW28sMu2Da_tqWxSn0GBDu7YEc4rDFGPEvnMOZxlbIkuiFiW52VJs5XF75rS7uRCt8icIKzMhXmYmoRUpy5vh4hna4s8vk1R9euPPqp4OatJmPxMIzlBgyInl13BnSimtnjgB_MTxXUUtvxBwj2RA1UnEjoLA.jpg",
+            "https://cdn4.telesco.pe/file/R6vcKTuPS2KcbgcoXCIMANMWQVw2dXLBz5hfoCwea8CPRexjEEb4Th9xFU2AhP-_gyz57vb6aZKU9TevrJZ4eEJBxp_14Wddbo97tTjTy4FKMMKG4_bVFgFWMkU3fqm99gyMV3HiqxM9aZKF7FdKSyE9FpIww3gigUCSMdyuJARBl9ZsNxSs1NULPkLZ5Zy_vefbTG8416nr_26Nip6KpooqTE9Jca7JFQkb_WIU-YrAz-xH-ZKgT0LvZICyEyeC5hhKFMlW4I38cUivx7LLv9AaDP-ABVgU9NTByijSmExKJ1tDLe0YBR0oZuumDHrlpqkPBMDIbUtWVrqFUt6DHg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "reduced_outages",
+          "affectedQueues": [
+            "1.1",
+            "1.2",
+            "2.1",
+            "2.2",
+            "3.1",
+            "3.2",
+            "6.1",
+            "6.2"
+          ],
+          "emergencyIntervals": [],
+          "relevant": true
+        }
+      ]
     }
   ],
-  "fetchedAt": "2026-12-21T20:41:31.432673+02:00",
-  "scheduleHash": "ed2d9febb1004d0b556b682768e990f531cfff825695814c8be031d29ab066ad",
-  "scheduleChangedAt": "2026-12-21T20:09:17.963764+02:00",
+  "fetchedAt": "2026-12-21T20:57:50.178783+02:00",
+  "scheduleHash": "299d445f36feb4d466601744545673e25234fb0ddcbe1785f2bad8a37840688f",
+  "scheduleChangedAt": "2026-12-21T20:57:50.178783+02:00",
   "confirmed": true,
   "queues": {
     "1.1": {
@@ -1671,10 +2066,6 @@
         {
           "start": 900,
           "end": 1020
-        },
-        {
-          "start": 1260,
-          "end": 1320
         }
       ],
       "tomorrowConfirmed": false,
@@ -1690,10 +2081,6 @@
         {
           "start": 930,
           "end": 1050
-        },
-        {
-          "start": 1290,
-          "end": 1350
         }
       ],
       "tomorrowConfirmed": false,
@@ -1709,10 +2096,6 @@
         {
           "start": 960,
           "end": 1080
-        },
-        {
-          "start": 1320,
-          "end": 1380
         }
       ],
       "tomorrowConfirmed": false,
@@ -1728,10 +2111,6 @@
         {
           "start": 990,
           "end": 1110
-        },
-        {
-          "start": 1350,
-          "end": 1410
         }
       ],
       "tomorrowConfirmed": false,
@@ -1747,10 +2126,6 @@
         {
           "start": 1020,
           "end": 1140
-        },
-        {
-          "start": 1380,
-          "end": 1440
         }
       ],
       "tomorrowConfirmed": false,
@@ -1766,10 +2141,6 @@
         {
           "start": 1050,
           "end": 1140
-        },
-        {
-          "start": 1410,
-          "end": 1440
         }
       ],
       "tomorrowConfirmed": false,
@@ -1860,7 +2231,7 @@
         },
         {
           "start": 1200,
-          "end": 1260
+          "end": 1230
         }
       ],
       "tomorrowConfirmed": false,
@@ -1876,10 +2247,6 @@
         {
           "start": 870,
           "end": 990
-        },
-        {
-          "start": 1230,
-          "end": 1290
         }
       ],
       "tomorrowConfirmed": false,
@@ -1895,10 +2262,6 @@
     {
       "start": 900,
       "end": 1020
-    },
-    {
-      "start": 1260,
-      "end": 1320
     }
   ],
   "tomorrowOutages": []
