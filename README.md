@@ -1,38 +1,41 @@
-# Svitlo Poltava — Signed Updates
+# Світло Полтава
 
-This repository is the **public distribution channel** for the Svitlo Poltava Android application.
+Застосунок для перегляду графіків погодинних відключень електроенергії у Полтаві.
 
-It is intentionally separate from the private source repository:
-- Private source repository: `Sergiys23/svitlo-poltava`
-- Public distribution repository: `Sergiys23/svitlo-poltava-updates`
+## Завантажити для Android
 
-## What belongs here
+**[Завантажити Світло Полтава 5.10 (APK)](https://github.com/Sergiys23/svitlo-poltava-updates/releases/download/v5.10/app-release.apk)**
 
-Only public release artifacts and signed update metadata:
-- APK release files
-- signed release manifests
-- signed electricity schedule payloads
-- public signing-key metadata and rotation information
+- Версія: 5.10
+- Підтримувані підчерги: 1.1–6.2
+- Платформа: Android
 
-No application source code, credentials, access tokens, keystores, or private signing keys belong here.
+## Встановлення
 
-## Planned layout
+1. Відкрийте посилання на APK на Android-пристрої.
+2. Дочекайтеся завантаження файлу.
+3. Відкрийте APK та підтвердьте встановлення.
+4. Якщо Android попросить дозвіл, дозвольте встановлення застосунків із браузера, яким завантажили файл.
+5. Запустіть «Світло Полтава» та виберіть свою підчергу.
 
-```text
-latest.json
-latest.sig
-schedule/schedule.json
-schedule/schedule.sig
-releases/<version>/app-release.apk
-releases/<version>/manifest.json
-releases/<version>/manifest.sig
-keys/public-key-info.json
-```
+## Оновлення
 
-Files will be published only by a controlled workflow from the private source repository. The Android application must verify the detached Ed25519 signature over the exact downloaded bytes before trusting a manifest or schedule. APK integrity is additionally checked with SHA-256; Android package signing remains the installation trust mechanism.
+Нові версії публікуються в [Releases](https://github.com/Sergiys23/svitlo-poltava-updates/releases). Застосунок також перевіряє доступність оновлень.
 
-## Important
+## Перевірка файлу
 
-This repository is being initialized. A missing or invalid signature must be treated by clients as an update verification failure, never as permission to trust unsigned content.
+SHA-256 APK версії 5.10:
 
-The legacy update endpoint must remain available until a compatible signed-update app version has been released and tested.
+`02a2f1b96b7551ff23e8644bbecbb15b828cc1b945b5f02f01768e33a6085b68`
+
+## Важливо
+
+- Актуальність графіків залежить від своєчасного оновлення публічних джерел.
+- Android може показати попередження під час встановлення APK, завантаженого не з Google Play. Завантажуйте його лише з цього репозиторію.
+- Не передавайте нікому приватні ключі чи токени розробника.
+
+## Посилання
+
+- [Завантажити APK 5.10](https://github.com/Sergiys23/svitlo-poltava-updates/releases/download/v5.10/app-release.apk)
+- [Усі версії](https://github.com/Sergiys23/svitlo-poltava-updates/releases)
+- [Графіки](https://github.com/Sergiys23/svitlo-poltava-updates/tree/main/schedule)
