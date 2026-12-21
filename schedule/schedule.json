@@ -10,7 +10,7 @@
   "officialNoticeSeen": true,
   "telegramMonitor": {
     "channel": "https://t.me/s/poltavaOE",
-    "checkedAt": "2026-12-21T18:31:14.730362+02:00",
+    "checkedAt": "2026-12-21T20:09:17.963764+02:00",
     "available": true,
     "recentPosts": [
       {
@@ -213,7 +213,7 @@
     {
       "name": "Полтаваобленерго",
       "channel": "https://t.me/s/poltavaOE",
-      "checkedAt": "2026-12-21T18:31:14.730362+02:00",
+      "checkedAt": "2026-12-21T20:09:17.963764+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -415,21 +415,9 @@
     {
       "name": "Труха Полтава",
       "channel": "https://t.me/s/truexapoltava",
-      "checkedAt": "2026-12-21T18:31:14.730362+02:00",
+      "checkedAt": "2026-12-21T20:09:17.963764+02:00",
       "available": true,
       "recentPosts": [
-        {
-          "id": "78521",
-          "url": "https://t.me/truexapoltava/78521",
-          "text": "💡 Оновлено графіки відключень на Полтавщині. О 05:50 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
-          "relevant": true
-        },
-        {
-          "id": "78522",
-          "url": "https://t.me/truexapoltava/78522",
-          "text": "❗️ Падіння ворожого БпЛА у Полтавському районі, – ОВА. Пошкоджено 4 житлові будинки, господарчу споруду та 2 автомобілі. Звернень щодо травмованих не надходило. Труха ⚡️ Полтава | Надіслати новину",
-          "relevant": false
-        },
         {
           "id": "78523",
           "url": "https://t.me/truexapoltava/78523",
@@ -519,15 +507,21 @@
           "url": "https://t.me/truexapoltava/78542",
           "text": "",
           "relevant": false
+        },
+        {
+          "id": "78543",
+          "url": "https://t.me/truexapoltava/78543",
+          "text": "💡 Оновлено графіки відключень на Полтавщині. О 18:51 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+          "relevant": true
+        },
+        {
+          "id": "78544",
+          "url": "https://t.me/truexapoltava/78544",
+          "text": "🎁 Забирай новий MacBook, Айфони та AirPods : топові Telegram-канали запускають масштабний новорічний розіграш. 😏 Серед подарунків — MacBook Air M5, 3 IPhone 18 Pro та 14 Apple AirPods 5. Умови — дуже прості: 1. Підпишись на Times of Ukraine 2. Підпишись на OPG 🇺🇦 3. Підпишись на Гриф «Таємно» 4. Підпишись на абзац 5. Натисни кнопку «Взяти участь». Уже 31 грудня, буквально за кілька годин до Нового року, бот обере 18 щасливчиків 🔥",
+          "relevant": false
         }
       ],
       "relevantPosts": [
-        {
-          "id": "78521",
-          "url": "https://t.me/truexapoltava/78521",
-          "text": "💡 Оновлено графіки відключень на Полтавщині. О 05:50 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
-          "relevant": true
-        },
         {
           "id": "78523",
           "url": "https://t.me/truexapoltava/78523",
@@ -563,13 +557,19 @@
           "url": "https://t.me/truexapoltava/78539",
           "text": "💡 Зменшили тривалість відключень світла на сьогодні. Зміни у графіках станом на 16:50: ▪️ 1.2, 2.1, 2.2 – на 1,5 години менше; ▪️ 3.1 – на 1 годину менше; ▪️ 1.1 – на 30 хвилин менше. ㅤ Труха ⚡️ Полтава | Надіслати новину",
           "relevant": true
+        },
+        {
+          "id": "78543",
+          "url": "https://t.me/truexapoltava/78543",
+          "text": "💡 Оновлено графіки відключень на Полтавщині. О 18:51 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+          "relevant": true
         }
       ]
     }
   ],
-  "fetchedAt": "2026-12-21T18:31:14.730362+02:00",
-  "scheduleHash": "2aa4bef64d0d5b32e18c884482a980bb32779e409656d4bb462eaf764f6aa91c",
-  "scheduleChangedAt": "2026-12-21T18:31:14.730362+02:00",
+  "fetchedAt": "2026-12-21T20:09:17.963764+02:00",
+  "scheduleHash": "ed2d9febb1004d0b556b682768e990f531cfff825695814c8be031d29ab066ad",
+  "scheduleChangedAt": "2026-12-21T20:09:17.963764+02:00",
   "confirmed": true,
   "queues": {
     "1.1": {
@@ -585,7 +585,7 @@
         },
         {
           "start": 1260,
-          "end": 1410
+          "end": 1320
         }
       ],
       "tomorrowConfirmed": false,
@@ -604,7 +604,7 @@
         },
         {
           "start": 1290,
-          "end": 1440
+          "end": 1350
         }
       ],
       "tomorrowConfirmed": false,
@@ -623,7 +623,7 @@
         },
         {
           "start": 1320,
-          "end": 1440
+          "end": 1380
         }
       ],
       "tomorrowConfirmed": false,
@@ -642,7 +642,7 @@
         },
         {
           "start": 1350,
-          "end": 1440
+          "end": 1410
         }
       ],
       "tomorrowConfirmed": false,
@@ -676,7 +676,7 @@
         },
         {
           "start": 1050,
-          "end": 1170
+          "end": 1140
         },
         {
           "start": 1410,
@@ -695,7 +695,7 @@
         },
         {
           "start": 1080,
-          "end": 1230
+          "end": 1140
         }
       ],
       "tomorrowConfirmed": false,
@@ -714,7 +714,7 @@
         },
         {
           "start": 1110,
-          "end": 1260
+          "end": 1170
         }
       ],
       "tomorrowConfirmed": false,
@@ -733,7 +733,7 @@
         },
         {
           "start": 1140,
-          "end": 1290
+          "end": 1200
         }
       ],
       "tomorrowConfirmed": false,
@@ -752,7 +752,7 @@
         },
         {
           "start": 1170,
-          "end": 1320
+          "end": 1230
         }
       ],
       "tomorrowConfirmed": false,
@@ -771,7 +771,7 @@
         },
         {
           "start": 1200,
-          "end": 1350
+          "end": 1260
         }
       ],
       "tomorrowConfirmed": false,
@@ -790,7 +790,7 @@
         },
         {
           "start": 1230,
-          "end": 1380
+          "end": 1290
         }
       ],
       "tomorrowConfirmed": false,
@@ -809,7 +809,7 @@
     },
     {
       "start": 1260,
-      "end": 1410
+      "end": 1320
     }
   ],
   "tomorrowOutages": []
