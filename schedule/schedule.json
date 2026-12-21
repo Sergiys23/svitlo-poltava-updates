@@ -10,7 +10,7 @@
   "officialNoticeSeen": true,
   "telegramMonitor": {
     "channel": "https://t.me/s/poltavaOE",
-    "checkedAt": "2026-12-21T20:19:51.720946+02:00",
+    "checkedAt": "2026-12-21T20:41:31.432673+02:00",
     "available": true,
     "recentPosts": [
       {
@@ -24,6 +24,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -38,6 +41,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -52,6 +58,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": false
       },
@@ -66,6 +75,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -80,6 +92,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -94,6 +109,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -108,6 +126,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -122,6 +143,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -136,6 +160,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -150,6 +177,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -159,11 +189,14 @@
         "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 18 грудня 2026 року з 00:00 по 6:00 застосовується ГПВ в обсязі 2черги. з 06:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
         "date": "2026-12-17T19:20:04+00:00",
         "photos": [
-          "https://cdn4.telesco.pe/file/lIjxPqTALMPACob8K8D0_0hIg7uLW6Q7eWQBDCFCPdCVxB3ffACFZ_YD9z7xkDKjkgrHxB0CWhaCx9YVpH2ulOjnTGT4ewiiYrKc5USX-VGDEIHPud2Lc-eM8FmCr4ng4EB4Dl8Vj3zqEatoISwv5DGyo_ATbphBctkskuT8-E9f1Gu7hH4y7WTnJ3MPEhzmkJoaNxNsGqAHipvMBhU9NBSSB9F38oCfM2YBrRboWCFmObmtqbTrk4nIfBsdZb3aDfEG8kI9klxUmB376XfSTlRsUiRWdviousfrH8HvUKahxvteruyxdOeBwBSHbKMQtILOuhcdnPjBUqc1nFNlWw.jpg",
+          "https://cdn4.telesco.pe/file/lyDSTlHo6tJuPKgaQZbG_ZKahp0pRSSdY5uESCDapdHoSSnHQkTct-avc3x03m0XeAqtKU6SVesWhyvMZgGn6JIC11A78OJI17xNZVxoUACbCFpOlMNPQwpn1z3sLOR0jVXA-0dRR4Rvmc2z5vXqWwDAzBwlvYZ5smuuexhf3c2XNFvZVJ56KEhM8hnIrmYU5EaZ8VZsjZjssgmRzVXG2tNIVoFaPo_Mg6YsRrE30ze7m68hPXC9XCuos4uFqe_99GNorwpLhGk8qvn5sCT45zSzD_67FaQTd6-3AL9M_ONoVDiZH1Z8TxwGUuCANp-lKn-vJCnLtredaprAzWizxg.jpg",
           "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -178,6 +211,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": false
       },
@@ -192,6 +228,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": false
       },
@@ -206,6 +245,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -220,6 +262,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -234,6 +279,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -248,6 +296,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -262,6 +313,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -276,6 +330,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": false
       },
@@ -290,6 +347,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       }
@@ -306,6 +366,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -320,6 +383,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -334,6 +400,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -348,6 +417,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -362,6 +434,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -376,6 +451,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -390,6 +468,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -404,6 +485,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -418,6 +502,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -427,11 +514,14 @@
         "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 18 грудня 2026 року з 00:00 по 6:00 застосовується ГПВ в обсязі 2черги. з 06:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
         "date": "2026-12-17T19:20:04+00:00",
         "photos": [
-          "https://cdn4.telesco.pe/file/lIjxPqTALMPACob8K8D0_0hIg7uLW6Q7eWQBDCFCPdCVxB3ffACFZ_YD9z7xkDKjkgrHxB0CWhaCx9YVpH2ulOjnTGT4ewiiYrKc5USX-VGDEIHPud2Lc-eM8FmCr4ng4EB4Dl8Vj3zqEatoISwv5DGyo_ATbphBctkskuT8-E9f1Gu7hH4y7WTnJ3MPEhzmkJoaNxNsGqAHipvMBhU9NBSSB9F38oCfM2YBrRboWCFmObmtqbTrk4nIfBsdZb3aDfEG8kI9klxUmB376XfSTlRsUiRWdviousfrH8HvUKahxvteruyxdOeBwBSHbKMQtILOuhcdnPjBUqc1nFNlWw.jpg",
+          "https://cdn4.telesco.pe/file/lyDSTlHo6tJuPKgaQZbG_ZKahp0pRSSdY5uESCDapdHoSSnHQkTct-avc3x03m0XeAqtKU6SVesWhyvMZgGn6JIC11A78OJI17xNZVxoUACbCFpOlMNPQwpn1z3sLOR0jVXA-0dRR4Rvmc2z5vXqWwDAzBwlvYZ5smuuexhf3c2XNFvZVJ56KEhM8hnIrmYU5EaZ8VZsjZjssgmRzVXG2tNIVoFaPo_Mg6YsRrE30ze7m68hPXC9XCuos4uFqe_99GNorwpLhGk8qvn5sCT45zSzD_67FaQTd6-3AL9M_ONoVDiZH1Z8TxwGUuCANp-lKn-vJCnLtredaprAzWizxg.jpg",
           "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -446,6 +536,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -460,6 +553,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -474,6 +570,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -488,6 +587,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -502,6 +604,9 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       },
@@ -516,13 +621,62 @@
         ],
         "emergency": false,
         "emergencyQueues": [],
+        "scheduleCorrection": false,
+        "correctionKind": null,
+        "affectedQueues": [],
         "emergencyIntervals": [],
         "relevant": true
       }
     ]
   },
+  "scheduleCorrections": {
+    "checkedAt": "2026-12-21T20:41:31.432673+02:00",
+    "count": 4,
+    "notices": [
+      {
+        "channel": "Труха Полтава",
+        "url": "https://t.me/truexapoltava/78549",
+        "publishedAt": "2026-12-21T18:28:18+00:00",
+        "text": "💡 Оновлено графіки відключень на Полтавщині. О 20:28 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+        "kind": "schedule_updated",
+        "affectedQueues": [],
+        "hasImage": true,
+        "status": "awaiting_ocr"
+      },
+      {
+        "channel": "Труха Полтава",
+        "url": "https://t.me/truexapoltava/78543",
+        "publishedAt": "2026-12-21T16:52:19+00:00",
+        "text": "💡 Оновлено графіки відключень на Полтавщині. О 18:51 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+        "kind": "schedule_updated",
+        "affectedQueues": [],
+        "hasImage": true,
+        "status": "awaiting_ocr"
+      },
+      {
+        "channel": "Труха Полтава",
+        "url": "https://t.me/truexapoltava/78537",
+        "publishedAt": "2026-12-21T13:05:18+00:00",
+        "text": "💡 Оновлено графіки відключень на Полтавщині. О 15:03 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+        "kind": "schedule_updated",
+        "affectedQueues": [],
+        "hasImage": true,
+        "status": "awaiting_ocr"
+      },
+      {
+        "channel": "Труха Полтава",
+        "url": "https://t.me/truexapoltava/78530",
+        "publishedAt": "2026-12-21T11:05:20+00:00",
+        "text": "💡 Оновлено графіки відключень на Полтавщині. О 13:04 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+        "kind": "schedule_updated",
+        "affectedQueues": [],
+        "hasImage": true,
+        "status": "awaiting_ocr"
+      }
+    ]
+  },
   "emergencyOutageMonitoring": {
-    "checkedAt": "2026-12-21T20:19:51.720946+02:00",
+    "checkedAt": "2026-12-21T20:41:31.432673+02:00",
     "count": 0,
     "notices": []
   },
@@ -530,7 +684,7 @@
     {
       "name": "Полтаваобленерго",
       "channel": "https://t.me/s/poltavaOE",
-      "checkedAt": "2026-12-21T20:19:51.720946+02:00",
+      "checkedAt": "2026-12-21T20:41:31.432673+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -544,6 +698,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -558,6 +715,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -572,6 +732,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
         },
@@ -586,6 +749,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -600,6 +766,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -614,6 +783,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -628,6 +800,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -642,6 +817,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -656,6 +834,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -670,6 +851,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -679,11 +863,14 @@
           "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 18 грудня 2026 року з 00:00 по 6:00 застосовується ГПВ в обсязі 2черги. з 06:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
           "date": "2026-12-17T19:20:04+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/lIjxPqTALMPACob8K8D0_0hIg7uLW6Q7eWQBDCFCPdCVxB3ffACFZ_YD9z7xkDKjkgrHxB0CWhaCx9YVpH2ulOjnTGT4ewiiYrKc5USX-VGDEIHPud2Lc-eM8FmCr4ng4EB4Dl8Vj3zqEatoISwv5DGyo_ATbphBctkskuT8-E9f1Gu7hH4y7WTnJ3MPEhzmkJoaNxNsGqAHipvMBhU9NBSSB9F38oCfM2YBrRboWCFmObmtqbTrk4nIfBsdZb3aDfEG8kI9klxUmB376XfSTlRsUiRWdviousfrH8HvUKahxvteruyxdOeBwBSHbKMQtILOuhcdnPjBUqc1nFNlWw.jpg",
+            "https://cdn4.telesco.pe/file/lyDSTlHo6tJuPKgaQZbG_ZKahp0pRSSdY5uESCDapdHoSSnHQkTct-avc3x03m0XeAqtKU6SVesWhyvMZgGn6JIC11A78OJI17xNZVxoUACbCFpOlMNPQwpn1z3sLOR0jVXA-0dRR4Rvmc2z5vXqWwDAzBwlvYZ5smuuexhf3c2XNFvZVJ56KEhM8hnIrmYU5EaZ8VZsjZjssgmRzVXG2tNIVoFaPo_Mg6YsRrE30ze7m68hPXC9XCuos4uFqe_99GNorwpLhGk8qvn5sCT45zSzD_67FaQTd6-3AL9M_ONoVDiZH1Z8TxwGUuCANp-lKn-vJCnLtredaprAzWizxg.jpg",
             "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -698,6 +885,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
         },
@@ -712,6 +902,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
         },
@@ -726,6 +919,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -740,6 +936,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -754,6 +953,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -768,6 +970,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -782,6 +987,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -796,6 +1004,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
         },
@@ -810,6 +1021,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         }
@@ -826,6 +1040,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -840,6 +1057,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -854,6 +1074,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -868,6 +1091,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -882,6 +1108,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -896,6 +1125,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -910,6 +1142,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -924,6 +1159,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -938,6 +1176,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -947,11 +1188,14 @@
           "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 18 грудня 2026 року з 00:00 по 6:00 застосовується ГПВ в обсязі 2черги. з 06:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
           "date": "2026-12-17T19:20:04+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/lIjxPqTALMPACob8K8D0_0hIg7uLW6Q7eWQBDCFCPdCVxB3ffACFZ_YD9z7xkDKjkgrHxB0CWhaCx9YVpH2ulOjnTGT4ewiiYrKc5USX-VGDEIHPud2Lc-eM8FmCr4ng4EB4Dl8Vj3zqEatoISwv5DGyo_ATbphBctkskuT8-E9f1Gu7hH4y7WTnJ3MPEhzmkJoaNxNsGqAHipvMBhU9NBSSB9F38oCfM2YBrRboWCFmObmtqbTrk4nIfBsdZb3aDfEG8kI9klxUmB376XfSTlRsUiRWdviousfrH8HvUKahxvteruyxdOeBwBSHbKMQtILOuhcdnPjBUqc1nFNlWw.jpg",
+            "https://cdn4.telesco.pe/file/lyDSTlHo6tJuPKgaQZbG_ZKahp0pRSSdY5uESCDapdHoSSnHQkTct-avc3x03m0XeAqtKU6SVesWhyvMZgGn6JIC11A78OJI17xNZVxoUACbCFpOlMNPQwpn1z3sLOR0jVXA-0dRR4Rvmc2z5vXqWwDAzBwlvYZ5smuuexhf3c2XNFvZVJ56KEhM8hnIrmYU5EaZ8VZsjZjssgmRzVXG2tNIVoFaPo_Mg6YsRrE30ze7m68hPXC9XCuos4uFqe_99GNorwpLhGk8qvn5sCT45zSzD_67FaQTd6-3AL9M_ONoVDiZH1Z8TxwGUuCANp-lKn-vJCnLtredaprAzWizxg.jpg",
             "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -966,6 +1210,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -980,6 +1227,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -994,6 +1244,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1008,6 +1261,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1022,6 +1278,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1036,6 +1295,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         }
@@ -1044,79 +1306,9 @@
     {
       "name": "Труха Полтава",
       "channel": "https://t.me/s/truexapoltava",
-      "checkedAt": "2026-12-21T20:19:51.720946+02:00",
+      "checkedAt": "2026-12-21T20:41:31.432673+02:00",
       "available": true,
       "recentPosts": [
-        {
-          "id": "78523",
-          "url": "https://t.me/truexapoltava/78523",
-          "text": "💡 Оновлено графіки відключень на Полтавщині. О 07:14 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
-          "date": "2026-12-21T05:15:17+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/dS-y5TA3SmNjzc_-guX4HalwpFForpcSBFxLSE9w9VZsOxY_RL_PInvZqLq_ACrKsKMqnfvqRlgDt6zUNPWYiHFUKUhhkrs7w-W6JMYzAguia2xwX618fuFn9KNKYA7_9jDdGKMaGWq8pH376DeZvwwnZncoTrHBhhK_wqgHX120UdGkAoAvk0wqFmgocykx4ogLcuD8pkQicauhBzuHG-UjoqwOQHa4b31MqSLqYTQaY-HIunPSwx3_Pnwlj6exptV_3SqYj7D-T84Duvvw1R8hoyaJ7rbQj2bvW76BR_ewMXEw8s0gXtA8tkmubkJKJhLvktP5bmKu52Gh7qt2dA.jpg",
-            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "emergencyIntervals": [],
-          "relevant": true
-        },
-        {
-          "id": "78524",
-          "url": "https://t.me/truexapoltava/78524",
-          "text": "❗️ Водії, увага: дуже густий туман накрив Полтавщину. На дорозі від Полтави в бік Мачухів видимість становить максимум 50 метрів. Будьте максимально обережні за кермом. Труха ⚡️ Полтава | Надіслати новину",
-          "date": "2026-12-21T06:01:14+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/UC4_wFCeXOtkpo98Nau99jjbG2wkGsN49-fszCLj4PWBh53u7vZPoal_rp8KiVYtRt_viUKl5qnCEXsFOfWOvqrYyn3Kthqpl9NJL77sKbxV-x9N53d6fQ9wBv6jLLNOpjJ30vKBOD7LnDTZX7Y6GEvRXKyknQeGtiSXlMr1UEewudKIPFxJkA4yZGSdZr-MPqSxaEKY0g2ynoPdDnGLfttpRtqE1KtkKA7DmIkM5pQ-w800iq_Z0JwMyFtYFGmeiwZbH0D91toI6wPlAPG5FYd6fgC6e-olgJSN0QesuLsLwgiAIZ68iQd3dz9zs3hgG5LadQ17U2dQhdxznLcA8w",
-            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "emergencyIntervals": [],
-          "relevant": false
-        },
-        {
-          "id": "78525",
-          "url": "https://t.me/truexapoltava/78525",
-          "text": "💡 Оновлено графіки відключень на Полтавщині. О 08:37 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
-          "date": "2026-12-21T06:38:18+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/XcOPDLgvN7DTDuIR6SKkTm6fLL3UsN2FpMGsRclHCwhl-l6juygvC-r72N1N-ZvY55WK_IjdRJ4KqdwchoxMErItLgafi28wFWeZCQvWnuazSiAvoIgKDREQzWjiFk_xCqQSS5Wxdc6oFanUIfPh4xJYn3kG1xv8JiqmZl0faVViiKFUfBzNqDJgRmJaUAIXu3VKpJxToJKBphteoUFa-wsdUHQ4hwDESLaL1MNfj0Mp6PK1mNsUV5VYmaw1sNJIY50my2qIsQyYWztH23uZGQNxFaXEK7uB_D1jOV4EMp9CZetTim73HPvIFVQnf3sjRXg1sM6b0MJfFXqs22xfhQ.jpg",
-            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "emergencyIntervals": [],
-          "relevant": true
-        },
-        {
-          "id": "78526",
-          "url": "https://t.me/truexapoltava/78526",
-          "text": "",
-          "date": "2026-12-21T08:00:01+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/b6NlMFJlNXFrn8tPTEkoka8Uwtav4TJj7GQ11lnOXIxtgqjYybYc84K5MZcncszlwV-r7BTf3o26TYF5Q56faMC159LiP6W5eEbJR8sNl49L8_oC2oGGNlK68_jl6RSb1sDsSUwdKi7ObGL6wJov5YRl1PvuS6Vqw5pVj5Xufrv8hnM80VI7nLwMuqqCRcRqkv6u08dwc_Njik0W1eVEhsDhvJSdO0MJKyDivfo9USV900BBs_07ybqDk4ssRkwiwb0VSBtUhQhDpEAG-Guh_ZC9Oaiba-maYlwB-Dg_ZiiBtXtXdh2wy3aW9dP6IH2vZ4u4tyTFo4-gK6yv8zBrBw.jpg",
-            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "emergencyIntervals": [],
-          "relevant": false
-        },
-        {
-          "id": "78527",
-          "url": "https://t.me/truexapoltava/78527",
-          "text": "Двоє підлітків провалилися під кригу у Решетилівці 😨 Вчора вдень хлопці вийшли на лід річки та опинилися в крижаній воді. На допомогу кинулися двоє перехожих: один тримав мотузку, а інший зайшов у воду і допоміг дітям вибратися до приїзду рятувальників. Труха ⚡️ Полтава | Надіслати новину",
-          "date": "2026-12-21T08:30:20+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/SbbNLdTdHMs9Stf6qfNoqV6Xxxh-eStmoLrW5qx-__4Xff_F82uvfCqyRoyJAJfvm5uACkIy_7oce5f6_mAejiWYvJbR2oIlG0WrdMcEoSLzCPp1sc3AfODqCGTEBXRzVX8Vm9EW2Z5uWDwHjFY1qc1RtJIgGJkft5cKqEO-Ednv3mjhTJpspi7Fi7wXp92_9W3kcmL8Rums3ffD1pMk1VbEyAcqRYRP8lOn0x_rBNOhw4ZmAal5OeBYcVnwRDDU-1IS7lyhnQsQgEZHd_1bfPWOEDl1JWGctAthZ0fKNl3DbbJmy_zg2G4ZMzzi-lXUFr_8KBSOOQmt5rF_aAkYug.jpg",
-            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "emergencyIntervals": [],
-          "relevant": false
-        },
         {
           "id": "78528",
           "url": "https://t.me/truexapoltava/78528",
@@ -1127,6 +1319,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1140,6 +1335,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
         },
@@ -1154,6 +1352,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "schedule_updated",
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1169,6 +1370,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
         },
@@ -1185,6 +1389,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
         },
@@ -1199,6 +1406,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "schedule_updated",
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1213,6 +1423,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
         },
@@ -1227,6 +1440,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1241,6 +1457,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
         },
@@ -1255,6 +1474,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
         },
@@ -1269,6 +1491,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "schedule_updated",
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1283,39 +1508,50 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
+        },
+        {
+          "id": "78545",
+          "url": "https://t.me/truexapoltava/78545",
+          "text": "🏠 Найнішевішу квартиру планети знайшли в Полтаві, – соцмережі. Якесь циганське бароко. Скільки б ви віддали за оренду такої хати на місяць? ㅤ Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T18:23:37+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/gJkqVJAUfiH5c8uSih_t9PI94bxYZ53qf8H7SwVrhZlhfYWhpyDPUphItEA0grOTwRAW5ZJeX_MWFH0AFsqrQu39XUEp8aeoPM9_uOzqsiWridbxU_ZaQhOtMc_i30DcLORZrmVmAz4BoemPvOsZokNQZaKAYuO9JQX4DzbIUza-H5bgcYa3ylT10REK9JIB0ZtH8NnWhrtnMqh2NMZJmaYlopcbEkUqs7Augoa6HDwLeRr1Z726vQg9U83mrQeohik39b8O3VopbMuA51qrTGG3qzQbouvb6P_zRgfPpkRIx1ILO44llD3465PGDeAdh5v-0sVioDsoNNFPK1S_kg.jpg",
+            "https://cdn4.telesco.pe/file/gScOG7gEXtsD2vVAZnO4qM4ufpeJ12uXCFvD05WTs8kucSv3P4R-l1TZ-0OKUvfGdZrV5RzaKHdK9nRjIluIKChgwA1u-Qke4H-VXXXoAAZK5uRiBlpcktLM9LFymrZlj8Tz266v4PvG82JkOqHXxz7U-PlH4g_cQ_x1QPtMbnA4LaHVH4gtw9U-5UazI-whmfX8lG47hm3pt8nXZ728gBO-fYcBZhPcOzUQIs_BMKAT3KcqhNNZks4s0eHsxuk9bIAcfrgNKXpluOeIpUWlU1kUE-EYMF3rdEkIARKj39XxkwhnrRJdS1yOmzWYnya_6FXj-xZ0qb6kV7NyXDzsLw.jpg",
+            "https://cdn4.telesco.pe/file/MsTghbkrH-ffAZwFG6VIIcY1dNJawM9SzbHlGCHvCzcPy-enKaBM9AE9u4S2AIdOtgwOFgx_fhGwjsNCERrgpDHUyf_UY5G5rkLHoz4TlVqTjiS3sIxnnrXSDQNJlo7GnRWkmc5oyUx1EXLWT2mH66aghOv83yEpfRGfqi5UtkuZwUsB8GdWSocn3LRSt86p5lLGBVx13RMj-Vp7hiLQskPREnXSR-PhzXK3yowzRY5YjWCPUFXA3I1eEDw0IUcvI8bRBTy4sXYdD7xQ5Gh7eHB15mtsfM291IeH3qRytmKeCIF7n2RhLnlrnItWrCpC0ZV_EBhYUDmH7Irsdd7BUA.jpg",
+            "https://cdn4.telesco.pe/file/gtt6PfnY2GhkAHeR2hRkg43orSIaHACTALCo9eqGhwbQYGUvmzv4UlS_X36MPNMPptQp8DXxuxR5rDEKj11AmjxKgkPt_Ss0OsqOwsjic-XFS_hv4oMb_w-sVUKEEke-GIAR-KT27XGV8tLpiaBQBm1cGZBro2KekFx_pVW5CWBqP7kTBVgwEsv4tBxBZivC-qnYODDr6aYuxOybWpvBcO57yePzwrFKoGHuEMZEu8rBy6GelZ8HCCchQm3diFhtXTLqf39mY1dseiBnOKVmbCEPZzXTCvx6DBJsQo6k8wy2-ZTm7UM15cIH-Km0RbuOO-7aUdt2sqV56cg2PSCpyA.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "78549",
+          "url": "https://t.me/truexapoltava/78549",
+          "text": "💡 Оновлено графіки відключень на Полтавщині. О 20:28 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T18:28:18+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/USDyMqTCtcVQtrC6WTw24IYny7ioxQYdnHNvhzcT1RanVsuOE566PHGqXFHpeiY1zZD1djCeWzndFpb2YATq2HW6zoDBBijLSGIzk07sBV1Udl5-K4JFr4JohMjSalMtCBW_ls0ulXqtXQBOJkeMlLftEWv_VwKPcdAUf8pOs0nDSifGTx0VrMuHhw9a_r9Vf1W4DTZBxWXA-WuXXI3Kd5XWK8YFCHbhfBHZzEd0ypSOrGIjiRf0VJC-xAixqEItEyoGsQSe8fvFc5ph0BzyLmkgHu3MCtkATpNNoTd6_2u41U4Slw-Fji69-ONllKwsWKqOSyUZpgtAu_O8OP8vqw.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "schedule_updated",
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
         }
       ],
       "relevantPosts": [
-        {
-          "id": "78523",
-          "url": "https://t.me/truexapoltava/78523",
-          "text": "💡 Оновлено графіки відключень на Полтавщині. О 07:14 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
-          "date": "2026-12-21T05:15:17+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/dS-y5TA3SmNjzc_-guX4HalwpFForpcSBFxLSE9w9VZsOxY_RL_PInvZqLq_ACrKsKMqnfvqRlgDt6zUNPWYiHFUKUhhkrs7w-W6JMYzAguia2xwX618fuFn9KNKYA7_9jDdGKMaGWq8pH376DeZvwwnZncoTrHBhhK_wqgHX120UdGkAoAvk0wqFmgocykx4ogLcuD8pkQicauhBzuHG-UjoqwOQHa4b31MqSLqYTQaY-HIunPSwx3_Pnwlj6exptV_3SqYj7D-T84Duvvw1R8hoyaJ7rbQj2bvW76BR_ewMXEw8s0gXtA8tkmubkJKJhLvktP5bmKu52Gh7qt2dA.jpg",
-            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "emergencyIntervals": [],
-          "relevant": true
-        },
-        {
-          "id": "78525",
-          "url": "https://t.me/truexapoltava/78525",
-          "text": "💡 Оновлено графіки відключень на Полтавщині. О 08:37 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
-          "date": "2026-12-21T06:38:18+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/XcOPDLgvN7DTDuIR6SKkTm6fLL3UsN2FpMGsRclHCwhl-l6juygvC-r72N1N-ZvY55WK_IjdRJ4KqdwchoxMErItLgafi28wFWeZCQvWnuazSiAvoIgKDREQzWjiFk_xCqQSS5Wxdc6oFanUIfPh4xJYn3kG1xv8JiqmZl0faVViiKFUfBzNqDJgRmJaUAIXu3VKpJxToJKBphteoUFa-wsdUHQ4hwDESLaL1MNfj0Mp6PK1mNsUV5VYmaw1sNJIY50my2qIsQyYWztH23uZGQNxFaXEK7uB_D1jOV4EMp9CZetTim73HPvIFVQnf3sjRXg1sM6b0MJfFXqs22xfhQ.jpg",
-            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "emergencyIntervals": [],
-          "relevant": true
-        },
         {
           "id": "78528",
           "url": "https://t.me/truexapoltava/78528",
@@ -1326,6 +1562,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1340,6 +1579,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "schedule_updated",
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1354,6 +1596,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "schedule_updated",
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1368,6 +1613,9 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1382,13 +1630,33 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "schedule_updated",
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "78549",
+          "url": "https://t.me/truexapoltava/78549",
+          "text": "💡 Оновлено графіки відключень на Полтавщині. О 20:28 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T18:28:18+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/USDyMqTCtcVQtrC6WTw24IYny7ioxQYdnHNvhzcT1RanVsuOE566PHGqXFHpeiY1zZD1djCeWzndFpb2YATq2HW6zoDBBijLSGIzk07sBV1Udl5-K4JFr4JohMjSalMtCBW_ls0ulXqtXQBOJkeMlLftEWv_VwKPcdAUf8pOs0nDSifGTx0VrMuHhw9a_r9Vf1W4DTZBxWXA-WuXXI3Kd5XWK8YFCHbhfBHZzEd0ypSOrGIjiRf0VJC-xAixqEItEyoGsQSe8fvFc5ph0BzyLmkgHu3MCtkATpNNoTd6_2u41U4Slw-Fji69-ONllKwsWKqOSyUZpgtAu_O8OP8vqw.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "schedule_updated",
+          "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
         }
       ]
     }
   ],
-  "fetchedAt": "2026-12-21T20:19:51.720946+02:00",
+  "fetchedAt": "2026-12-21T20:41:31.432673+02:00",
   "scheduleHash": "ed2d9febb1004d0b556b682768e990f531cfff825695814c8be031d29ab066ad",
   "scheduleChangedAt": "2026-12-21T20:09:17.963764+02:00",
   "confirmed": true,
