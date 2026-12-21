@@ -10,13 +10,519 @@
   "officialNoticeSeen": true,
   "telegramMonitor": {
     "channel": "https://t.me/s/poltavaOE",
-    "checkedAt": "2026-12-21T20:12:41.885429+02:00",
-    "available": false,
-    "recentPosts": [],
-    "relevantPosts": []
+    "checkedAt": "2026-12-21T20:16:36.972984+02:00",
+    "available": true,
+    "recentPosts": [
+      {
+        "id": "4707",
+        "url": "https://t.me/poltavaOE/4707",
+        "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 15 грудня 2026 року з 00:00 по 01:00 застосовується ГПВ в обсязі 2 черги. з 01:00 по 03:00 застосовується ГПВ в обсязі 1 черга. з 03:00 по 05:30 застосовується ГПВ в обсязі 2 черги. з 05:30 по 08:00 застосовується ГПВ в обсязі 1.5 черги. з 08:00 по 10:00 застосовується ГПВ в обсязі 3 черги. з 10:00 по 16:00 застосовується ГПВ в обсязі 3.5 черги. з 16:00 по 23:59 застосовується ГПВ в обсязі 4 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-15T12:54:51+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/K-i7p_6nzANwwRDTN4-I7vQsDXK7e7rD4e00sti7RVVdgYk7D3g3X5OejyQSZDIwlcaXTCySFNOHOBycoOfc1IggSFMXmZdYNZBdTXDVhTTOoeLCCq30OajJ5Vb4vvzdkkkwQMtaT3owYMTmEtICUS-hIdvBVQV-N72cJeUZVIu9QeibjakHZWDugqzL5Q9kc0KH9ypbXYTJ-pUr9Te0TWFZ1blFCGPL7Z-lxN1IwFUKnv4AnrFlSjKuFc0_U1C1N0Gqyiha1r5XJnPT-JEPvqa-oo4OXYajmTmwR3w-XEMG6R3LFVkYcnswC_6Bla8QJP9S2QOVVTU4o9J4r9OXIQ.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4708",
+        "url": "https://t.me/poltavaOE/4708",
+        "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 16 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 08:00 застосовується ГПВ в обсязі 2,5 черги. з 08:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-15T19:01:42+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/mnWAV6LVik0JLDj2BwizWvLEgAryBrVKmuZm99BJzSAxKHF_Dv068JZni-4YQG5gme9qAErU4UZXDClR4qsgRdkMigyuQ-zfuBy3Ce7x_2SsCl2RN4hhIyNQxeNmcyKS_idyBg9e2kawqu3EB2vZUq_2G_D08mlBVYfxlA2LI6u-EM94S-4eAZ6lbtTSArfm1wEFQvdfjiOubPmCJ_Bl2TfUW_x9Gelmcy89EHa87kz5rmIByaVYsu-HpbZK_h0UuojzR98PLnm1j2ZvKk7NlxRvlPQcg1gr0DiaXOP9aH8f2bsfmbkkAQ8rYSHYkhwcee6CI7iAjB27ycItI_Kpkw.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4709",
+        "url": "https://t.me/poltavaOE/4709",
+        "text": "",
+        "date": "2026-12-16T06:09:23+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/V-4CBFOtU5nDvEdkwGD9yETWqBQtiETJ8sPu0XFk66UmbgyjbXZSEAq4hzMIeYyv5hy9S3iHYDr8aoztXLJgK1qVHohMAIE_BdvyqVrSA-z_UtHr-ihGzwQpZsdV2P40BMync5M_ZBU0Y2-95A00TDcZVTkuOv02W3f-LhoRp8MgASAq82YCN5immhs2tLSP4dOBR6NXtBdFHm7XFM2-C-Go1WdwyJBBZOzUrm2MHWoJTrToHHmHUr5GfwAs1XEvES5v4DlR47_1PVEhxglLGlNO8qloKdGNUoO-oPenDtHViX2OANTbyqt51y9lLt_C6VunYhRQahVyKzbksy-Vdg.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": false
+      },
+      {
+        "id": "4710",
+        "url": "https://t.me/poltavaOE/4710",
+        "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 16 грудня ➡️ Протягом минулої доби ворог продовжував обстріли енергетичної інфраструктури. Станом на ранок знеструмлена частина споживачів у Вінницькій, Волинській, Дніпропетровській, Донецькій, Сумській, Харківській та Чернігівській областях . ➡️ Енергетики цілодобово працюють над ліквідацією наслідків обстрілів, докладаючи максимум зусиль, аби якомога швидше повернути світло в домівки українців. На жаль, повторні ворожі атаки та постійні повітряні тривоги суттєво ускладнюють роботу ремонтних бригад і подовжують терміни відновлення електропостачання. ➡️ Сьогодні, 16 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії, для промисловості — графіки обмеження потужності. Стежте за актуальною інформацією на офіційних сторінках операторів систем розподілу у ваших регіонах. ➡️ Дякуємо всім енергетикам, які попри постійні обстріли продовжують працювати та повертати світло в оселі українців. ‼️ В Україні працює портал єОпора — єдиний інформаційний ресурс із практичними порадами та актуальною інформацією про підготовку до зими, дер",
+        "date": "2026-12-16T08:14:49+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/HnCorhirKewl7AvXBOaYPzA79JLSreSJrXrsAGjlp0rSTHH_uW6g5SqAt4E4pwK3EbIPva2bIP1WJRPrOr_V2qn67FYN5MqWOBO9qV1PiL4AMAjMinMLGAwF2vV7jC3C6NEuQr7trMszPyp6U8Tlfl6A5p8A9B3dCIgqckLkG0SJ8IRrs5ij_2hHYepWPij63712wRnNswt-Svuf9iv4UP7vbmwSqK7cfhdCjDoACyx0L-a4G7M5hnw0pUpmP_PVk8DcV9RuA9dq3Rxiz0qDJ-rRg9AJf3TIBGUQ2kau4Od7vqB3u4P-RylqoHYWQbeQhbLfFi03ZBcDgx4yZOJ_ZQ",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4711",
+        "url": "https://t.me/poltavaOE/4711",
+        "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 16 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 1 черга. з 00:30 по 03:00 застосовується ГПВ в обсязі 2 черги. з 03:00 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 07:00 застосовується ГПВ в обсязі 1.5 черги. з 07:00 по 08:00 застосовується ГПВ в обсязі 2.5 черги. з 08:00 по 15:00 застосовується ГПВ в обсязі 3.5 черги. з 15:00 по 20:00 застосовується ГПВ в обсязі 4 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-16T12:09:55+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/qDPKjCmg0rTT8J9YJsBHBS7FuhdDWEq_2MStVy5EnULDZ_F0JZpexBdGpjhjltwYgFP-RkEanvMbvAg_csJ8iClylrZsH-sScNZHZxhAQKYA0aCf10-qELEROlhgDkHXL7bD9Ilmx4dLKB7OcerUxixue_lVcPChmd_K3X-N4IvKh3Amnh47Jd6W9q7evxRdTonWrxJVaLCW76f72GXt13GxmzntHZ3pC-NL3X30I6SxEj-9X1p4YD7jKOHMNjxTWb_h2MoiRevjvDwIWq9JiEN-LSfIiSsz37CLdLv8dI4rF3FzhqY_4qp_5BJjGfVqJYYx_XBCL1ouK8CFdGzdgA.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4712",
+        "url": "https://t.me/poltavaOE/4712",
+        "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 16 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 1 черга. з 00:30 по 03:00 застосовується ГПВ в обсязі 2 черги. з 03:00 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 07:00 застосовується ГПВ в обсязі 1.5 черги. з 07:00 по 08:00 застосовується ГПВ в обсязі 2.5 черги. з 08:00 по 15:00 застосовується ГПВ в обсязі 3.5 черги. з 15:00 по 23:59 застосовується ГПВ в обсязі 4 черги.",
+        "date": "2026-12-16T15:53:50+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/rUqC3ceXs25QFudZz5ZD9mb1ebQ5B5F61j4f8NpojTOjoXYLoK3YAqebF64JfOkX35Kw8n2TJzSldeyUSYQLVE91RbIahWdQbTuZY71f8w7_rRIIkSZ37Bd337wCmE94gmUKItrd0YOQcBThBaDqPgxow9nch5y2TGoA7LzAJU5y8KQuRxjW5CnMVbUetCf4y-hOKvp1Mhf5bh6RkxZDfCBfFi7w-sSthPqpjghi_KFnYJL9pa1fdo41OoGIlxbwtrQsjdCZc0wgLlUDBYVd1AivijYDqcz9jrnMRDgRQ4HHymeP7sjwiwklaPZjugJJXUPFa4op73QNIT8HAKuMLQ.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4713",
+        "url": "https://t.me/poltavaOE/4713",
+        "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 17 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 08:00 застосовується ГПВ в обсязі 2.5 черги. з 08:00 по 20:00 застосовується ГПВ в обсязі 3.5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-16T17:44:13+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/XlZaWU_pEGwP3K26DUw6Yz-aSKmajb29eOtOF2TrjGro-YeHQAi9jYMBtVAyB2yJHA5msNKuZysB8V6eTROXFoyVKwYV0_dTpoj6dr1Prgf9q6RTqey-llXH2pEIUfQ6H68yx6LJhw-TJWxlR3T9Y4i_atsiaQDG3oKRwZBNoRZhOIYSlWKaInwJYKNAKVfKADU8jY-sBBoO2kmfUon5DLvdFqL1-OtgQuc6BdiZC0ihzyps8YvY-702GZQkYlGj6fsZ4znQ4RVwoUkUZ6wDXXBfGF8iEBHE_0dz0OxFskkaqscjpyQVRX-KS9637TotfjABH-m_iiuipIm1vzJ5oQ.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4714",
+        "url": "https://t.me/poltavaOE/4714",
+        "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 17 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 3 черги. з 00:30 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 07:00 застосовується ГПВ в обсязі 2.5 черги. з 07:00 по 23:59 застосовується ГПВ в обсязі 3.5 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-17T05:42:46+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/KiBMLd0eBSKle6F9O68WV9QhLyRTrdnlTqWYEjDIVfrVH-CMPlIFVXEQzmicEyY2E4jL756cmCUQnxHkUv8_3rUqYfqF9XHYS-lMom0_cd9LDB25ohf8dZsCW-GUJt29DqcTYZ-NaZh6sdEIQ-IwnKzT8ZNqs6MSLiO9g2WXI49OX5zxuT_z0Y5TI_UwfWAUPUqiIu9_vPt2ObNfvX4QtIN-L1MeGpEgpFP6pJbkyX8vveMFJHfZeLTPe9UTvRmzLOEQOhQBZfwDlSDiyGWp0dT-c6G0_C3zE7gsXOr5QhMGcRSmJDeaPvCvBonvHh06vd4B3IX4OVoCxZnRMLd-0g.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4716",
+        "url": "https://t.me/poltavaOE/4716",
+        "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 17 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 3 черги. з 00:30 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 07:00 застосовується ГПВ в обсязі 2.5 черги. з 07:00 по 09:30 застосовується ГПВ в обсязі 3.5 черги. з 09:30 по 23:59 застосовується ГПВ в обсязі 4 черги.",
+        "date": "2026-12-17T06:32:02+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/EbeGP8xLvKegX06w57gGb_0nM7n83LDz3eSjD8ilfDCwYoZsI0s7AJX39ouFeFIHSacj2kna4XaKSBwPPzuVqJDUzXgKV28oWyd7RUBiJsFsmqcwiahn93cdGvKalyI4mYQ9CSKFQi7uKJ2coLJNcqSDmgZWsdjrlDX3QrwTI2sch2MVIZwSmKR1JGINgrCsLLsKdn-6pfTB8sTaPq035aEGq5C5ogZe8HsxY766B-k0cgRqwcP7ZmBgGkwYgRqMMAjawQD3pbX-ccO3qOfnmQIGTxuVFVj1XHU5K4ZsWfisjSF_e8t8E994ht8GYZHh8m_OOy9YzE8b4De-xHT23Q.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4717",
+        "url": "https://t.me/poltavaOE/4717",
+        "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 17 грудня ➡️ Протягом минулої доби ворог продовжував атакувати енергетичну інфраструктуру України. Станом на ранок частина споживачів залишається без електропостачання у Вінницькій, Дніпропетровській, Донецькій, Запорізькій, Миколаївській, Харківській та Херсонській областях. ➡️ Ремонтні бригади енергетиків працюють цілодобово, докладаючи максимум зусиль для якнайшвидшого відновлення електропостачання. Водночас через загрозу повторних ударів та повітряні тривоги енергетики змушені переривати відновлювальні роботи, що збільшує час повернення світла в оселі українців. ➡️ Сьогодні, 17 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії, для промисловості — графіки обмеження потужності. Стежте за актуальною інформацією на офіційних сторінках операторів систем розподілу у ваших регіонах. ➡️ Дякуємо всім енергетикам, які попри постійні обстріли та складні умови щодня працюють над відновленням електропостачання в домівках українців. ‼️ В Україні працює портал єОпора — єдиний інформаційний ресурс із практичними порадами та актуаль",
+        "date": "2026-12-17T09:31:56+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/IzDOOW_L0e08E-hUT2EZCSrSW8G2o18BOLi8WIRo_-KhCOawsOi8hcEcpqtDTBOQ9GZmJ9CDSvWxEVG2huaIbCAz2zHuy96LM2Rs-4Q-dSCgPtPzF1SRmiwaxXAOcx1McCX9aE_AZn1G-WcDflwxbBq0THiBkeqMSig3KXe-QAJt9FhnxEcy4FPruFP9JQ7MTQVJZ3_TblDbbX4UDCYa5cHMYy7UaESai3yBV65m8gHbM6pUzxB98H_waQlJ0y1m89Pf5Y2uMCUFjLLiujx6bwZDjIaaYtbwX7rRwRYRyTGmAz7EgP85tHjm1vIeZVyEnKG1XNIjd_oy_RrkZFJ1OQ",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4718",
+        "url": "https://t.me/poltavaOE/4718",
+        "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 18 грудня 2026 року з 00:00 по 6:00 застосовується ГПВ в обсязі 2черги. з 06:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-17T19:20:04+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/lIjxPqTALMPACob8K8D0_0hIg7uLW6Q7eWQBDCFCPdCVxB3ffACFZ_YD9z7xkDKjkgrHxB0CWhaCx9YVpH2ulOjnTGT4ewiiYrKc5USX-VGDEIHPud2Lc-eM8FmCr4ng4EB4Dl8Vj3zqEatoISwv5DGyo_ATbphBctkskuT8-E9f1Gu7hH4y7WTnJ3MPEhzmkJoaNxNsGqAHipvMBhU9NBSSB9F38oCfM2YBrRboWCFmObmtqbTrk4nIfBsdZb3aDfEG8kI9klxUmB376XfSTlRsUiRWdviousfrH8HvUKahxvteruyxdOeBwBSHbKMQtILOuhcdnPjBUqc1nFNlWw.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4719",
+        "url": "https://t.me/poltavaOE/4719",
+        "text": "",
+        "date": "2026-12-18T06:11:01+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/Lf9H5Ylc4yZKrpiMWxfI6ssQBE4cxoPGjbN385dZk576leN7enn6-QKLJ2c0eLSQbtlH8QBuW9rM-l_jgAzjcimKNMxTJYyOHl-eXh-r1I_XLVwTa1LkPUiKCWl4NfcKr9FunMK_RU9i0USCdNyxXvi8OMDsEHcEdZvTvuPLOih3l-b_ih34otSdz7VVwXJ_AZPDzzytrAQPiPXeZsfmleBxxBtrSnpfLzBL0q2Ag9rhLepv20ggPQj5ysv6Q5kiJ1QqWFfALXDsrY8iwha5_wMs0dyOxRUfbPn2N7ajb29r-VwPgilLrWnmTcc0JQfMMRILubE0p1465NizMEIWIQ.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": false
+      },
+      {
+        "id": "4720",
+        "url": "https://t.me/poltavaOE/4720",
+        "text": "Про електробезпеку – дітям! Найближчим часом школярів очікують зимові канікули, час прогулянок та активного відпочинку на свіжому повітрі. Аби канікули були вдалими та безпечними, батькам та педагогам слід нагадати дітям правила поведінки поблизу енергооб’єктів. АТ «ПОЛТАВАОБЛЕНЕРГО» звертається до дорослих та дітей з проханням неухильно дотримуватися правил техніки безпеки під час перебування в місцях проходження ліній електропередачі. Згідно з Правилами охорони електричних мереж, для забезпечення, створення і збереження нормальних умов експлуатації електричних мереж і запобіганню нещасним випадкам, встановлені охоронні зони у вигляді земельних ділянок і повітряного простору, обмежених вертикальними площинами по обидва боки ліній від крайніх дротів за невідхиленого їх положення на відстані для ліній напругою: до 1 кВ – 2 метри; 35 кВ – 15 метрів; 154 кВ – 25 метрів; до 20 кВ – 10 метрів; 110 кВ – 20 метрів; 330 кВ – 30 метрів. Детальніше",
+        "date": "2026-12-18T07:51:48+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/v_w0q1Wo6kbSqq23HP8TcyoQ78vtiW9HdJb7s4XdFX9gtZneCv8Gi5eUWCiprKuTGBg3jg5EPtZqJ-fuKa_R9iPqFEFPUQY2KKLA8vZm_A1tUTSS7crzOD1U1dmQ2-9PLwV-Gv-hMJrY7fAZtqrDbyeT02kvt_og3KVJyKnvICXh60BJMIhVK9-2vk08d2NPQc4VaeU3Jwpjx3ZfGKmEE6JjGvshMlKfrR_PXyg3ngUjrU2x2k6Qp4csZQOprT6WL2Ng0nw5gfeJ2S0HY_Sgx-ZtBBJOSecNeW43XedGPvqhGN5mDw_D4rrsyhB4K-NcvqzZFD_1R60-Eg82lu17Ig.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": false
+      },
+      {
+        "id": "4721",
+        "url": "https://t.me/poltavaOE/4721",
+        "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 18 грудня ➡️ Протягом минулої доби ворог продовжував атакувати енергетичну інфраструктуру України. Станом на ранок частина споживачів залишається без електропостачання у Дніпропетровській, Житомирській, Запорізькій, Полтавській, Рівненській, Харківській та Херсонській областях. ➡️ Енергетики цілодобово працюють над ліквідацією наслідків обстрілів, щоб якнайшвидше повернути світло в домівки українців. Водночас повторні ворожі атаки та постійні повітряні тривоги суттєво ускладнюють роботу ремонтних бригад і подовжують терміни відновлення електропостачання. ➡️ Сьогодні, 18 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії , для промисловості — графіки обмеження потужності. Стежте за актуальною інформацією на офіційних сторінках операторів систем розподілу у ваших регіонах. Дякуємо всім енергетикам, які попри постійні обстріли продовжують працювати та повертати світло в оселі українців. ‼️ В Україні працює портал єОпора — єдиний інформаційний ресурс із практичними порадами та актуальною інформацією про підготовку до зими, де",
+        "date": "2026-12-18T08:35:43+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/WoksHTlAN8CssLplX3cU2nTLu2hPTbktYpC0vVAgi985y4ee01AJLjKuq57bFN-nq9xEixH_uGaNiYxLB09IQp2exqhF99CdBH88HuwtBiR640YVYgQW5sVpdroEMTwC5NH07ddQuizDOfRcWimfGdolepEM9kF02oQz6K_C5vWKHJ4RP4M84_uFfnLhLPyCn7dOJ8SIvfbuH3eHW2Xf4jTIGfTNYRdkZvfZ-kP-Db3qGqSwn2Q1jsOdhNc0b98RrpoCKOrE_dQhQdyk5h0TrcA6RnWgJ6neYHFC3ff3S-upN3Emmy6vgQWpVTf9otJCoG9j6oqMq5VleOnzdRRqhA",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4723",
+        "url": "https://t.me/poltavaOE/4723",
+        "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 18 грудня 2026 року з 00:00 по 03:30 застосовується ГПВ в обсязі 2 черги. з 03:30 по 04:00 застосовується ГПВ в обсязі 1 черга. з 05:30 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 09:00 застосовується ГПВ в обсязі 2 черги. з 09:00 по 09:30 застосовується ГПВ в обсязі 2.5 черги. з 09:30 по 11:00 застосовується ГПВ в обсязі 3.5 черги. з 11:00 по 14:00 застосовується ГПВ в обсязі 3 черги. з 14:00 по 23:59 застосовується ГПВ в обсязі 3.5 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-18T11:55:44+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/eSaB9GlIpwfHKVbibZMEbRGkqPH1DJozKULqzybCQ-Fi6jONBpLGf44NEIuGepGljo9pMl9yYucYcjSg2BBY9jFvqQBs4B1CTdOKcIESW4X8wuUE8rWGwkl-AWJ3s0Fg-MpB5HT5oBciTJBXDgSFyjc1D7cXYovqA96NbiuAdvwP-LfbP7a7KjwT85MeBKeRStiz70ExnQpJTAS-noMYh4xH-1mj4BSyZr6v-1Sr2Ijfq75C0TcRXKsE8ZqW0Yuom4GJbNsO57TIkj1mpcGhO1J0CtImc-8NZ2AnSFXdIUjpkni1fotnqfvhYov-heoIZP0bXsm6zxkiGNOGcCwnxw.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4724",
+        "url": "https://t.me/poltavaOE/4724",
+        "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 19 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 20:00 застосовується ГПВ в обсязі 3.5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги.. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-18T18:23:14+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/UN3nTv-muGiraHGUNaP56pWUQmqi5QPFf26zrUv7CwD2uh-zbf7LbBzahPbjz9UhV-1IVO5YlCKumzgu86psmSvzD1kpfuxWb2PTwXnAF19c-96W25qEwHJ3biBUFUkUfx2QKrYVxemvuqhxl0byPyRlKYXDxlM3SHi8CtccKzPUJL5UXjionidCBxZcjCWTSWsrdLi9QM1k_MkPeCnTJOuJGKtdnbLEh0mqipNUpMevEpduIPJ0aIRoNgyMvK394o5FZ2XBJFpdPl4TcUz3vV0o4HpSmB3fvrcg8vqantSwI5B2VmEeqM92_7hjn76rhIZJROs_Fa5TJdY6Qm5C3g.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4725",
+        "url": "https://t.me/poltavaOE/4725",
+        "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 20 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 1,5черги. з 06:00 по 10:00 застосовується ГПВ в обсязі 2 черги. з 10:00 по 20:00 застосовується ГПВ в обсязі 3 черги.. з 20:00 по 23:59 застосовується ГПВ в обсязі 2 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-19T17:27:08+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/mEsn1bIBonvwfOGFID3lWL7SdBn2fN8j42mm6qf9jSlFwcwKRPiff6F9_KCb106eb129PkRiCmXTxh7xsDP_kAZEqJ-R6_4olfGE3QxeNM8j4r2NYIlXLSfH8k3z0zIpIO77JTmuG_jWE4Da_CZHoJ04wzEC3_PXh5T-TAk_0weS-2bSqw41TcqOevIpb-pvx4Ek8XjDohPm71XQBtm3sF44fhsayF_GW5T0KcMmyQaBRdB19sM4sVjKFBokz9Mvwlg_E2zvZrWa_3_ck8Xy9xvTUwF6T4n2r4rRqp7gVTs63yUY5tdOpgRdsIvpx4Ar9x-Hh4ryKn10PZ2uarktaQ.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4726",
+        "url": "https://t.me/poltavaOE/4726",
+        "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 21 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 1 черги. з 06:00 по 8:00 застосовується ГПВ в обсязі 2,5 черги. з 8:00 по 14: 00 застосовується ГПВ в обсязі 3 черги. з 14:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 в обсязі 2,5 черги.Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-20T17:46:23+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/b20EkC6Sxtkp7fltRne_VJZ5jD8lWg8RG70x3-AX3QhlNtB7v8nOGIVRYxXVOkFKs_Te5u4yUmkt19quCxIyyYrKrRtePxSiRCf1dSXxZ_qOZTIteEndRSAJ3ArSRdUGRKZgJzbEsxmHgsAtqdqp8hx_2G7-7m0C9BN-kYq950wqAkWqD5zYABPJ72D6w1q4Cj3W-cZ3JO0zKcXfX4-cf4IUPDYD5nPhmiQFq8Nx9TgrPhPeXSrdDdUZ5OSWM0nKRn8pRyrqk33-ovDhs9lYEUKHOIxMkyU9RA030qwyKiPEB_MRWoHW3-tnENdVQtf2u7sumwI3ulFhDlD10AHbNA.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4727",
+        "url": "https://t.me/poltavaOE/4727",
+        "text": "",
+        "date": "2026-12-21T05:44:47+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/EjmfTy9kL9h0kIkxMSGD_zb8XyvPX8cOQ02W6naXtki1NxdI4PAdMK5v0X0EuSpPpk3PBpe37KdQcKGj7J0kHJ3Izr2racc9CyHO4JIIrwAnMi-I0wbuZuyr2EU1O6pcWI4E_VyyASAW48aAd7Q8MkduDGurxINFyfUwC21E2tXC1hbARhlgHVz_WMVJDjCd5N984ySpmRUoAtRUhJGD6CmP3t2ajYohnd5A8aRJ2zvYwnWu-LKNuiEkhYPC3YhdThgHv4Y-7rXdpDZFgXz90f6VyoQoLsyrck4gszV1CwrlJ19IJLJxkO1W3b71yJuV-OFperpjysbnAiL-OHn3Xg.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": false
+      },
+      {
+        "id": "4728",
+        "url": "https://t.me/poltavaOE/4728",
+        "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 21 грудня ➡️ Ворог продовжує атакувати енергетичну інфраструктуру України. Лише протягом минулого тижня росія здійснила понад 130 цілеспрямованих атак. Загалом за цей період зафіксовано майже 260 інцидентів , що призвели до пошкодження енергетичної та нафтогазової інфраструктури. ➡️ Внаслідок обстрілів енергетичної інфраструктури та бойових дій знеструмлена частина споживачів у Дніпропетровській, Донецькій, Полтавській, Запорізькій, Тернопільській Сумській та Харківській областях. ➡️ Енергетики цілодобово працюють над ліквідацією наслідків обстрілів, щоб якнайшвидше повернути світло в домівки українців. Водночас повторні ворожі атаки та постійні повітряні тривоги суттєво ускладнюють роботу ремонтних бригад і подовжують терміни відновлення електропостачання. ➡️ Вчора у Запорізькій області під час виконання службових обов’язків бригада енергетиків потрапила під атаки ворожих дронів. На щастя, обійшлося без постраждалих. ➡️ Сьогодні, 21 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії, для промисловості — графіки обмеження",
+        "date": "2026-12-21T08:42:37+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/vmlt_X6e6pnCA-IK_LHZnI7Q0XOgYUCbFlwlPDkjsTNs7713s7hSjN0qm2plXnUOBiBLHJv1ETAo_quufiW7vCFCQ1jonevVLocvB7hFlPNm8fPJe9ounCgGPddwxHbjQrRG2vwdhv2xR4EPrSXUL_hoshiz2SLM20dwEv18gYgrWeyMIcDrmlzEE5ViYq5AEyGaI9JfA7kYPBiJ0fYyfEmadAJefqPTV3t_wWwpkrRYX6AkkKYlu0NJcG1x0snrwHTIByqO0oE6nqxa0WSuHNJVwS6xzGqC6f8GHrBbDHHXsf8Jcln318fVCjfMOqaHxc3Jm6ANDIDFFNrmIrBe_Q",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      }
+    ],
+    "relevantPosts": [
+      {
+        "id": "4707",
+        "url": "https://t.me/poltavaOE/4707",
+        "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 15 грудня 2026 року з 00:00 по 01:00 застосовується ГПВ в обсязі 2 черги. з 01:00 по 03:00 застосовується ГПВ в обсязі 1 черга. з 03:00 по 05:30 застосовується ГПВ в обсязі 2 черги. з 05:30 по 08:00 застосовується ГПВ в обсязі 1.5 черги. з 08:00 по 10:00 застосовується ГПВ в обсязі 3 черги. з 10:00 по 16:00 застосовується ГПВ в обсязі 3.5 черги. з 16:00 по 23:59 застосовується ГПВ в обсязі 4 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-15T12:54:51+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/K-i7p_6nzANwwRDTN4-I7vQsDXK7e7rD4e00sti7RVVdgYk7D3g3X5OejyQSZDIwlcaXTCySFNOHOBycoOfc1IggSFMXmZdYNZBdTXDVhTTOoeLCCq30OajJ5Vb4vvzdkkkwQMtaT3owYMTmEtICUS-hIdvBVQV-N72cJeUZVIu9QeibjakHZWDugqzL5Q9kc0KH9ypbXYTJ-pUr9Te0TWFZ1blFCGPL7Z-lxN1IwFUKnv4AnrFlSjKuFc0_U1C1N0Gqyiha1r5XJnPT-JEPvqa-oo4OXYajmTmwR3w-XEMG6R3LFVkYcnswC_6Bla8QJP9S2QOVVTU4o9J4r9OXIQ.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4708",
+        "url": "https://t.me/poltavaOE/4708",
+        "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 16 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 08:00 застосовується ГПВ в обсязі 2,5 черги. з 08:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-15T19:01:42+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/mnWAV6LVik0JLDj2BwizWvLEgAryBrVKmuZm99BJzSAxKHF_Dv068JZni-4YQG5gme9qAErU4UZXDClR4qsgRdkMigyuQ-zfuBy3Ce7x_2SsCl2RN4hhIyNQxeNmcyKS_idyBg9e2kawqu3EB2vZUq_2G_D08mlBVYfxlA2LI6u-EM94S-4eAZ6lbtTSArfm1wEFQvdfjiOubPmCJ_Bl2TfUW_x9Gelmcy89EHa87kz5rmIByaVYsu-HpbZK_h0UuojzR98PLnm1j2ZvKk7NlxRvlPQcg1gr0DiaXOP9aH8f2bsfmbkkAQ8rYSHYkhwcee6CI7iAjB27ycItI_Kpkw.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4710",
+        "url": "https://t.me/poltavaOE/4710",
+        "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 16 грудня ➡️ Протягом минулої доби ворог продовжував обстріли енергетичної інфраструктури. Станом на ранок знеструмлена частина споживачів у Вінницькій, Волинській, Дніпропетровській, Донецькій, Сумській, Харківській та Чернігівській областях . ➡️ Енергетики цілодобово працюють над ліквідацією наслідків обстрілів, докладаючи максимум зусиль, аби якомога швидше повернути світло в домівки українців. На жаль, повторні ворожі атаки та постійні повітряні тривоги суттєво ускладнюють роботу ремонтних бригад і подовжують терміни відновлення електропостачання. ➡️ Сьогодні, 16 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії, для промисловості — графіки обмеження потужності. Стежте за актуальною інформацією на офіційних сторінках операторів систем розподілу у ваших регіонах. ➡️ Дякуємо всім енергетикам, які попри постійні обстріли продовжують працювати та повертати світло в оселі українців. ‼️ В Україні працює портал єОпора — єдиний інформаційний ресурс із практичними порадами та актуальною інформацією про підготовку до зими, дер",
+        "date": "2026-12-16T08:14:49+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/HnCorhirKewl7AvXBOaYPzA79JLSreSJrXrsAGjlp0rSTHH_uW6g5SqAt4E4pwK3EbIPva2bIP1WJRPrOr_V2qn67FYN5MqWOBO9qV1PiL4AMAjMinMLGAwF2vV7jC3C6NEuQr7trMszPyp6U8Tlfl6A5p8A9B3dCIgqckLkG0SJ8IRrs5ij_2hHYepWPij63712wRnNswt-Svuf9iv4UP7vbmwSqK7cfhdCjDoACyx0L-a4G7M5hnw0pUpmP_PVk8DcV9RuA9dq3Rxiz0qDJ-rRg9AJf3TIBGUQ2kau4Od7vqB3u4P-RylqoHYWQbeQhbLfFi03ZBcDgx4yZOJ_ZQ",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4711",
+        "url": "https://t.me/poltavaOE/4711",
+        "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 16 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 1 черга. з 00:30 по 03:00 застосовується ГПВ в обсязі 2 черги. з 03:00 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 07:00 застосовується ГПВ в обсязі 1.5 черги. з 07:00 по 08:00 застосовується ГПВ в обсязі 2.5 черги. з 08:00 по 15:00 застосовується ГПВ в обсязі 3.5 черги. з 15:00 по 20:00 застосовується ГПВ в обсязі 4 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-16T12:09:55+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/qDPKjCmg0rTT8J9YJsBHBS7FuhdDWEq_2MStVy5EnULDZ_F0JZpexBdGpjhjltwYgFP-RkEanvMbvAg_csJ8iClylrZsH-sScNZHZxhAQKYA0aCf10-qELEROlhgDkHXL7bD9Ilmx4dLKB7OcerUxixue_lVcPChmd_K3X-N4IvKh3Amnh47Jd6W9q7evxRdTonWrxJVaLCW76f72GXt13GxmzntHZ3pC-NL3X30I6SxEj-9X1p4YD7jKOHMNjxTWb_h2MoiRevjvDwIWq9JiEN-LSfIiSsz37CLdLv8dI4rF3FzhqY_4qp_5BJjGfVqJYYx_XBCL1ouK8CFdGzdgA.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4712",
+        "url": "https://t.me/poltavaOE/4712",
+        "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 16 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 1 черга. з 00:30 по 03:00 застосовується ГПВ в обсязі 2 черги. з 03:00 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 07:00 застосовується ГПВ в обсязі 1.5 черги. з 07:00 по 08:00 застосовується ГПВ в обсязі 2.5 черги. з 08:00 по 15:00 застосовується ГПВ в обсязі 3.5 черги. з 15:00 по 23:59 застосовується ГПВ в обсязі 4 черги.",
+        "date": "2026-12-16T15:53:50+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/rUqC3ceXs25QFudZz5ZD9mb1ebQ5B5F61j4f8NpojTOjoXYLoK3YAqebF64JfOkX35Kw8n2TJzSldeyUSYQLVE91RbIahWdQbTuZY71f8w7_rRIIkSZ37Bd337wCmE94gmUKItrd0YOQcBThBaDqPgxow9nch5y2TGoA7LzAJU5y8KQuRxjW5CnMVbUetCf4y-hOKvp1Mhf5bh6RkxZDfCBfFi7w-sSthPqpjghi_KFnYJL9pa1fdo41OoGIlxbwtrQsjdCZc0wgLlUDBYVd1AivijYDqcz9jrnMRDgRQ4HHymeP7sjwiwklaPZjugJJXUPFa4op73QNIT8HAKuMLQ.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4713",
+        "url": "https://t.me/poltavaOE/4713",
+        "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 17 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 08:00 застосовується ГПВ в обсязі 2.5 черги. з 08:00 по 20:00 застосовується ГПВ в обсязі 3.5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-16T17:44:13+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/XlZaWU_pEGwP3K26DUw6Yz-aSKmajb29eOtOF2TrjGro-YeHQAi9jYMBtVAyB2yJHA5msNKuZysB8V6eTROXFoyVKwYV0_dTpoj6dr1Prgf9q6RTqey-llXH2pEIUfQ6H68yx6LJhw-TJWxlR3T9Y4i_atsiaQDG3oKRwZBNoRZhOIYSlWKaInwJYKNAKVfKADU8jY-sBBoO2kmfUon5DLvdFqL1-OtgQuc6BdiZC0ihzyps8YvY-702GZQkYlGj6fsZ4znQ4RVwoUkUZ6wDXXBfGF8iEBHE_0dz0OxFskkaqscjpyQVRX-KS9637TotfjABH-m_iiuipIm1vzJ5oQ.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4714",
+        "url": "https://t.me/poltavaOE/4714",
+        "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 17 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 3 черги. з 00:30 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 07:00 застосовується ГПВ в обсязі 2.5 черги. з 07:00 по 23:59 застосовується ГПВ в обсязі 3.5 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-17T05:42:46+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/KiBMLd0eBSKle6F9O68WV9QhLyRTrdnlTqWYEjDIVfrVH-CMPlIFVXEQzmicEyY2E4jL756cmCUQnxHkUv8_3rUqYfqF9XHYS-lMom0_cd9LDB25ohf8dZsCW-GUJt29DqcTYZ-NaZh6sdEIQ-IwnKzT8ZNqs6MSLiO9g2WXI49OX5zxuT_z0Y5TI_UwfWAUPUqiIu9_vPt2ObNfvX4QtIN-L1MeGpEgpFP6pJbkyX8vveMFJHfZeLTPe9UTvRmzLOEQOhQBZfwDlSDiyGWp0dT-c6G0_C3zE7gsXOr5QhMGcRSmJDeaPvCvBonvHh06vd4B3IX4OVoCxZnRMLd-0g.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4716",
+        "url": "https://t.me/poltavaOE/4716",
+        "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 17 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 3 черги. з 00:30 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 07:00 застосовується ГПВ в обсязі 2.5 черги. з 07:00 по 09:30 застосовується ГПВ в обсязі 3.5 черги. з 09:30 по 23:59 застосовується ГПВ в обсязі 4 черги.",
+        "date": "2026-12-17T06:32:02+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/EbeGP8xLvKegX06w57gGb_0nM7n83LDz3eSjD8ilfDCwYoZsI0s7AJX39ouFeFIHSacj2kna4XaKSBwPPzuVqJDUzXgKV28oWyd7RUBiJsFsmqcwiahn93cdGvKalyI4mYQ9CSKFQi7uKJ2coLJNcqSDmgZWsdjrlDX3QrwTI2sch2MVIZwSmKR1JGINgrCsLLsKdn-6pfTB8sTaPq035aEGq5C5ogZe8HsxY766B-k0cgRqwcP7ZmBgGkwYgRqMMAjawQD3pbX-ccO3qOfnmQIGTxuVFVj1XHU5K4ZsWfisjSF_e8t8E994ht8GYZHh8m_OOy9YzE8b4De-xHT23Q.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4717",
+        "url": "https://t.me/poltavaOE/4717",
+        "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 17 грудня ➡️ Протягом минулої доби ворог продовжував атакувати енергетичну інфраструктуру України. Станом на ранок частина споживачів залишається без електропостачання у Вінницькій, Дніпропетровській, Донецькій, Запорізькій, Миколаївській, Харківській та Херсонській областях. ➡️ Ремонтні бригади енергетиків працюють цілодобово, докладаючи максимум зусиль для якнайшвидшого відновлення електропостачання. Водночас через загрозу повторних ударів та повітряні тривоги енергетики змушені переривати відновлювальні роботи, що збільшує час повернення світла в оселі українців. ➡️ Сьогодні, 17 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії, для промисловості — графіки обмеження потужності. Стежте за актуальною інформацією на офіційних сторінках операторів систем розподілу у ваших регіонах. ➡️ Дякуємо всім енергетикам, які попри постійні обстріли та складні умови щодня працюють над відновленням електропостачання в домівках українців. ‼️ В Україні працює портал єОпора — єдиний інформаційний ресурс із практичними порадами та актуаль",
+        "date": "2026-12-17T09:31:56+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/IzDOOW_L0e08E-hUT2EZCSrSW8G2o18BOLi8WIRo_-KhCOawsOi8hcEcpqtDTBOQ9GZmJ9CDSvWxEVG2huaIbCAz2zHuy96LM2Rs-4Q-dSCgPtPzF1SRmiwaxXAOcx1McCX9aE_AZn1G-WcDflwxbBq0THiBkeqMSig3KXe-QAJt9FhnxEcy4FPruFP9JQ7MTQVJZ3_TblDbbX4UDCYa5cHMYy7UaESai3yBV65m8gHbM6pUzxB98H_waQlJ0y1m89Pf5Y2uMCUFjLLiujx6bwZDjIaaYtbwX7rRwRYRyTGmAz7EgP85tHjm1vIeZVyEnKG1XNIjd_oy_RrkZFJ1OQ",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4718",
+        "url": "https://t.me/poltavaOE/4718",
+        "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 18 грудня 2026 року з 00:00 по 6:00 застосовується ГПВ в обсязі 2черги. з 06:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-17T19:20:04+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/lIjxPqTALMPACob8K8D0_0hIg7uLW6Q7eWQBDCFCPdCVxB3ffACFZ_YD9z7xkDKjkgrHxB0CWhaCx9YVpH2ulOjnTGT4ewiiYrKc5USX-VGDEIHPud2Lc-eM8FmCr4ng4EB4Dl8Vj3zqEatoISwv5DGyo_ATbphBctkskuT8-E9f1Gu7hH4y7WTnJ3MPEhzmkJoaNxNsGqAHipvMBhU9NBSSB9F38oCfM2YBrRboWCFmObmtqbTrk4nIfBsdZb3aDfEG8kI9klxUmB376XfSTlRsUiRWdviousfrH8HvUKahxvteruyxdOeBwBSHbKMQtILOuhcdnPjBUqc1nFNlWw.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4721",
+        "url": "https://t.me/poltavaOE/4721",
+        "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 18 грудня ➡️ Протягом минулої доби ворог продовжував атакувати енергетичну інфраструктуру України. Станом на ранок частина споживачів залишається без електропостачання у Дніпропетровській, Житомирській, Запорізькій, Полтавській, Рівненській, Харківській та Херсонській областях. ➡️ Енергетики цілодобово працюють над ліквідацією наслідків обстрілів, щоб якнайшвидше повернути світло в домівки українців. Водночас повторні ворожі атаки та постійні повітряні тривоги суттєво ускладнюють роботу ремонтних бригад і подовжують терміни відновлення електропостачання. ➡️ Сьогодні, 18 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії , для промисловості — графіки обмеження потужності. Стежте за актуальною інформацією на офіційних сторінках операторів систем розподілу у ваших регіонах. Дякуємо всім енергетикам, які попри постійні обстріли продовжують працювати та повертати світло в оселі українців. ‼️ В Україні працює портал єОпора — єдиний інформаційний ресурс із практичними порадами та актуальною інформацією про підготовку до зими, де",
+        "date": "2026-12-18T08:35:43+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/WoksHTlAN8CssLplX3cU2nTLu2hPTbktYpC0vVAgi985y4ee01AJLjKuq57bFN-nq9xEixH_uGaNiYxLB09IQp2exqhF99CdBH88HuwtBiR640YVYgQW5sVpdroEMTwC5NH07ddQuizDOfRcWimfGdolepEM9kF02oQz6K_C5vWKHJ4RP4M84_uFfnLhLPyCn7dOJ8SIvfbuH3eHW2Xf4jTIGfTNYRdkZvfZ-kP-Db3qGqSwn2Q1jsOdhNc0b98RrpoCKOrE_dQhQdyk5h0TrcA6RnWgJ6neYHFC3ff3S-upN3Emmy6vgQWpVTf9otJCoG9j6oqMq5VleOnzdRRqhA",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4723",
+        "url": "https://t.me/poltavaOE/4723",
+        "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 18 грудня 2026 року з 00:00 по 03:30 застосовується ГПВ в обсязі 2 черги. з 03:30 по 04:00 застосовується ГПВ в обсязі 1 черга. з 05:30 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 09:00 застосовується ГПВ в обсязі 2 черги. з 09:00 по 09:30 застосовується ГПВ в обсязі 2.5 черги. з 09:30 по 11:00 застосовується ГПВ в обсязі 3.5 черги. з 11:00 по 14:00 застосовується ГПВ в обсязі 3 черги. з 14:00 по 23:59 застосовується ГПВ в обсязі 3.5 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-18T11:55:44+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/eSaB9GlIpwfHKVbibZMEbRGkqPH1DJozKULqzybCQ-Fi6jONBpLGf44NEIuGepGljo9pMl9yYucYcjSg2BBY9jFvqQBs4B1CTdOKcIESW4X8wuUE8rWGwkl-AWJ3s0Fg-MpB5HT5oBciTJBXDgSFyjc1D7cXYovqA96NbiuAdvwP-LfbP7a7KjwT85MeBKeRStiz70ExnQpJTAS-noMYh4xH-1mj4BSyZr6v-1Sr2Ijfq75C0TcRXKsE8ZqW0Yuom4GJbNsO57TIkj1mpcGhO1J0CtImc-8NZ2AnSFXdIUjpkni1fotnqfvhYov-heoIZP0bXsm6zxkiGNOGcCwnxw.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4724",
+        "url": "https://t.me/poltavaOE/4724",
+        "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 19 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 20:00 застосовується ГПВ в обсязі 3.5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги.. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-18T18:23:14+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/UN3nTv-muGiraHGUNaP56pWUQmqi5QPFf26zrUv7CwD2uh-zbf7LbBzahPbjz9UhV-1IVO5YlCKumzgu86psmSvzD1kpfuxWb2PTwXnAF19c-96W25qEwHJ3biBUFUkUfx2QKrYVxemvuqhxl0byPyRlKYXDxlM3SHi8CtccKzPUJL5UXjionidCBxZcjCWTSWsrdLi9QM1k_MkPeCnTJOuJGKtdnbLEh0mqipNUpMevEpduIPJ0aIRoNgyMvK394o5FZ2XBJFpdPl4TcUz3vV0o4HpSmB3fvrcg8vqantSwI5B2VmEeqM92_7hjn76rhIZJROs_Fa5TJdY6Qm5C3g.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4725",
+        "url": "https://t.me/poltavaOE/4725",
+        "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 20 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 1,5черги. з 06:00 по 10:00 застосовується ГПВ в обсязі 2 черги. з 10:00 по 20:00 застосовується ГПВ в обсязі 3 черги.. з 20:00 по 23:59 застосовується ГПВ в обсязі 2 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-19T17:27:08+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/mEsn1bIBonvwfOGFID3lWL7SdBn2fN8j42mm6qf9jSlFwcwKRPiff6F9_KCb106eb129PkRiCmXTxh7xsDP_kAZEqJ-R6_4olfGE3QxeNM8j4r2NYIlXLSfH8k3z0zIpIO77JTmuG_jWE4Da_CZHoJ04wzEC3_PXh5T-TAk_0weS-2bSqw41TcqOevIpb-pvx4Ek8XjDohPm71XQBtm3sF44fhsayF_GW5T0KcMmyQaBRdB19sM4sVjKFBokz9Mvwlg_E2zvZrWa_3_ck8Xy9xvTUwF6T4n2r4rRqp7gVTs63yUY5tdOpgRdsIvpx4Ar9x-Hh4ryKn10PZ2uarktaQ.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4726",
+        "url": "https://t.me/poltavaOE/4726",
+        "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 21 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 1 черги. з 06:00 по 8:00 застосовується ГПВ в обсязі 2,5 черги. з 8:00 по 14: 00 застосовується ГПВ в обсязі 3 черги. з 14:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 в обсязі 2,5 черги.Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+        "date": "2026-12-20T17:46:23+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/b20EkC6Sxtkp7fltRne_VJZ5jD8lWg8RG70x3-AX3QhlNtB7v8nOGIVRYxXVOkFKs_Te5u4yUmkt19quCxIyyYrKrRtePxSiRCf1dSXxZ_qOZTIteEndRSAJ3ArSRdUGRKZgJzbEsxmHgsAtqdqp8hx_2G7-7m0C9BN-kYq950wqAkWqD5zYABPJ72D6w1q4Cj3W-cZ3JO0zKcXfX4-cf4IUPDYD5nPhmiQFq8Nx9TgrPhPeXSrdDdUZ5OSWM0nKRn8pRyrqk33-ovDhs9lYEUKHOIxMkyU9RA030qwyKiPEB_MRWoHW3-tnENdVQtf2u7sumwI3ulFhDlD10AHbNA.jpg",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      },
+      {
+        "id": "4728",
+        "url": "https://t.me/poltavaOE/4728",
+        "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 21 грудня ➡️ Ворог продовжує атакувати енергетичну інфраструктуру України. Лише протягом минулого тижня росія здійснила понад 130 цілеспрямованих атак. Загалом за цей період зафіксовано майже 260 інцидентів , що призвели до пошкодження енергетичної та нафтогазової інфраструктури. ➡️ Внаслідок обстрілів енергетичної інфраструктури та бойових дій знеструмлена частина споживачів у Дніпропетровській, Донецькій, Полтавській, Запорізькій, Тернопільській Сумській та Харківській областях. ➡️ Енергетики цілодобово працюють над ліквідацією наслідків обстрілів, щоб якнайшвидше повернути світло в домівки українців. Водночас повторні ворожі атаки та постійні повітряні тривоги суттєво ускладнюють роботу ремонтних бригад і подовжують терміни відновлення електропостачання. ➡️ Вчора у Запорізькій області під час виконання службових обов’язків бригада енергетиків потрапила під атаки ворожих дронів. На щастя, обійшлося без постраждалих. ➡️ Сьогодні, 21 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії, для промисловості — графіки обмеження",
+        "date": "2026-12-21T08:42:37+00:00",
+        "photos": [
+          "https://cdn4.telesco.pe/file/vmlt_X6e6pnCA-IK_LHZnI7Q0XOgYUCbFlwlPDkjsTNs7713s7hSjN0qm2plXnUOBiBLHJv1ETAo_quufiW7vCFCQ1jonevVLocvB7hFlPNm8fPJe9ounCgGPddwxHbjQrRG2vwdhv2xR4EPrSXUL_hoshiz2SLM20dwEv18gYgrWeyMIcDrmlzEE5ViYq5AEyGaI9JfA7kYPBiJ0fYyfEmadAJefqPTV3t_wWwpkrRYX6AkkKYlu0NJcG1x0snrwHTIByqO0oE6nqxa0WSuHNJVwS6xzGqC6f8GHrBbDHHXsf8Jcln318fVCjfMOqaHxc3Jm6ANDIDFFNrmIrBe_Q",
+          "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+        ],
+        "emergency": false,
+        "emergencyQueues": [],
+        "emergencyIntervals": [],
+        "relevant": true
+      }
+    ]
   },
   "emergencyOutageMonitoring": {
-    "checkedAt": "2026-12-21T20:12:41.885429+02:00",
+    "checkedAt": "2026-12-21T20:16:36.972984+02:00",
     "count": 0,
     "notices": []
   },
@@ -24,21 +530,865 @@
     {
       "name": "Полтаваобленерго",
       "channel": "https://t.me/s/poltavaOE",
-      "checkedAt": "2026-12-21T20:12:41.885429+02:00",
-      "available": false,
-      "recentPosts": [],
-      "relevantPosts": []
+      "checkedAt": "2026-12-21T20:16:36.972984+02:00",
+      "available": true,
+      "recentPosts": [
+        {
+          "id": "4707",
+          "url": "https://t.me/poltavaOE/4707",
+          "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 15 грудня 2026 року з 00:00 по 01:00 застосовується ГПВ в обсязі 2 черги. з 01:00 по 03:00 застосовується ГПВ в обсязі 1 черга. з 03:00 по 05:30 застосовується ГПВ в обсязі 2 черги. з 05:30 по 08:00 застосовується ГПВ в обсязі 1.5 черги. з 08:00 по 10:00 застосовується ГПВ в обсязі 3 черги. з 10:00 по 16:00 застосовується ГПВ в обсязі 3.5 черги. з 16:00 по 23:59 застосовується ГПВ в обсязі 4 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-15T12:54:51+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/K-i7p_6nzANwwRDTN4-I7vQsDXK7e7rD4e00sti7RVVdgYk7D3g3X5OejyQSZDIwlcaXTCySFNOHOBycoOfc1IggSFMXmZdYNZBdTXDVhTTOoeLCCq30OajJ5Vb4vvzdkkkwQMtaT3owYMTmEtICUS-hIdvBVQV-N72cJeUZVIu9QeibjakHZWDugqzL5Q9kc0KH9ypbXYTJ-pUr9Te0TWFZ1blFCGPL7Z-lxN1IwFUKnv4AnrFlSjKuFc0_U1C1N0Gqyiha1r5XJnPT-JEPvqa-oo4OXYajmTmwR3w-XEMG6R3LFVkYcnswC_6Bla8QJP9S2QOVVTU4o9J4r9OXIQ.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4708",
+          "url": "https://t.me/poltavaOE/4708",
+          "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 16 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 08:00 застосовується ГПВ в обсязі 2,5 черги. з 08:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-15T19:01:42+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/mnWAV6LVik0JLDj2BwizWvLEgAryBrVKmuZm99BJzSAxKHF_Dv068JZni-4YQG5gme9qAErU4UZXDClR4qsgRdkMigyuQ-zfuBy3Ce7x_2SsCl2RN4hhIyNQxeNmcyKS_idyBg9e2kawqu3EB2vZUq_2G_D08mlBVYfxlA2LI6u-EM94S-4eAZ6lbtTSArfm1wEFQvdfjiOubPmCJ_Bl2TfUW_x9Gelmcy89EHa87kz5rmIByaVYsu-HpbZK_h0UuojzR98PLnm1j2ZvKk7NlxRvlPQcg1gr0DiaXOP9aH8f2bsfmbkkAQ8rYSHYkhwcee6CI7iAjB27ycItI_Kpkw.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4709",
+          "url": "https://t.me/poltavaOE/4709",
+          "text": "",
+          "date": "2026-12-16T06:09:23+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/V-4CBFOtU5nDvEdkwGD9yETWqBQtiETJ8sPu0XFk66UmbgyjbXZSEAq4hzMIeYyv5hy9S3iHYDr8aoztXLJgK1qVHohMAIE_BdvyqVrSA-z_UtHr-ihGzwQpZsdV2P40BMync5M_ZBU0Y2-95A00TDcZVTkuOv02W3f-LhoRp8MgASAq82YCN5immhs2tLSP4dOBR6NXtBdFHm7XFM2-C-Go1WdwyJBBZOzUrm2MHWoJTrToHHmHUr5GfwAs1XEvES5v4DlR47_1PVEhxglLGlNO8qloKdGNUoO-oPenDtHViX2OANTbyqt51y9lLt_C6VunYhRQahVyKzbksy-Vdg.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "4710",
+          "url": "https://t.me/poltavaOE/4710",
+          "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 16 грудня ➡️ Протягом минулої доби ворог продовжував обстріли енергетичної інфраструктури. Станом на ранок знеструмлена частина споживачів у Вінницькій, Волинській, Дніпропетровській, Донецькій, Сумській, Харківській та Чернігівській областях . ➡️ Енергетики цілодобово працюють над ліквідацією наслідків обстрілів, докладаючи максимум зусиль, аби якомога швидше повернути світло в домівки українців. На жаль, повторні ворожі атаки та постійні повітряні тривоги суттєво ускладнюють роботу ремонтних бригад і подовжують терміни відновлення електропостачання. ➡️ Сьогодні, 16 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії, для промисловості — графіки обмеження потужності. Стежте за актуальною інформацією на офіційних сторінках операторів систем розподілу у ваших регіонах. ➡️ Дякуємо всім енергетикам, які попри постійні обстріли продовжують працювати та повертати світло в оселі українців. ‼️ В Україні працює портал єОпора — єдиний інформаційний ресурс із практичними порадами та актуальною інформацією про підготовку до зими, дер",
+          "date": "2026-12-16T08:14:49+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/HnCorhirKewl7AvXBOaYPzA79JLSreSJrXrsAGjlp0rSTHH_uW6g5SqAt4E4pwK3EbIPva2bIP1WJRPrOr_V2qn67FYN5MqWOBO9qV1PiL4AMAjMinMLGAwF2vV7jC3C6NEuQr7trMszPyp6U8Tlfl6A5p8A9B3dCIgqckLkG0SJ8IRrs5ij_2hHYepWPij63712wRnNswt-Svuf9iv4UP7vbmwSqK7cfhdCjDoACyx0L-a4G7M5hnw0pUpmP_PVk8DcV9RuA9dq3Rxiz0qDJ-rRg9AJf3TIBGUQ2kau4Od7vqB3u4P-RylqoHYWQbeQhbLfFi03ZBcDgx4yZOJ_ZQ",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4711",
+          "url": "https://t.me/poltavaOE/4711",
+          "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 16 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 1 черга. з 00:30 по 03:00 застосовується ГПВ в обсязі 2 черги. з 03:00 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 07:00 застосовується ГПВ в обсязі 1.5 черги. з 07:00 по 08:00 застосовується ГПВ в обсязі 2.5 черги. з 08:00 по 15:00 застосовується ГПВ в обсязі 3.5 черги. з 15:00 по 20:00 застосовується ГПВ в обсязі 4 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-16T12:09:55+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/qDPKjCmg0rTT8J9YJsBHBS7FuhdDWEq_2MStVy5EnULDZ_F0JZpexBdGpjhjltwYgFP-RkEanvMbvAg_csJ8iClylrZsH-sScNZHZxhAQKYA0aCf10-qELEROlhgDkHXL7bD9Ilmx4dLKB7OcerUxixue_lVcPChmd_K3X-N4IvKh3Amnh47Jd6W9q7evxRdTonWrxJVaLCW76f72GXt13GxmzntHZ3pC-NL3X30I6SxEj-9X1p4YD7jKOHMNjxTWb_h2MoiRevjvDwIWq9JiEN-LSfIiSsz37CLdLv8dI4rF3FzhqY_4qp_5BJjGfVqJYYx_XBCL1ouK8CFdGzdgA.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4712",
+          "url": "https://t.me/poltavaOE/4712",
+          "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 16 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 1 черга. з 00:30 по 03:00 застосовується ГПВ в обсязі 2 черги. з 03:00 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 07:00 застосовується ГПВ в обсязі 1.5 черги. з 07:00 по 08:00 застосовується ГПВ в обсязі 2.5 черги. з 08:00 по 15:00 застосовується ГПВ в обсязі 3.5 черги. з 15:00 по 23:59 застосовується ГПВ в обсязі 4 черги.",
+          "date": "2026-12-16T15:53:50+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/rUqC3ceXs25QFudZz5ZD9mb1ebQ5B5F61j4f8NpojTOjoXYLoK3YAqebF64JfOkX35Kw8n2TJzSldeyUSYQLVE91RbIahWdQbTuZY71f8w7_rRIIkSZ37Bd337wCmE94gmUKItrd0YOQcBThBaDqPgxow9nch5y2TGoA7LzAJU5y8KQuRxjW5CnMVbUetCf4y-hOKvp1Mhf5bh6RkxZDfCBfFi7w-sSthPqpjghi_KFnYJL9pa1fdo41OoGIlxbwtrQsjdCZc0wgLlUDBYVd1AivijYDqcz9jrnMRDgRQ4HHymeP7sjwiwklaPZjugJJXUPFa4op73QNIT8HAKuMLQ.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4713",
+          "url": "https://t.me/poltavaOE/4713",
+          "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 17 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 08:00 застосовується ГПВ в обсязі 2.5 черги. з 08:00 по 20:00 застосовується ГПВ в обсязі 3.5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-16T17:44:13+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/XlZaWU_pEGwP3K26DUw6Yz-aSKmajb29eOtOF2TrjGro-YeHQAi9jYMBtVAyB2yJHA5msNKuZysB8V6eTROXFoyVKwYV0_dTpoj6dr1Prgf9q6RTqey-llXH2pEIUfQ6H68yx6LJhw-TJWxlR3T9Y4i_atsiaQDG3oKRwZBNoRZhOIYSlWKaInwJYKNAKVfKADU8jY-sBBoO2kmfUon5DLvdFqL1-OtgQuc6BdiZC0ihzyps8YvY-702GZQkYlGj6fsZ4znQ4RVwoUkUZ6wDXXBfGF8iEBHE_0dz0OxFskkaqscjpyQVRX-KS9637TotfjABH-m_iiuipIm1vzJ5oQ.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4714",
+          "url": "https://t.me/poltavaOE/4714",
+          "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 17 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 3 черги. з 00:30 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 07:00 застосовується ГПВ в обсязі 2.5 черги. з 07:00 по 23:59 застосовується ГПВ в обсязі 3.5 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-17T05:42:46+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/KiBMLd0eBSKle6F9O68WV9QhLyRTrdnlTqWYEjDIVfrVH-CMPlIFVXEQzmicEyY2E4jL756cmCUQnxHkUv8_3rUqYfqF9XHYS-lMom0_cd9LDB25ohf8dZsCW-GUJt29DqcTYZ-NaZh6sdEIQ-IwnKzT8ZNqs6MSLiO9g2WXI49OX5zxuT_z0Y5TI_UwfWAUPUqiIu9_vPt2ObNfvX4QtIN-L1MeGpEgpFP6pJbkyX8vveMFJHfZeLTPe9UTvRmzLOEQOhQBZfwDlSDiyGWp0dT-c6G0_C3zE7gsXOr5QhMGcRSmJDeaPvCvBonvHh06vd4B3IX4OVoCxZnRMLd-0g.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4716",
+          "url": "https://t.me/poltavaOE/4716",
+          "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 17 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 3 черги. з 00:30 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 07:00 застосовується ГПВ в обсязі 2.5 черги. з 07:00 по 09:30 застосовується ГПВ в обсязі 3.5 черги. з 09:30 по 23:59 застосовується ГПВ в обсязі 4 черги.",
+          "date": "2026-12-17T06:32:02+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/EbeGP8xLvKegX06w57gGb_0nM7n83LDz3eSjD8ilfDCwYoZsI0s7AJX39ouFeFIHSacj2kna4XaKSBwPPzuVqJDUzXgKV28oWyd7RUBiJsFsmqcwiahn93cdGvKalyI4mYQ9CSKFQi7uKJ2coLJNcqSDmgZWsdjrlDX3QrwTI2sch2MVIZwSmKR1JGINgrCsLLsKdn-6pfTB8sTaPq035aEGq5C5ogZe8HsxY766B-k0cgRqwcP7ZmBgGkwYgRqMMAjawQD3pbX-ccO3qOfnmQIGTxuVFVj1XHU5K4ZsWfisjSF_e8t8E994ht8GYZHh8m_OOy9YzE8b4De-xHT23Q.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4717",
+          "url": "https://t.me/poltavaOE/4717",
+          "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 17 грудня ➡️ Протягом минулої доби ворог продовжував атакувати енергетичну інфраструктуру України. Станом на ранок частина споживачів залишається без електропостачання у Вінницькій, Дніпропетровській, Донецькій, Запорізькій, Миколаївській, Харківській та Херсонській областях. ➡️ Ремонтні бригади енергетиків працюють цілодобово, докладаючи максимум зусиль для якнайшвидшого відновлення електропостачання. Водночас через загрозу повторних ударів та повітряні тривоги енергетики змушені переривати відновлювальні роботи, що збільшує час повернення світла в оселі українців. ➡️ Сьогодні, 17 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії, для промисловості — графіки обмеження потужності. Стежте за актуальною інформацією на офіційних сторінках операторів систем розподілу у ваших регіонах. ➡️ Дякуємо всім енергетикам, які попри постійні обстріли та складні умови щодня працюють над відновленням електропостачання в домівках українців. ‼️ В Україні працює портал єОпора — єдиний інформаційний ресурс із практичними порадами та актуаль",
+          "date": "2026-12-17T09:31:56+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/IzDOOW_L0e08E-hUT2EZCSrSW8G2o18BOLi8WIRo_-KhCOawsOi8hcEcpqtDTBOQ9GZmJ9CDSvWxEVG2huaIbCAz2zHuy96LM2Rs-4Q-dSCgPtPzF1SRmiwaxXAOcx1McCX9aE_AZn1G-WcDflwxbBq0THiBkeqMSig3KXe-QAJt9FhnxEcy4FPruFP9JQ7MTQVJZ3_TblDbbX4UDCYa5cHMYy7UaESai3yBV65m8gHbM6pUzxB98H_waQlJ0y1m89Pf5Y2uMCUFjLLiujx6bwZDjIaaYtbwX7rRwRYRyTGmAz7EgP85tHjm1vIeZVyEnKG1XNIjd_oy_RrkZFJ1OQ",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4718",
+          "url": "https://t.me/poltavaOE/4718",
+          "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 18 грудня 2026 року з 00:00 по 6:00 застосовується ГПВ в обсязі 2черги. з 06:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-17T19:20:04+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/lIjxPqTALMPACob8K8D0_0hIg7uLW6Q7eWQBDCFCPdCVxB3ffACFZ_YD9z7xkDKjkgrHxB0CWhaCx9YVpH2ulOjnTGT4ewiiYrKc5USX-VGDEIHPud2Lc-eM8FmCr4ng4EB4Dl8Vj3zqEatoISwv5DGyo_ATbphBctkskuT8-E9f1Gu7hH4y7WTnJ3MPEhzmkJoaNxNsGqAHipvMBhU9NBSSB9F38oCfM2YBrRboWCFmObmtqbTrk4nIfBsdZb3aDfEG8kI9klxUmB376XfSTlRsUiRWdviousfrH8HvUKahxvteruyxdOeBwBSHbKMQtILOuhcdnPjBUqc1nFNlWw.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4719",
+          "url": "https://t.me/poltavaOE/4719",
+          "text": "",
+          "date": "2026-12-18T06:11:01+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/Lf9H5Ylc4yZKrpiMWxfI6ssQBE4cxoPGjbN385dZk576leN7enn6-QKLJ2c0eLSQbtlH8QBuW9rM-l_jgAzjcimKNMxTJYyOHl-eXh-r1I_XLVwTa1LkPUiKCWl4NfcKr9FunMK_RU9i0USCdNyxXvi8OMDsEHcEdZvTvuPLOih3l-b_ih34otSdz7VVwXJ_AZPDzzytrAQPiPXeZsfmleBxxBtrSnpfLzBL0q2Ag9rhLepv20ggPQj5ysv6Q5kiJ1QqWFfALXDsrY8iwha5_wMs0dyOxRUfbPn2N7ajb29r-VwPgilLrWnmTcc0JQfMMRILubE0p1465NizMEIWIQ.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "4720",
+          "url": "https://t.me/poltavaOE/4720",
+          "text": "Про електробезпеку – дітям! Найближчим часом школярів очікують зимові канікули, час прогулянок та активного відпочинку на свіжому повітрі. Аби канікули були вдалими та безпечними, батькам та педагогам слід нагадати дітям правила поведінки поблизу енергооб’єктів. АТ «ПОЛТАВАОБЛЕНЕРГО» звертається до дорослих та дітей з проханням неухильно дотримуватися правил техніки безпеки під час перебування в місцях проходження ліній електропередачі. Згідно з Правилами охорони електричних мереж, для забезпечення, створення і збереження нормальних умов експлуатації електричних мереж і запобіганню нещасним випадкам, встановлені охоронні зони у вигляді земельних ділянок і повітряного простору, обмежених вертикальними площинами по обидва боки ліній від крайніх дротів за невідхиленого їх положення на відстані для ліній напругою: до 1 кВ – 2 метри; 35 кВ – 15 метрів; 154 кВ – 25 метрів; до 20 кВ – 10 метрів; 110 кВ – 20 метрів; 330 кВ – 30 метрів. Детальніше",
+          "date": "2026-12-18T07:51:48+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/v_w0q1Wo6kbSqq23HP8TcyoQ78vtiW9HdJb7s4XdFX9gtZneCv8Gi5eUWCiprKuTGBg3jg5EPtZqJ-fuKa_R9iPqFEFPUQY2KKLA8vZm_A1tUTSS7crzOD1U1dmQ2-9PLwV-Gv-hMJrY7fAZtqrDbyeT02kvt_og3KVJyKnvICXh60BJMIhVK9-2vk08d2NPQc4VaeU3Jwpjx3ZfGKmEE6JjGvshMlKfrR_PXyg3ngUjrU2x2k6Qp4csZQOprT6WL2Ng0nw5gfeJ2S0HY_Sgx-ZtBBJOSecNeW43XedGPvqhGN5mDw_D4rrsyhB4K-NcvqzZFD_1R60-Eg82lu17Ig.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "4721",
+          "url": "https://t.me/poltavaOE/4721",
+          "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 18 грудня ➡️ Протягом минулої доби ворог продовжував атакувати енергетичну інфраструктуру України. Станом на ранок частина споживачів залишається без електропостачання у Дніпропетровській, Житомирській, Запорізькій, Полтавській, Рівненській, Харківській та Херсонській областях. ➡️ Енергетики цілодобово працюють над ліквідацією наслідків обстрілів, щоб якнайшвидше повернути світло в домівки українців. Водночас повторні ворожі атаки та постійні повітряні тривоги суттєво ускладнюють роботу ремонтних бригад і подовжують терміни відновлення електропостачання. ➡️ Сьогодні, 18 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії , для промисловості — графіки обмеження потужності. Стежте за актуальною інформацією на офіційних сторінках операторів систем розподілу у ваших регіонах. Дякуємо всім енергетикам, які попри постійні обстріли продовжують працювати та повертати світло в оселі українців. ‼️ В Україні працює портал єОпора — єдиний інформаційний ресурс із практичними порадами та актуальною інформацією про підготовку до зими, де",
+          "date": "2026-12-18T08:35:43+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/WoksHTlAN8CssLplX3cU2nTLu2hPTbktYpC0vVAgi985y4ee01AJLjKuq57bFN-nq9xEixH_uGaNiYxLB09IQp2exqhF99CdBH88HuwtBiR640YVYgQW5sVpdroEMTwC5NH07ddQuizDOfRcWimfGdolepEM9kF02oQz6K_C5vWKHJ4RP4M84_uFfnLhLPyCn7dOJ8SIvfbuH3eHW2Xf4jTIGfTNYRdkZvfZ-kP-Db3qGqSwn2Q1jsOdhNc0b98RrpoCKOrE_dQhQdyk5h0TrcA6RnWgJ6neYHFC3ff3S-upN3Emmy6vgQWpVTf9otJCoG9j6oqMq5VleOnzdRRqhA",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4723",
+          "url": "https://t.me/poltavaOE/4723",
+          "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 18 грудня 2026 року з 00:00 по 03:30 застосовується ГПВ в обсязі 2 черги. з 03:30 по 04:00 застосовується ГПВ в обсязі 1 черга. з 05:30 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 09:00 застосовується ГПВ в обсязі 2 черги. з 09:00 по 09:30 застосовується ГПВ в обсязі 2.5 черги. з 09:30 по 11:00 застосовується ГПВ в обсязі 3.5 черги. з 11:00 по 14:00 застосовується ГПВ в обсязі 3 черги. з 14:00 по 23:59 застосовується ГПВ в обсязі 3.5 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-18T11:55:44+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/eSaB9GlIpwfHKVbibZMEbRGkqPH1DJozKULqzybCQ-Fi6jONBpLGf44NEIuGepGljo9pMl9yYucYcjSg2BBY9jFvqQBs4B1CTdOKcIESW4X8wuUE8rWGwkl-AWJ3s0Fg-MpB5HT5oBciTJBXDgSFyjc1D7cXYovqA96NbiuAdvwP-LfbP7a7KjwT85MeBKeRStiz70ExnQpJTAS-noMYh4xH-1mj4BSyZr6v-1Sr2Ijfq75C0TcRXKsE8ZqW0Yuom4GJbNsO57TIkj1mpcGhO1J0CtImc-8NZ2AnSFXdIUjpkni1fotnqfvhYov-heoIZP0bXsm6zxkiGNOGcCwnxw.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4724",
+          "url": "https://t.me/poltavaOE/4724",
+          "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 19 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 20:00 застосовується ГПВ в обсязі 3.5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги.. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-18T18:23:14+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/UN3nTv-muGiraHGUNaP56pWUQmqi5QPFf26zrUv7CwD2uh-zbf7LbBzahPbjz9UhV-1IVO5YlCKumzgu86psmSvzD1kpfuxWb2PTwXnAF19c-96W25qEwHJ3biBUFUkUfx2QKrYVxemvuqhxl0byPyRlKYXDxlM3SHi8CtccKzPUJL5UXjionidCBxZcjCWTSWsrdLi9QM1k_MkPeCnTJOuJGKtdnbLEh0mqipNUpMevEpduIPJ0aIRoNgyMvK394o5FZ2XBJFpdPl4TcUz3vV0o4HpSmB3fvrcg8vqantSwI5B2VmEeqM92_7hjn76rhIZJROs_Fa5TJdY6Qm5C3g.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4725",
+          "url": "https://t.me/poltavaOE/4725",
+          "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 20 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 1,5черги. з 06:00 по 10:00 застосовується ГПВ в обсязі 2 черги. з 10:00 по 20:00 застосовується ГПВ в обсязі 3 черги.. з 20:00 по 23:59 застосовується ГПВ в обсязі 2 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-19T17:27:08+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/mEsn1bIBonvwfOGFID3lWL7SdBn2fN8j42mm6qf9jSlFwcwKRPiff6F9_KCb106eb129PkRiCmXTxh7xsDP_kAZEqJ-R6_4olfGE3QxeNM8j4r2NYIlXLSfH8k3z0zIpIO77JTmuG_jWE4Da_CZHoJ04wzEC3_PXh5T-TAk_0weS-2bSqw41TcqOevIpb-pvx4Ek8XjDohPm71XQBtm3sF44fhsayF_GW5T0KcMmyQaBRdB19sM4sVjKFBokz9Mvwlg_E2zvZrWa_3_ck8Xy9xvTUwF6T4n2r4rRqp7gVTs63yUY5tdOpgRdsIvpx4Ar9x-Hh4ryKn10PZ2uarktaQ.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4726",
+          "url": "https://t.me/poltavaOE/4726",
+          "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 21 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 1 черги. з 06:00 по 8:00 застосовується ГПВ в обсязі 2,5 черги. з 8:00 по 14: 00 застосовується ГПВ в обсязі 3 черги. з 14:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 в обсязі 2,5 черги.Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-20T17:46:23+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/b20EkC6Sxtkp7fltRne_VJZ5jD8lWg8RG70x3-AX3QhlNtB7v8nOGIVRYxXVOkFKs_Te5u4yUmkt19quCxIyyYrKrRtePxSiRCf1dSXxZ_qOZTIteEndRSAJ3ArSRdUGRKZgJzbEsxmHgsAtqdqp8hx_2G7-7m0C9BN-kYq950wqAkWqD5zYABPJ72D6w1q4Cj3W-cZ3JO0zKcXfX4-cf4IUPDYD5nPhmiQFq8Nx9TgrPhPeXSrdDdUZ5OSWM0nKRn8pRyrqk33-ovDhs9lYEUKHOIxMkyU9RA030qwyKiPEB_MRWoHW3-tnENdVQtf2u7sumwI3ulFhDlD10AHbNA.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4727",
+          "url": "https://t.me/poltavaOE/4727",
+          "text": "",
+          "date": "2026-12-21T05:44:47+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/EjmfTy9kL9h0kIkxMSGD_zb8XyvPX8cOQ02W6naXtki1NxdI4PAdMK5v0X0EuSpPpk3PBpe37KdQcKGj7J0kHJ3Izr2racc9CyHO4JIIrwAnMi-I0wbuZuyr2EU1O6pcWI4E_VyyASAW48aAd7Q8MkduDGurxINFyfUwC21E2tXC1hbARhlgHVz_WMVJDjCd5N984ySpmRUoAtRUhJGD6CmP3t2ajYohnd5A8aRJ2zvYwnWu-LKNuiEkhYPC3YhdThgHv4Y-7rXdpDZFgXz90f6VyoQoLsyrck4gszV1CwrlJ19IJLJxkO1W3b71yJuV-OFperpjysbnAiL-OHn3Xg.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "4728",
+          "url": "https://t.me/poltavaOE/4728",
+          "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 21 грудня ➡️ Ворог продовжує атакувати енергетичну інфраструктуру України. Лише протягом минулого тижня росія здійснила понад 130 цілеспрямованих атак. Загалом за цей період зафіксовано майже 260 інцидентів , що призвели до пошкодження енергетичної та нафтогазової інфраструктури. ➡️ Внаслідок обстрілів енергетичної інфраструктури та бойових дій знеструмлена частина споживачів у Дніпропетровській, Донецькій, Полтавській, Запорізькій, Тернопільській Сумській та Харківській областях. ➡️ Енергетики цілодобово працюють над ліквідацією наслідків обстрілів, щоб якнайшвидше повернути світло в домівки українців. Водночас повторні ворожі атаки та постійні повітряні тривоги суттєво ускладнюють роботу ремонтних бригад і подовжують терміни відновлення електропостачання. ➡️ Вчора у Запорізькій області під час виконання службових обов’язків бригада енергетиків потрапила під атаки ворожих дронів. На щастя, обійшлося без постраждалих. ➡️ Сьогодні, 21 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії, для промисловості — графіки обмеження",
+          "date": "2026-12-21T08:42:37+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/vmlt_X6e6pnCA-IK_LHZnI7Q0XOgYUCbFlwlPDkjsTNs7713s7hSjN0qm2plXnUOBiBLHJv1ETAo_quufiW7vCFCQ1jonevVLocvB7hFlPNm8fPJe9ounCgGPddwxHbjQrRG2vwdhv2xR4EPrSXUL_hoshiz2SLM20dwEv18gYgrWeyMIcDrmlzEE5ViYq5AEyGaI9JfA7kYPBiJ0fYyfEmadAJefqPTV3t_wWwpkrRYX6AkkKYlu0NJcG1x0snrwHTIByqO0oE6nqxa0WSuHNJVwS6xzGqC6f8GHrBbDHHXsf8Jcln318fVCjfMOqaHxc3Jm6ANDIDFFNrmIrBe_Q",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        }
+      ],
+      "relevantPosts": [
+        {
+          "id": "4707",
+          "url": "https://t.me/poltavaOE/4707",
+          "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 15 грудня 2026 року з 00:00 по 01:00 застосовується ГПВ в обсязі 2 черги. з 01:00 по 03:00 застосовується ГПВ в обсязі 1 черга. з 03:00 по 05:30 застосовується ГПВ в обсязі 2 черги. з 05:30 по 08:00 застосовується ГПВ в обсязі 1.5 черги. з 08:00 по 10:00 застосовується ГПВ в обсязі 3 черги. з 10:00 по 16:00 застосовується ГПВ в обсязі 3.5 черги. з 16:00 по 23:59 застосовується ГПВ в обсязі 4 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-15T12:54:51+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/K-i7p_6nzANwwRDTN4-I7vQsDXK7e7rD4e00sti7RVVdgYk7D3g3X5OejyQSZDIwlcaXTCySFNOHOBycoOfc1IggSFMXmZdYNZBdTXDVhTTOoeLCCq30OajJ5Vb4vvzdkkkwQMtaT3owYMTmEtICUS-hIdvBVQV-N72cJeUZVIu9QeibjakHZWDugqzL5Q9kc0KH9ypbXYTJ-pUr9Te0TWFZ1blFCGPL7Z-lxN1IwFUKnv4AnrFlSjKuFc0_U1C1N0Gqyiha1r5XJnPT-JEPvqa-oo4OXYajmTmwR3w-XEMG6R3LFVkYcnswC_6Bla8QJP9S2QOVVTU4o9J4r9OXIQ.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4708",
+          "url": "https://t.me/poltavaOE/4708",
+          "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 16 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 08:00 застосовується ГПВ в обсязі 2,5 черги. з 08:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-15T19:01:42+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/mnWAV6LVik0JLDj2BwizWvLEgAryBrVKmuZm99BJzSAxKHF_Dv068JZni-4YQG5gme9qAErU4UZXDClR4qsgRdkMigyuQ-zfuBy3Ce7x_2SsCl2RN4hhIyNQxeNmcyKS_idyBg9e2kawqu3EB2vZUq_2G_D08mlBVYfxlA2LI6u-EM94S-4eAZ6lbtTSArfm1wEFQvdfjiOubPmCJ_Bl2TfUW_x9Gelmcy89EHa87kz5rmIByaVYsu-HpbZK_h0UuojzR98PLnm1j2ZvKk7NlxRvlPQcg1gr0DiaXOP9aH8f2bsfmbkkAQ8rYSHYkhwcee6CI7iAjB27ycItI_Kpkw.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4710",
+          "url": "https://t.me/poltavaOE/4710",
+          "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 16 грудня ➡️ Протягом минулої доби ворог продовжував обстріли енергетичної інфраструктури. Станом на ранок знеструмлена частина споживачів у Вінницькій, Волинській, Дніпропетровській, Донецькій, Сумській, Харківській та Чернігівській областях . ➡️ Енергетики цілодобово працюють над ліквідацією наслідків обстрілів, докладаючи максимум зусиль, аби якомога швидше повернути світло в домівки українців. На жаль, повторні ворожі атаки та постійні повітряні тривоги суттєво ускладнюють роботу ремонтних бригад і подовжують терміни відновлення електропостачання. ➡️ Сьогодні, 16 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії, для промисловості — графіки обмеження потужності. Стежте за актуальною інформацією на офіційних сторінках операторів систем розподілу у ваших регіонах. ➡️ Дякуємо всім енергетикам, які попри постійні обстріли продовжують працювати та повертати світло в оселі українців. ‼️ В Україні працює портал єОпора — єдиний інформаційний ресурс із практичними порадами та актуальною інформацією про підготовку до зими, дер",
+          "date": "2026-12-16T08:14:49+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/HnCorhirKewl7AvXBOaYPzA79JLSreSJrXrsAGjlp0rSTHH_uW6g5SqAt4E4pwK3EbIPva2bIP1WJRPrOr_V2qn67FYN5MqWOBO9qV1PiL4AMAjMinMLGAwF2vV7jC3C6NEuQr7trMszPyp6U8Tlfl6A5p8A9B3dCIgqckLkG0SJ8IRrs5ij_2hHYepWPij63712wRnNswt-Svuf9iv4UP7vbmwSqK7cfhdCjDoACyx0L-a4G7M5hnw0pUpmP_PVk8DcV9RuA9dq3Rxiz0qDJ-rRg9AJf3TIBGUQ2kau4Od7vqB3u4P-RylqoHYWQbeQhbLfFi03ZBcDgx4yZOJ_ZQ",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4711",
+          "url": "https://t.me/poltavaOE/4711",
+          "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 16 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 1 черга. з 00:30 по 03:00 застосовується ГПВ в обсязі 2 черги. з 03:00 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 07:00 застосовується ГПВ в обсязі 1.5 черги. з 07:00 по 08:00 застосовується ГПВ в обсязі 2.5 черги. з 08:00 по 15:00 застосовується ГПВ в обсязі 3.5 черги. з 15:00 по 20:00 застосовується ГПВ в обсязі 4 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-16T12:09:55+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/qDPKjCmg0rTT8J9YJsBHBS7FuhdDWEq_2MStVy5EnULDZ_F0JZpexBdGpjhjltwYgFP-RkEanvMbvAg_csJ8iClylrZsH-sScNZHZxhAQKYA0aCf10-qELEROlhgDkHXL7bD9Ilmx4dLKB7OcerUxixue_lVcPChmd_K3X-N4IvKh3Amnh47Jd6W9q7evxRdTonWrxJVaLCW76f72GXt13GxmzntHZ3pC-NL3X30I6SxEj-9X1p4YD7jKOHMNjxTWb_h2MoiRevjvDwIWq9JiEN-LSfIiSsz37CLdLv8dI4rF3FzhqY_4qp_5BJjGfVqJYYx_XBCL1ouK8CFdGzdgA.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4712",
+          "url": "https://t.me/poltavaOE/4712",
+          "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 16 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 1 черга. з 00:30 по 03:00 застосовується ГПВ в обсязі 2 черги. з 03:00 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 07:00 застосовується ГПВ в обсязі 1.5 черги. з 07:00 по 08:00 застосовується ГПВ в обсязі 2.5 черги. з 08:00 по 15:00 застосовується ГПВ в обсязі 3.5 черги. з 15:00 по 23:59 застосовується ГПВ в обсязі 4 черги.",
+          "date": "2026-12-16T15:53:50+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/rUqC3ceXs25QFudZz5ZD9mb1ebQ5B5F61j4f8NpojTOjoXYLoK3YAqebF64JfOkX35Kw8n2TJzSldeyUSYQLVE91RbIahWdQbTuZY71f8w7_rRIIkSZ37Bd337wCmE94gmUKItrd0YOQcBThBaDqPgxow9nch5y2TGoA7LzAJU5y8KQuRxjW5CnMVbUetCf4y-hOKvp1Mhf5bh6RkxZDfCBfFi7w-sSthPqpjghi_KFnYJL9pa1fdo41OoGIlxbwtrQsjdCZc0wgLlUDBYVd1AivijYDqcz9jrnMRDgRQ4HHymeP7sjwiwklaPZjugJJXUPFa4op73QNIT8HAKuMLQ.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4713",
+          "url": "https://t.me/poltavaOE/4713",
+          "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 17 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 08:00 застосовується ГПВ в обсязі 2.5 черги. з 08:00 по 20:00 застосовується ГПВ в обсязі 3.5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-16T17:44:13+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/XlZaWU_pEGwP3K26DUw6Yz-aSKmajb29eOtOF2TrjGro-YeHQAi9jYMBtVAyB2yJHA5msNKuZysB8V6eTROXFoyVKwYV0_dTpoj6dr1Prgf9q6RTqey-llXH2pEIUfQ6H68yx6LJhw-TJWxlR3T9Y4i_atsiaQDG3oKRwZBNoRZhOIYSlWKaInwJYKNAKVfKADU8jY-sBBoO2kmfUon5DLvdFqL1-OtgQuc6BdiZC0ihzyps8YvY-702GZQkYlGj6fsZ4znQ4RVwoUkUZ6wDXXBfGF8iEBHE_0dz0OxFskkaqscjpyQVRX-KS9637TotfjABH-m_iiuipIm1vzJ5oQ.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4714",
+          "url": "https://t.me/poltavaOE/4714",
+          "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 17 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 3 черги. з 00:30 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 07:00 застосовується ГПВ в обсязі 2.5 черги. з 07:00 по 23:59 застосовується ГПВ в обсязі 3.5 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-17T05:42:46+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/KiBMLd0eBSKle6F9O68WV9QhLyRTrdnlTqWYEjDIVfrVH-CMPlIFVXEQzmicEyY2E4jL756cmCUQnxHkUv8_3rUqYfqF9XHYS-lMom0_cd9LDB25ohf8dZsCW-GUJt29DqcTYZ-NaZh6sdEIQ-IwnKzT8ZNqs6MSLiO9g2WXI49OX5zxuT_z0Y5TI_UwfWAUPUqiIu9_vPt2ObNfvX4QtIN-L1MeGpEgpFP6pJbkyX8vveMFJHfZeLTPe9UTvRmzLOEQOhQBZfwDlSDiyGWp0dT-c6G0_C3zE7gsXOr5QhMGcRSmJDeaPvCvBonvHh06vd4B3IX4OVoCxZnRMLd-0g.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4716",
+          "url": "https://t.me/poltavaOE/4716",
+          "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 17 грудня 2026 року з 00:00 по 00:30 застосовується ГПВ в обсязі 3 черги. з 00:30 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 07:00 застосовується ГПВ в обсязі 2.5 черги. з 07:00 по 09:30 застосовується ГПВ в обсязі 3.5 черги. з 09:30 по 23:59 застосовується ГПВ в обсязі 4 черги.",
+          "date": "2026-12-17T06:32:02+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/EbeGP8xLvKegX06w57gGb_0nM7n83LDz3eSjD8ilfDCwYoZsI0s7AJX39ouFeFIHSacj2kna4XaKSBwPPzuVqJDUzXgKV28oWyd7RUBiJsFsmqcwiahn93cdGvKalyI4mYQ9CSKFQi7uKJ2coLJNcqSDmgZWsdjrlDX3QrwTI2sch2MVIZwSmKR1JGINgrCsLLsKdn-6pfTB8sTaPq035aEGq5C5ogZe8HsxY766B-k0cgRqwcP7ZmBgGkwYgRqMMAjawQD3pbX-ccO3qOfnmQIGTxuVFVj1XHU5K4ZsWfisjSF_e8t8E994ht8GYZHh8m_OOy9YzE8b4De-xHT23Q.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4717",
+          "url": "https://t.me/poltavaOE/4717",
+          "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 17 грудня ➡️ Протягом минулої доби ворог продовжував атакувати енергетичну інфраструктуру України. Станом на ранок частина споживачів залишається без електропостачання у Вінницькій, Дніпропетровській, Донецькій, Запорізькій, Миколаївській, Харківській та Херсонській областях. ➡️ Ремонтні бригади енергетиків працюють цілодобово, докладаючи максимум зусиль для якнайшвидшого відновлення електропостачання. Водночас через загрозу повторних ударів та повітряні тривоги енергетики змушені переривати відновлювальні роботи, що збільшує час повернення світла в оселі українців. ➡️ Сьогодні, 17 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії, для промисловості — графіки обмеження потужності. Стежте за актуальною інформацією на офіційних сторінках операторів систем розподілу у ваших регіонах. ➡️ Дякуємо всім енергетикам, які попри постійні обстріли та складні умови щодня працюють над відновленням електропостачання в домівках українців. ‼️ В Україні працює портал єОпора — єдиний інформаційний ресурс із практичними порадами та актуаль",
+          "date": "2026-12-17T09:31:56+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/IzDOOW_L0e08E-hUT2EZCSrSW8G2o18BOLi8WIRo_-KhCOawsOi8hcEcpqtDTBOQ9GZmJ9CDSvWxEVG2huaIbCAz2zHuy96LM2Rs-4Q-dSCgPtPzF1SRmiwaxXAOcx1McCX9aE_AZn1G-WcDflwxbBq0THiBkeqMSig3KXe-QAJt9FhnxEcy4FPruFP9JQ7MTQVJZ3_TblDbbX4UDCYa5cHMYy7UaESai3yBV65m8gHbM6pUzxB98H_waQlJ0y1m89Pf5Y2uMCUFjLLiujx6bwZDjIaaYtbwX7rRwRYRyTGmAz7EgP85tHjm1vIeZVyEnKG1XNIjd_oy_RrkZFJ1OQ",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4718",
+          "url": "https://t.me/poltavaOE/4718",
+          "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 18 грудня 2026 року з 00:00 по 6:00 застосовується ГПВ в обсязі 2черги. з 06:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-17T19:20:04+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/lIjxPqTALMPACob8K8D0_0hIg7uLW6Q7eWQBDCFCPdCVxB3ffACFZ_YD9z7xkDKjkgrHxB0CWhaCx9YVpH2ulOjnTGT4ewiiYrKc5USX-VGDEIHPud2Lc-eM8FmCr4ng4EB4Dl8Vj3zqEatoISwv5DGyo_ATbphBctkskuT8-E9f1Gu7hH4y7WTnJ3MPEhzmkJoaNxNsGqAHipvMBhU9NBSSB9F38oCfM2YBrRboWCFmObmtqbTrk4nIfBsdZb3aDfEG8kI9klxUmB376XfSTlRsUiRWdviousfrH8HvUKahxvteruyxdOeBwBSHbKMQtILOuhcdnPjBUqc1nFNlWw.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4721",
+          "url": "https://t.me/poltavaOE/4721",
+          "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 18 грудня ➡️ Протягом минулої доби ворог продовжував атакувати енергетичну інфраструктуру України. Станом на ранок частина споживачів залишається без електропостачання у Дніпропетровській, Житомирській, Запорізькій, Полтавській, Рівненській, Харківській та Херсонській областях. ➡️ Енергетики цілодобово працюють над ліквідацією наслідків обстрілів, щоб якнайшвидше повернути світло в домівки українців. Водночас повторні ворожі атаки та постійні повітряні тривоги суттєво ускладнюють роботу ремонтних бригад і подовжують терміни відновлення електропостачання. ➡️ Сьогодні, 18 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії , для промисловості — графіки обмеження потужності. Стежте за актуальною інформацією на офіційних сторінках операторів систем розподілу у ваших регіонах. Дякуємо всім енергетикам, які попри постійні обстріли продовжують працювати та повертати світло в оселі українців. ‼️ В Україні працює портал єОпора — єдиний інформаційний ресурс із практичними порадами та актуальною інформацією про підготовку до зими, де",
+          "date": "2026-12-18T08:35:43+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/WoksHTlAN8CssLplX3cU2nTLu2hPTbktYpC0vVAgi985y4ee01AJLjKuq57bFN-nq9xEixH_uGaNiYxLB09IQp2exqhF99CdBH88HuwtBiR640YVYgQW5sVpdroEMTwC5NH07ddQuizDOfRcWimfGdolepEM9kF02oQz6K_C5vWKHJ4RP4M84_uFfnLhLPyCn7dOJ8SIvfbuH3eHW2Xf4jTIGfTNYRdkZvfZ-kP-Db3qGqSwn2Q1jsOdhNc0b98RrpoCKOrE_dQhQdyk5h0TrcA6RnWgJ6neYHFC3ff3S-upN3Emmy6vgQWpVTf9otJCoG9j6oqMq5VleOnzdRRqhA",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4723",
+          "url": "https://t.me/poltavaOE/4723",
+          "text": "У зв'язку зі складною ситуацією в енергосистемі України, в Полтавській області 18 грудня 2026 року з 00:00 по 03:30 застосовується ГПВ в обсязі 2 черги. з 03:30 по 04:00 застосовується ГПВ в обсязі 1 черга. з 05:30 по 06:00 застосовується ГПВ в обсязі 1 черга. з 06:00 по 09:00 застосовується ГПВ в обсязі 2 черги. з 09:00 по 09:30 застосовується ГПВ в обсязі 2.5 черги. з 09:30 по 11:00 застосовується ГПВ в обсязі 3.5 черги. з 11:00 по 14:00 застосовується ГПВ в обсязі 3 черги. з 14:00 по 23:59 застосовується ГПВ в обсязі 3.5 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-18T11:55:44+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/eSaB9GlIpwfHKVbibZMEbRGkqPH1DJozKULqzybCQ-Fi6jONBpLGf44NEIuGepGljo9pMl9yYucYcjSg2BBY9jFvqQBs4B1CTdOKcIESW4X8wuUE8rWGwkl-AWJ3s0Fg-MpB5HT5oBciTJBXDgSFyjc1D7cXYovqA96NbiuAdvwP-LfbP7a7KjwT85MeBKeRStiz70ExnQpJTAS-noMYh4xH-1mj4BSyZr6v-1Sr2Ijfq75C0TcRXKsE8ZqW0Yuom4GJbNsO57TIkj1mpcGhO1J0CtImc-8NZ2AnSFXdIUjpkni1fotnqfvhYov-heoIZP0bXsm6zxkiGNOGcCwnxw.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4724",
+          "url": "https://t.me/poltavaOE/4724",
+          "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 19 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 2 черги. з 06:00 по 20:00 застосовується ГПВ в обсязі 3.5 черги. з 20:00 по 23:59 застосовується ГПВ в обсязі 3 черги.. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-18T18:23:14+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/UN3nTv-muGiraHGUNaP56pWUQmqi5QPFf26zrUv7CwD2uh-zbf7LbBzahPbjz9UhV-1IVO5YlCKumzgu86psmSvzD1kpfuxWb2PTwXnAF19c-96W25qEwHJ3biBUFUkUfx2QKrYVxemvuqhxl0byPyRlKYXDxlM3SHi8CtccKzPUJL5UXjionidCBxZcjCWTSWsrdLi9QM1k_MkPeCnTJOuJGKtdnbLEh0mqipNUpMevEpduIPJ0aIRoNgyMvK394o5FZ2XBJFpdPl4TcUz3vV0o4HpSmB3fvrcg8vqantSwI5B2VmEeqM92_7hjn76rhIZJROs_Fa5TJdY6Qm5C3g.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4725",
+          "url": "https://t.me/poltavaOE/4725",
+          "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 20 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 1,5черги. з 06:00 по 10:00 застосовується ГПВ в обсязі 2 черги. з 10:00 по 20:00 застосовується ГПВ в обсязі 3 черги.. з 20:00 по 23:59 застосовується ГПВ в обсязі 2 черги. Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-19T17:27:08+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/mEsn1bIBonvwfOGFID3lWL7SdBn2fN8j42mm6qf9jSlFwcwKRPiff6F9_KCb106eb129PkRiCmXTxh7xsDP_kAZEqJ-R6_4olfGE3QxeNM8j4r2NYIlXLSfH8k3z0zIpIO77JTmuG_jWE4Da_CZHoJ04wzEC3_PXh5T-TAk_0weS-2bSqw41TcqOevIpb-pvx4Ek8XjDohPm71XQBtm3sF44fhsayF_GW5T0KcMmyQaBRdB19sM4sVjKFBokz9Mvwlg_E2zvZrWa_3_ck8Xy9xvTUwF6T4n2r4rRqp7gVTs63yUY5tdOpgRdsIvpx4Ar9x-Hh4ryKn10PZ2uarktaQ.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4726",
+          "url": "https://t.me/poltavaOE/4726",
+          "text": "У зв’язку зі складною ситуацією в енергосистемі України, в Полтавській області 21 грудня 2026 року з 00:00 по 06:00 застосовується ГПВ в обсязі 1 черги. з 06:00 по 8:00 застосовується ГПВ в обсязі 2,5 черги. з 8:00 по 14: 00 застосовується ГПВ в обсязі 3 черги. з 14:00 по 20:00 застосовується ГПВ в обсязі 3,5 черги. з 20:00 по 23:59 в обсязі 2,5 черги.Ознайомитися з графіком можна за посиланням: https://www.poe.pl.ua/disconnection/power-outages/",
+          "date": "2026-12-20T17:46:23+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/b20EkC6Sxtkp7fltRne_VJZ5jD8lWg8RG70x3-AX3QhlNtB7v8nOGIVRYxXVOkFKs_Te5u4yUmkt19quCxIyyYrKrRtePxSiRCf1dSXxZ_qOZTIteEndRSAJ3ArSRdUGRKZgJzbEsxmHgsAtqdqp8hx_2G7-7m0C9BN-kYq950wqAkWqD5zYABPJ72D6w1q4Cj3W-cZ3JO0zKcXfX4-cf4IUPDYD5nPhmiQFq8Nx9TgrPhPeXSrdDdUZ5OSWM0nKRn8pRyrqk33-ovDhs9lYEUKHOIxMkyU9RA030qwyKiPEB_MRWoHW3-tnENdVQtf2u7sumwI3ulFhDlD10AHbNA.jpg",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "4728",
+          "url": "https://t.me/poltavaOE/4728",
+          "text": "⚡️ Брифінг першого заступника Міністра енергетики України Артема Некрасова щодо оперативної ситуації в енергосистемі станом на 21 грудня ➡️ Ворог продовжує атакувати енергетичну інфраструктуру України. Лише протягом минулого тижня росія здійснила понад 130 цілеспрямованих атак. Загалом за цей період зафіксовано майже 260 інцидентів , що призвели до пошкодження енергетичної та нафтогазової інфраструктури. ➡️ Внаслідок обстрілів енергетичної інфраструктури та бойових дій знеструмлена частина споживачів у Дніпропетровській, Донецькій, Полтавській, Запорізькій, Тернопільській Сумській та Харківській областях. ➡️ Енергетики цілодобово працюють над ліквідацією наслідків обстрілів, щоб якнайшвидше повернути світло в домівки українців. Водночас повторні ворожі атаки та постійні повітряні тривоги суттєво ускладнюють роботу ремонтних бригад і подовжують терміни відновлення електропостачання. ➡️ Вчора у Запорізькій області під час виконання службових обов’язків бригада енергетиків потрапила під атаки ворожих дронів. На щастя, обійшлося без постраждалих. ➡️ Сьогодні, 21 грудня, у більшості регіонів країни діють графіки погодинних відключень електроенергії, для промисловості — графіки обмеження",
+          "date": "2026-12-21T08:42:37+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/vmlt_X6e6pnCA-IK_LHZnI7Q0XOgYUCbFlwlPDkjsTNs7713s7hSjN0qm2plXnUOBiBLHJv1ETAo_quufiW7vCFCQ1jonevVLocvB7hFlPNm8fPJe9ounCgGPddwxHbjQrRG2vwdhv2xR4EPrSXUL_hoshiz2SLM20dwEv18gYgrWeyMIcDrmlzEE5ViYq5AEyGaI9JfA7kYPBiJ0fYyfEmadAJefqPTV3t_wWwpkrRYX6AkkKYlu0NJcG1x0snrwHTIByqO0oE6nqxa0WSuHNJVwS6xzGqC6f8GHrBbDHHXsf8Jcln318fVCjfMOqaHxc3Jm6ANDIDFFNrmIrBe_Q",
+            "https://cdn4.telesco.pe/file/jwWXSVVy84lgmhBCWLYy2uXvx0lFLy8yKpgGOOITh33mEf_ntr_5mr4kgf1EXjh6ucn9QSRXgTT1dY0m_kuNhrGGd6z5A4lMURx8gSmCY0lzuNEpKAqyjeYGArf6oULpyZU4-46vQ6p8nCyeUPB4BrXMzh70XuPexlxFsP6z7cE5VJ5QTfV4qiyuETgZlhrWEv5QYmPlrv8f8BGM59hTDVS0y8gPSwaV-UarMQUumsWU0sGv7R3LADkGt6FHkmVfWc0WVVDlNm-wIbm4-bFq-c5GQTR6bkgIYYM8imzIsbssdnX9tZuU_RMODdCy_YrRNw61stuOty9w4xNGPpWmpg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        }
+      ]
     },
     {
       "name": "Труха Полтава",
       "channel": "https://t.me/s/truexapoltava",
-      "checkedAt": "2026-12-21T20:12:41.885429+02:00",
-      "available": false,
-      "recentPosts": [],
-      "relevantPosts": []
+      "checkedAt": "2026-12-21T20:16:36.972984+02:00",
+      "available": true,
+      "recentPosts": [
+        {
+          "id": "78523",
+          "url": "https://t.me/truexapoltava/78523",
+          "text": "💡 Оновлено графіки відключень на Полтавщині. О 07:14 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T05:15:17+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/dS-y5TA3SmNjzc_-guX4HalwpFForpcSBFxLSE9w9VZsOxY_RL_PInvZqLq_ACrKsKMqnfvqRlgDt6zUNPWYiHFUKUhhkrs7w-W6JMYzAguia2xwX618fuFn9KNKYA7_9jDdGKMaGWq8pH376DeZvwwnZncoTrHBhhK_wqgHX120UdGkAoAvk0wqFmgocykx4ogLcuD8pkQicauhBzuHG-UjoqwOQHa4b31MqSLqYTQaY-HIunPSwx3_Pnwlj6exptV_3SqYj7D-T84Duvvw1R8hoyaJ7rbQj2bvW76BR_ewMXEw8s0gXtA8tkmubkJKJhLvktP5bmKu52Gh7qt2dA.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "78524",
+          "url": "https://t.me/truexapoltava/78524",
+          "text": "❗️ Водії, увага: дуже густий туман накрив Полтавщину. На дорозі від Полтави в бік Мачухів видимість становить максимум 50 метрів. Будьте максимально обережні за кермом. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T06:01:14+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/UC4_wFCeXOtkpo98Nau99jjbG2wkGsN49-fszCLj4PWBh53u7vZPoal_rp8KiVYtRt_viUKl5qnCEXsFOfWOvqrYyn3Kthqpl9NJL77sKbxV-x9N53d6fQ9wBv6jLLNOpjJ30vKBOD7LnDTZX7Y6GEvRXKyknQeGtiSXlMr1UEewudKIPFxJkA4yZGSdZr-MPqSxaEKY0g2ynoPdDnGLfttpRtqE1KtkKA7DmIkM5pQ-w800iq_Z0JwMyFtYFGmeiwZbH0D91toI6wPlAPG5FYd6fgC6e-olgJSN0QesuLsLwgiAIZ68iQd3dz9zs3hgG5LadQ17U2dQhdxznLcA8w",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "78525",
+          "url": "https://t.me/truexapoltava/78525",
+          "text": "💡 Оновлено графіки відключень на Полтавщині. О 08:37 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T06:38:18+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/XcOPDLgvN7DTDuIR6SKkTm6fLL3UsN2FpMGsRclHCwhl-l6juygvC-r72N1N-ZvY55WK_IjdRJ4KqdwchoxMErItLgafi28wFWeZCQvWnuazSiAvoIgKDREQzWjiFk_xCqQSS5Wxdc6oFanUIfPh4xJYn3kG1xv8JiqmZl0faVViiKFUfBzNqDJgRmJaUAIXu3VKpJxToJKBphteoUFa-wsdUHQ4hwDESLaL1MNfj0Mp6PK1mNsUV5VYmaw1sNJIY50my2qIsQyYWztH23uZGQNxFaXEK7uB_D1jOV4EMp9CZetTim73HPvIFVQnf3sjRXg1sM6b0MJfFXqs22xfhQ.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "78526",
+          "url": "https://t.me/truexapoltava/78526",
+          "text": "",
+          "date": "2026-12-21T08:00:01+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/b6NlMFJlNXFrn8tPTEkoka8Uwtav4TJj7GQ11lnOXIxtgqjYybYc84K5MZcncszlwV-r7BTf3o26TYF5Q56faMC159LiP6W5eEbJR8sNl49L8_oC2oGGNlK68_jl6RSb1sDsSUwdKi7ObGL6wJov5YRl1PvuS6Vqw5pVj5Xufrv8hnM80VI7nLwMuqqCRcRqkv6u08dwc_Njik0W1eVEhsDhvJSdO0MJKyDivfo9USV900BBs_07ybqDk4ssRkwiwb0VSBtUhQhDpEAG-Guh_ZC9Oaiba-maYlwB-Dg_ZiiBtXtXdh2wy3aW9dP6IH2vZ4u4tyTFo4-gK6yv8zBrBw.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "78527",
+          "url": "https://t.me/truexapoltava/78527",
+          "text": "Двоє підлітків провалилися під кригу у Решетилівці 😨 Вчора вдень хлопці вийшли на лід річки та опинилися в крижаній воді. На допомогу кинулися двоє перехожих: один тримав мотузку, а інший зайшов у воду і допоміг дітям вибратися до приїзду рятувальників. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T08:30:20+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/SbbNLdTdHMs9Stf6qfNoqV6Xxxh-eStmoLrW5qx-__4Xff_F82uvfCqyRoyJAJfvm5uACkIy_7oce5f6_mAejiWYvJbR2oIlG0WrdMcEoSLzCPp1sc3AfODqCGTEBXRzVX8Vm9EW2Z5uWDwHjFY1qc1RtJIgGJkft5cKqEO-Ednv3mjhTJpspi7Fi7wXp92_9W3kcmL8Rums3ffD1pMk1VbEyAcqRYRP8lOn0x_rBNOhw4ZmAal5OeBYcVnwRDDU-1IS7lyhnQsQgEZHd_1bfPWOEDl1JWGctAthZ0fKNl3DbbJmy_zg2G4ZMzzi-lXUFr_8KBSOOQmt5rF_aAkYug.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "78528",
+          "url": "https://t.me/truexapoltava/78528",
+          "text": "❗️ Ворог атакував енергетичну інфраструктуру: є знеструмлення на Полтавщині , – Укренерго. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T10:14:38+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "78529",
+          "url": "https://t.me/truexapoltava/78529",
+          "text": "❗️ Компанії скорочують штат, бо після прильотів немає де працювати Щоб допомогти українцям — було терміново створено канал Injobe Вакансії Тут зібрані всі віддалені вакансії світу, де потрібен мінімальний рівень англійської (впораєтеся навіть без перекладача) При цьому: зарплати від 900 доларів, а працювати можуть навіть школярі. 🍩 Щоб не залишитися з діркою від бублика — обовʼязково збережіть собі цей канал: t.me/injobe_vacancy #реклама",
+          "date": "2026-12-21T11:00:02+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "78530",
+          "url": "https://t.me/truexapoltava/78530",
+          "text": "💡 Оновлено графіки відключень на Полтавщині. О 13:04 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T11:05:20+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/m8NGpPe-IWUTaJbh9qEJ6Bp8Uz5UaRv7p6JumhGpk3J_5c4RG2PhvpfkCW38eOosdGJD0T2d-cS2n82J9vpH9AztqxHBtX5MX3JiteHXyzrI52i5sOKvG_LbubqiBoQHlbUY4lgI8BtFdbNY5x4Mb1YtfH85jWqXxa8v55grCnr3N-VH3Qc6j4x4IncOaKDIWsBpIQcUpE4IG9CrJr_f4s44IpWx-aGgntT3HUsJyOUQcZn37mCTLdtEkK0LksB5iXBbaN8vZAXP6fiA5TssOJ930xUzO7gqIX8AHiOf3eIz9-TO4tSVr5o8sMeqs9uigoLynrzaeQnC6qFdcORWEg.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "78531",
+          "url": "https://t.me/truexapoltava/78531",
+          "text": "Шість із семи запитань залишилися без відповіді. Офіс Генпрокурора обмежився формальною відпискою на офіційний журналістський запит щодо роботи БЕБ. Подаємо скаргу. На тлі рекордного зростання нелегального тютюнового ринку та мільярдних втрат бюджету ми вирішили з’ясувати, як саме БЕБ під керівництвом ексдетектива НАБУ Цивінського розслідує справи щодо незаконного виробництва сигарет. 30 листопада ми направили офіційний журналістський запит до Офісу Генерального прокурора для отримання інформації, необхідної для підготовки заяви до ДБР щодо дій посадових осіб БЕБ. У відповідь прокуратура повідомила лише номер, дату реєстрації та кваліфікацію кримінального провадження. Хто саме з детективів та прокурорів відповідає за розслідування та чи перебуває справа на контролі керівництва ОГП, залишилося без відповіді. У зв’язку з цим направили скаргу до Уповноваженого Верховної Ради України з прав людини на порушення Офісом Генпрокурора законодавства про доступ до публічної інформації. Формальними відписками не можна підміняти передбачене законом право журналістів на отримання інформації. Вимагаємо вичерпних відповідей на всі поставлені запитання та розгляду питання про притягнення винних пос",
+          "date": "2026-12-21T12:43:21+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/WcdhzUZHhioesOx5UC5MbMbec_DpVxJ1dXFd89t3uQ4guJenFwIX3AdPjwxCwq6Ad2MjtHvYTNKBL5IXORii-3_svJLHlu148QieUhbMuur9zyO32m1_U9bMVrxo-z52DsJHGTS_fpAr9dy1Ap1pBo-yzUTq2_c40jtM0vBkjfyLLGTSYwc9ONnKadr0w8rIGz0QrZr_kSxPxbeBox7n-z4qj2BscJ-cpcgRO0cgZPEpcGuKmw-Pa2WjesB4LXxW5hreaMGyHCYdHF33QEHukB3UKNogNKJ58CYhhuaou6x6pU12naMGl_ApGhCE0nrzeVP_FW0xuC9E1k_67HuvYA.jpg",
+            "https://cdn4.telesco.pe/file/EMeVFTWkpbQIH-IWW1L99n-GcS8TKDzn2PHvUfaD0Af2zTTyCO9Kg82xmwGbCFwe-Em6-E71lHNd2YFCyBYZ5r4ZI7tlzBHH1W90bdxRJ1xQcpI_sa8rRRr0BRPCsVkrTFF99TNzbCUqvG667xZpXVgy7cpCVK1E3m9ZoBcBCl2glboJ4OBYcZtvtWHkghjDkt2UtcyWJQ7XYgE_iroJtRs4YPIQ05Q19abZK-KX__ZX7IJqNIa8a9UpVQzI_gx1XkYk5Xb-U1_zexVdoGlyyuewmjfq63ct_oO5cea3Flnbw3Y-MI_FuJYjObcJe718atGGd3q7GpXuL7lVTquf9w.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "78533",
+          "url": "https://t.me/truexapoltava/78533",
+          "text": "❗️ Падіння ворожого БпЛА у Полтавському районі, – ОВА. Пошкоджено 4 житлові будинки, господарчу споруду та 2 автомобілі. Звернень щодо травмованих не надходило. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T13:04:08+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/Z91UwXLpvVE2wCIVbvz3kQIU1RqS88aZsb0fwhyOFfN7Ya-pazRbgMApwbJE44c5LOZjnlNyukpB7ArrcXTd44sn28O12U3Jwl_BETTliexcSrYi57vk0xvt8GKhbtge9wTtHmDx2TcZ3rawD5_7tcSQ-EEp_yJqvUxBtxmRlMtfRU_SfXdbIafQ-PgmOfVW4qmFjuZasxUeoPfLHfLAxHR3vUWfAiAXbKUXTslLPZ8MNM11VDsi_AOdzbv5gCu5qfm-7-AYg_tsp4T71YMidKHAyG-b1rdHz0HfrM3Q2a6YHjf4A3OMESKLLcpbo4qYdFoHilqGEkC-ORm9MGWYUw.jpg",
+            "https://cdn4.telesco.pe/file/kdXwSNxoucKkqlawY9w-dyXMHIe_kgRvGaXhH1Ay_0wL9KeEJbxKDY7n8BcRO4c_KmOyPuvb0lFYNv_gtgCWG9x-mGJiinr7OJG4rqlwqi5gyeB7ajtY7sTcHlCTvIDBzHNU4Hex9aIhE5zBhAbDjsqkVRBq4qIjWbwD7FAR94rK4doJRz64nRfFY0d_8DUTo7kr6fCRSrYC6XOYKYEBPOG0NW30gJcmGmuNBZ9DDHSDPqaxtgs4r-MP4eo4PT2HuMaUJDFNBM5Pbesyay12XHzkIie9AYI9hoqUnNxSE3go7FFQl7NNCsDfBXMcXXBukT8_G-y8pcOS8ynTOGGt0g.jpg",
+            "https://cdn4.telesco.pe/file/e3X2elrJKkChR09T6-ie7tf7gVVc8JDdLa9Ek4QHGl0Zoo7KnM9StfDSIrwdvA7njrXC9hoGE5QYU7L29WkFzc2Pf_Tvjcg6kRGrSgHYQaK9D2AMT-v2wlMOXOhVj9F7tmjh6feXsWD_nSMngLLWq8tnAEkoHBqqssh6yfx5dLkY3i_nYsfbLb4foVctfzRnbKcXq3u8AntwY0QKDCxFnKitlpQb2QMrLc2cdpdOjvjSdz86c3tcKR5WzhnAESG3wW_v_KIfMKBQ28or6sOF72Hl4oJX-qa-WF53KeLJqwhyAk4FkOtoRqqppAqtip-4lxCyLKQNAWgCxUwiXdzY-w.jpg",
+            "https://cdn4.telesco.pe/file/nfdx7TDYn3wo4aquf3yygCob6LXCPGu9rk0exK6tJRV2_FU4d7rZAHX7Od_gUHemlhMRqgy91V97tAO0oBZIiMtjVQsyD9aXzdkQomerjfh4DotUF1-oG07ApgNmHSH0ZM-Y1JQkGZdPUTdBnijSxWRHvCeayfmClFahpd5uEegM1K70xJOkY0xCwRdJv1k_muWct2nYftmv4I1ZZM4atfdOoWiYtZntQXCxQqXNK0E58MEBYHTqIyJ5oNVMyuOWNZRc9Xcy-RCpau2ACfhZNyw1OlX-qDbE2bfDIXacHClhIbeL-BH8WrGBwOho8BkcfzBsB6L-xQVrZYXvw9CL7A.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "78537",
+          "url": "https://t.me/truexapoltava/78537",
+          "text": "💡 Оновлено графіки відключень на Полтавщині. О 15:03 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T13:05:18+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/VodEVyoTTDTgVBdWBM1bylRmZRlXG5nz_cajvjzZnJVJb7m_1ftKKvPX3Y7RFgT06LVG4H5aXTCSQtLVxW1Lb9vUSYHAXYzrCQXwV9PD_5ATF5rpOcevg9z5Q7WSb9PxDyo8vq7gpC2-8rpfJNrM4MyNe06805qPQzsBQ-bIIsP3IWjnLLYEmsZoeCBre5odJBaewYmUovjslBIMks8ITpkoYPgS56-qIoHwf8q-29Jqe-jin3q6Y8lo8gCIUkKeNgQr-llmX_01YwFraVPC_2jsLOSzQxKLhHof4J6bhVrhJoGcw0C3FIOhdAS4RER9ZcsKhjzYMm18aKTW6UUoOg.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "78538",
+          "url": "https://t.me/truexapoltava/78538",
+          "text": "😔 Жінка загинула внаслідок вибуху на Полтавщині. Трагедія сталася сьогодні у приватному будинку в селі Білухівка. Після ліквідації пожежі рятувальники виявили тіло загиблої. Попередня причина вибуху – витік газу. Поліція встановлює обставини події. ㅤ Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T13:46:01+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/MWc5lW5iah105r7hx8Ltwc1IOQdrNCjBiw8zigel8VhZaENvgLF5GW-Wrg5Peg6n7xpC28Tcx9mEMbXKaCIa2liiq9bFj86xI2gCmLoSQIJAErS0aXZVfQ3ggXJvyqogC1kXoaN5-p9iKr_cCP0hvflgdVaOGAZ19AY__01RY7tj8mbjpaq1Y-1K0dscBPze-SF42GIV3EYkVNFwbtlF3w1iqNfmdb5r3yFMYkLPMJodITJ_EKlO7rvSTtotCSBFIzWbKBpY_xTwBn3IuCjLnyICGO1o_ULJ6VTURIPI60p2JxweHFvOQNBtyU992Qu5HczoTUI5I8ZmvgbZ-5TpTw.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "78539",
+          "url": "https://t.me/truexapoltava/78539",
+          "text": "💡 Зменшили тривалість відключень світла на сьогодні. Зміни у графіках станом на 16:50: ▪️ 1.2, 2.1, 2.2 – на 1,5 години менше; ▪️ 3.1 – на 1 годину менше; ▪️ 1.1 – на 30 хвилин менше. ㅤ Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T14:50:57+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/SYjSX_0F5AjNwfPwqs81Oss2Msh45DJJxNucvSDl5PeRXQNPGj1t5heIeyql9JmmASag12C402cbQUGCp5_lHxSqe4Dh5p_N2YPq0tVreEKWsh_jmAwjGZ7RnoAWBw99e9A-POCFGX4BtzFwn79m1Tu-L92dyl926zltScBc7lDVIr9LsHiqHvDLfRozUMnmg_kzYcNKQOcB46HGljT4zdfY54kM7vxJsApyB3NVqfVSUY00TNkrr3yTuLMkM4kZ1Paada3QQABMN5BEIx0Umw0Mp_DU2DPsRsIS_8BTsSLvaqi208B6C3FyWA_JghSPpxB7VVMS0KuhoxDDxSERHw.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "78541",
+          "url": "https://t.me/truexapoltava/78541",
+          "text": "⚡️ РОЗІГРАШ 45 000 ГРН ⚡️ «Про Бізнес» разом із «Бенефіціаром» дарує різдвяні 45 000 грн за підписку! 🎁 3 переможці отримають : 25 000 грн, 15 000 грн та 5 000 грн Щоб виграти — необхідно виконати всього 3 прості умови: 1. Підписатися на Про Бізнес 2. Підписатися на Бенефіціар 3. Натиснути нижче на кнопку «Взяти участь 👇️ ️️️️️» . ❗️ 25 грудня бот випадковим чином обере трьох щасливчиків Бажаємо успіхів!",
+          "date": "2026-12-21T16:01:48+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/RdCyl3vrFMXnf2rJV4gOxpHXw1VVSY808XIEFMqggaUO69lfAU-OmGNh95dwubNvJYmU173KzmQpoK85vGWPUdVJ5M9272l8XE1Z-GivQfaauLmW1uAnBPxWLhqlnFyn6kAm2Copy3c44wr0oNU4p0DqbfH7xuQSa_gp4vADxl7K-0pr1MBxvdgSS9wgzBXfkwpsPfi3L8wOsSQQ2WXoTeQF4hhW63ObTjt_ju3Ng-IubWwVfgEwMKPpINRcoVW4Pv01LslXL1hd_hwqruDBNHfACMOHTnJRjEDvGVywTLKtniGWArkhXlmEs0fBlXqsg57AbK9OTZ0fcbZ2DYkY2A.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "78542",
+          "url": "https://t.me/truexapoltava/78542",
+          "text": "🧀 Майже 7 років тюрми за крадіжку сиру та павербанків дали чоловіку в Полтаві. У лютому та березні чоловік тричі обкрадав місцеві магазини. Із «Сільпо» в ТРЦ «Київ» він виніс понад 7 кг сиру вартістю 4420 грн, а в «Аврорі» його здобиччю стали 9 павербанків. У суді чоловік просив суворо його не карати, однак отримав 6 років і 8 місяців ув’язнення за крадіжки та замах на грабіж. ㅤ Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T16:26:52+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/Q0-7gnbaLRVwCKdA66ZymUKTyWrDhYCLeyV_TdNyzTZgXA3z8KUyBymeX36fMxrYRJSZW_Tm10wH2g_V9dbB_y514PwbkrG7DGFDZIt41pPeU-709w95D2I0XX4lODiq0i4esc6wi1CA_hUnJYQkzv8GoH6tzEk6uxYd4JNCxb1N0BAXMG5okTbsEJ2HqXcyayp0PDCI4OEmRujJjaBiTdcJ45RlthKl9dYfxkWzB8a94b_v3JurtN45_UCo6deSkQGq3YFVc4grA_nBlunehTgYL8VXBYM7B0I2jjnDqNRXHc_9vi-Fgfm2jjX2GzznHvWzAG_Inw11HWukpOzslw.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "78543",
+          "url": "https://t.me/truexapoltava/78543",
+          "text": "💡 Оновлено графіки відключень на Полтавщині. О 18:51 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T16:52:19+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/ALTB-3S_hEY7SvIuzfPTlamwvN8eeodl9-HwRkHbxqhlg0NcpJiiDci29gl1iG9wLg6xNugbv4-7iNKm6PT_8HZFbkBhhz5YtA1dMVWizvnUFyV3hM6Tuw6GXg6TaDzqh4lpQnOhLdXjMKUo4AWIVy8ybDRxtt0F9mXiU1Kxxe1S5kLERGcHNukRWKvDaLhaRwJehtNrJ8f42psAfWLJmRoEPIrMlti_UNrEEIpsmpfe-2PySFn_a5RgJcnvz8U11mU3GXeW3jpROj37v3Xv2-OPXT881FCbl6Y1ciJi3QacNboeKRo0ONqKijudMzgpzKY3y_GBEqRNQw67F5chAA.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "78544",
+          "url": "https://t.me/truexapoltava/78544",
+          "text": "🎁 Забирай новий MacBook, Айфони та AirPods : топові Telegram-канали запускають масштабний новорічний розіграш. 😏 Серед подарунків — MacBook Air M5, 3 IPhone 18 Pro та 14 Apple AirPods 5. Умови — дуже прості: 1. Підпишись на Times of Ukraine 2. Підпишись на OPG 🇺🇦 3. Підпишись на Гриф «Таємно» 4. Підпишись на абзац 5. Натисни кнопку «Взяти участь». Уже 31 грудня, буквально за кілька годин до Нового року, бот обере 18 щасливчиків 🔥",
+          "date": "2026-12-21T18:04:51+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/a0UoG5l7pZTPf11Z_BnmdZrwKTLu2R9cdQDkozwWpZ7Fty_LA2TZXej_tOhhazP2P8hTToJNqFE96wU81SWP1BiPZPrS-RXvgoWQgza2FNN1ANl9r5adclDyMkhISOKgfEh9uxfSs0tewEy11twLFP_8yKIBN-KRr39LwsjYe3eyNs732PzmqL1RQ6Sky7cYKNHfQt6bs8E7c5ZaWnBUilAKSQKzYmwRFdfYvziIOGr3ZDn-h0X5pUrXDvOqFnzuRu91HgHbW7ptizj-CijNnC2WSu9Dvndo9GVp18Ld6mWBMWKWcrqEX3m5L55yZeRKZoiCe29uYTWiGmKuZNfE5g.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        }
+      ],
+      "relevantPosts": [
+        {
+          "id": "78523",
+          "url": "https://t.me/truexapoltava/78523",
+          "text": "💡 Оновлено графіки відключень на Полтавщині. О 07:14 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T05:15:17+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/dS-y5TA3SmNjzc_-guX4HalwpFForpcSBFxLSE9w9VZsOxY_RL_PInvZqLq_ACrKsKMqnfvqRlgDt6zUNPWYiHFUKUhhkrs7w-W6JMYzAguia2xwX618fuFn9KNKYA7_9jDdGKMaGWq8pH376DeZvwwnZncoTrHBhhK_wqgHX120UdGkAoAvk0wqFmgocykx4ogLcuD8pkQicauhBzuHG-UjoqwOQHa4b31MqSLqYTQaY-HIunPSwx3_Pnwlj6exptV_3SqYj7D-T84Duvvw1R8hoyaJ7rbQj2bvW76BR_ewMXEw8s0gXtA8tkmubkJKJhLvktP5bmKu52Gh7qt2dA.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "78525",
+          "url": "https://t.me/truexapoltava/78525",
+          "text": "💡 Оновлено графіки відключень на Полтавщині. О 08:37 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T06:38:18+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/XcOPDLgvN7DTDuIR6SKkTm6fLL3UsN2FpMGsRclHCwhl-l6juygvC-r72N1N-ZvY55WK_IjdRJ4KqdwchoxMErItLgafi28wFWeZCQvWnuazSiAvoIgKDREQzWjiFk_xCqQSS5Wxdc6oFanUIfPh4xJYn3kG1xv8JiqmZl0faVViiKFUfBzNqDJgRmJaUAIXu3VKpJxToJKBphteoUFa-wsdUHQ4hwDESLaL1MNfj0Mp6PK1mNsUV5VYmaw1sNJIY50my2qIsQyYWztH23uZGQNxFaXEK7uB_D1jOV4EMp9CZetTim73HPvIFVQnf3sjRXg1sM6b0MJfFXqs22xfhQ.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "78528",
+          "url": "https://t.me/truexapoltava/78528",
+          "text": "❗️ Ворог атакував енергетичну інфраструктуру: є знеструмлення на Полтавщині , – Укренерго. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T10:14:38+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "78530",
+          "url": "https://t.me/truexapoltava/78530",
+          "text": "💡 Оновлено графіки відключень на Полтавщині. О 13:04 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T11:05:20+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/m8NGpPe-IWUTaJbh9qEJ6Bp8Uz5UaRv7p6JumhGpk3J_5c4RG2PhvpfkCW38eOosdGJD0T2d-cS2n82J9vpH9AztqxHBtX5MX3JiteHXyzrI52i5sOKvG_LbubqiBoQHlbUY4lgI8BtFdbNY5x4Mb1YtfH85jWqXxa8v55grCnr3N-VH3Qc6j4x4IncOaKDIWsBpIQcUpE4IG9CrJr_f4s44IpWx-aGgntT3HUsJyOUQcZn37mCTLdtEkK0LksB5iXBbaN8vZAXP6fiA5TssOJ930xUzO7gqIX8AHiOf3eIz9-TO4tSVr5o8sMeqs9uigoLynrzaeQnC6qFdcORWEg.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "78537",
+          "url": "https://t.me/truexapoltava/78537",
+          "text": "💡 Оновлено графіки відключень на Полтавщині. О 15:03 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T13:05:18+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/VodEVyoTTDTgVBdWBM1bylRmZRlXG5nz_cajvjzZnJVJb7m_1ftKKvPX3Y7RFgT06LVG4H5aXTCSQtLVxW1Lb9vUSYHAXYzrCQXwV9PD_5ATF5rpOcevg9z5Q7WSb9PxDyo8vq7gpC2-8rpfJNrM4MyNe06805qPQzsBQ-bIIsP3IWjnLLYEmsZoeCBre5odJBaewYmUovjslBIMks8ITpkoYPgS56-qIoHwf8q-29Jqe-jin3q6Y8lo8gCIUkKeNgQr-llmX_01YwFraVPC_2jsLOSzQxKLhHof4J6bhVrhJoGcw0C3FIOhdAS4RER9ZcsKhjzYMm18aKTW6UUoOg.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "78539",
+          "url": "https://t.me/truexapoltava/78539",
+          "text": "💡 Зменшили тривалість відключень світла на сьогодні. Зміни у графіках станом на 16:50: ▪️ 1.2, 2.1, 2.2 – на 1,5 години менше; ▪️ 3.1 – на 1 годину менше; ▪️ 1.1 – на 30 хвилин менше. ㅤ Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T14:50:57+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/SYjSX_0F5AjNwfPwqs81Oss2Msh45DJJxNucvSDl5PeRXQNPGj1t5heIeyql9JmmASag12C402cbQUGCp5_lHxSqe4Dh5p_N2YPq0tVreEKWsh_jmAwjGZ7RnoAWBw99e9A-POCFGX4BtzFwn79m1Tu-L92dyl926zltScBc7lDVIr9LsHiqHvDLfRozUMnmg_kzYcNKQOcB46HGljT4zdfY54kM7vxJsApyB3NVqfVSUY00TNkrr3yTuLMkM4kZ1Paada3QQABMN5BEIx0Umw0Mp_DU2DPsRsIS_8BTsSLvaqi208B6C3FyWA_JghSPpxB7VVMS0KuhoxDDxSERHw.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        },
+        {
+          "id": "78543",
+          "url": "https://t.me/truexapoltava/78543",
+          "text": "💡 Оновлено графіки відключень на Полтавщині. О 18:51 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-21T16:52:19+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/ALTB-3S_hEY7SvIuzfPTlamwvN8eeodl9-HwRkHbxqhlg0NcpJiiDci29gl1iG9wLg6xNugbv4-7iNKm6PT_8HZFbkBhhz5YtA1dMVWizvnUFyV3hM6Tuw6GXg6TaDzqh4lpQnOhLdXjMKUo4AWIVy8ybDRxtt0F9mXiU1Kxxe1S5kLERGcHNukRWKvDaLhaRwJehtNrJ8f42psAfWLJmRoEPIrMlti_UNrEEIpsmpfe-2PySFn_a5RgJcnvz8U11mU3GXeW3jpROj37v3Xv2-OPXT881FCbl6Y1ciJi3QacNboeKRo0ONqKijudMzgpzKY3y_GBEqRNQw67F5chAA.jpg",
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
+        }
+      ]
     }
   ],
-  "fetchedAt": "2026-12-21T20:12:41.885429+02:00",
+  "fetchedAt": "2026-12-21T20:16:36.972984+02:00",
   "scheduleHash": "ed2d9febb1004d0b556b682768e990f531cfff825695814c8be031d29ab066ad",
   "scheduleChangedAt": "2026-12-21T20:09:17.963764+02:00",
   "confirmed": true,
