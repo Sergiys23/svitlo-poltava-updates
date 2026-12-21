@@ -10,7 +10,7 @@
   "officialNoticeSeen": true,
   "telegramMonitor": {
     "channel": "https://t.me/s/poltavaOE",
-    "checkedAt": "2026-12-21T16:55:37.414598+02:00",
+    "checkedAt": "2026-12-21T16:56:35.785309+02:00",
     "available": true,
     "recentPosts": [
       {
@@ -213,7 +213,7 @@
     {
       "name": "Полтаваобленерго",
       "channel": "https://t.me/s/poltavaOE",
-      "checkedAt": "2026-12-21T16:55:37.414598+02:00",
+      "checkedAt": "2026-12-21T16:56:35.785309+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -415,7 +415,7 @@
     {
       "name": "Труха Полтава",
       "channel": "https://t.me/s/truexapoltava",
-      "checkedAt": "2026-12-21T16:55:37.414598+02:00",
+      "checkedAt": "2026-12-21T16:56:35.785309+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -579,7 +579,7 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-21T16:55:37.414598+02:00",
+  "fetchedAt": "2026-12-21T16:56:35.785309+02:00",
   "scheduleHash": "e08b6bdf5b768a5d52c7bec766bd5e6a304907a6f640683be5f34e710bc274d3",
   "scheduleChangedAt": "2026-12-21T16:55:37.414598+02:00",
   "confirmed": true,
