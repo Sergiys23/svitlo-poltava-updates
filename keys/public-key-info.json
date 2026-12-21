@@ -1,0 +1,8 @@
+{
+  "algorithm": "Ed25519",
+  "encoding": "raw-32-byte-base64",
+  "keyId": "svitlo-schedule-ed25519-2026-01",
+  "publicKey": "n8ByJVDsOw7b6iVxArNfAl/aYptc3/d85aHxuybjYlA=",
+  "purpose": "Verify detached signatures for schedule/schedule.json",
+  "signatureEncoding": "base64"
+}
