@@ -10,7 +10,7 @@
   "officialNoticeSeen": true,
   "telegramMonitor": {
     "channel": "https://t.me/s/poltavaOE",
-    "checkedAt": "2026-12-21T20:57:50.178783+02:00",
+    "checkedAt": "2026-12-21T21:11:27.654209+02:00",
     "available": true,
     "recentPosts": [
       {
@@ -630,8 +630,8 @@
     ]
   },
   "scheduleCorrections": {
-    "checkedAt": "2026-12-21T20:57:50.178783+02:00",
-    "count": 7,
+    "checkedAt": "2026-12-21T21:11:27.654209+02:00",
+    "count": 9,
     "notices": [
       {
         "channel": "Головні новини Полтави",
@@ -684,6 +684,38 @@
       },
       {
         "channel": "Головні новини Полтави",
+        "url": "https://t.me/poltava_tg1/25911",
+        "publishedAt": "2026-12-21T14:51:58+00:00",
+        "text": "💡 Зменшили тривалість відключень світла на сьогодні Зміни у графіках станом на 16:50: ▪️ 1.2, 2.1, 2.2 – на 1,5 години менше; ▪️ 3.1 – на 1 годину менше; ▪️ 1.1 – на 30 хвилин менше. Полтава | Підписатися",
+        "kind": "reduced_outages",
+        "affectedQueues": [
+          "1.1",
+          "1.2",
+          "2.1",
+          "2.2",
+          "3.1"
+        ],
+        "hasImage": true,
+        "status": "awaiting_ocr"
+      },
+      {
+        "channel": "Труха Полтава",
+        "url": "https://t.me/truexapoltava/78539",
+        "publishedAt": "2026-12-21T14:50:57+00:00",
+        "text": "💡 Зменшили тривалість відключень світла на сьогодні. Зміни у графіках станом на 16:50: ▪️ 1.2, 2.1, 2.2 – на 1,5 години менше; ▪️ 3.1 – на 1 годину менше; ▪️ 1.1 – на 30 хвилин менше. ㅤ Труха ⚡️ Полтава | Надіслати новину",
+        "kind": "reduced_outages",
+        "affectedQueues": [
+          "1.1",
+          "1.2",
+          "2.1",
+          "2.2",
+          "3.1"
+        ],
+        "hasImage": true,
+        "status": "awaiting_ocr"
+      },
+      {
+        "channel": "Головні новини Полтави",
         "url": "https://t.me/poltava_tg1/25908",
         "publishedAt": "2026-12-21T13:05:58+00:00",
         "text": "💡 О 15:03 «Полтаваобленерго» оновили графіки відключень на сьогодні. Для черги 1.2 — збільшили відключення. Для черг 1.1, 3.2, 5.1, 5.2, 6.1, 6.2 — зменшили. Полтава | Підписатися",
@@ -723,7 +755,7 @@
     ]
   },
   "emergencyOutageMonitoring": {
-    "checkedAt": "2026-12-21T20:57:50.178783+02:00",
+    "checkedAt": "2026-12-21T21:11:27.654209+02:00",
     "count": 0,
     "notices": []
   },
@@ -731,7 +763,7 @@
     {
       "name": "Полтаваобленерго",
       "channel": "https://t.me/s/poltavaOE",
-      "checkedAt": "2026-12-21T20:57:50.178783+02:00",
+      "checkedAt": "2026-12-21T21:11:27.654209+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -1353,7 +1385,7 @@
     {
       "name": "Труха Полтава",
       "channel": "https://t.me/s/truexapoltava",
-      "checkedAt": "2026-12-21T20:57:50.178783+02:00",
+      "checkedAt": "2026-12-21T21:11:27.654209+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -1487,9 +1519,15 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "reduced_outages",
+          "affectedQueues": [
+            "1.1",
+            "1.2",
+            "2.1",
+            "2.2",
+            "3.1"
+          ],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1660,9 +1698,15 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "reduced_outages",
+          "affectedQueues": [
+            "1.1",
+            "1.2",
+            "2.1",
+            "2.2",
+            "3.1"
+          ],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1705,7 +1749,7 @@
     {
       "name": "Головні новини Полтави",
       "channel": "https://t.me/s/poltava_tg1",
-      "checkedAt": "2026-12-21T20:57:50.178783+02:00",
+      "checkedAt": "2026-12-21T21:11:27.654209+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -1879,9 +1923,15 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "reduced_outages",
+          "affectedQueues": [
+            "1.1",
+            "1.2",
+            "2.1",
+            "2.2",
+            "3.1"
+          ],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -1999,9 +2049,15 @@
           ],
           "emergency": false,
           "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "reduced_outages",
+          "affectedQueues": [
+            "1.1",
+            "1.2",
+            "2.1",
+            "2.2",
+            "3.1"
+          ],
           "emergencyIntervals": [],
           "relevant": true
         },
@@ -2051,7 +2107,7 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-21T20:57:50.178783+02:00",
+  "fetchedAt": "2026-12-21T21:11:27.654209+02:00",
   "scheduleHash": "299d445f36feb4d466601744545673e25234fb0ddcbe1785f2bad8a37840688f",
   "scheduleChangedAt": "2026-12-21T20:57:50.178783+02:00",
   "confirmed": true,
