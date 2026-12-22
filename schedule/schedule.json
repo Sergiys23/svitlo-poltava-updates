@@ -10,7 +10,7 @@
   "officialNoticeSeen": true,
   "telegramMonitor": {
     "channel": "https://t.me/s/poltavaOE",
-    "checkedAt": "2026-12-22T13:53:34.875437+02:00",
+    "checkedAt": "2026-12-22T14:09:14.411509+02:00",
     "available": true,
     "recentPosts": [
       {
@@ -613,7 +613,7 @@
     ]
   },
   "imageAnalysis": {
-    "checkedAt": "2026-12-22T13:53:34.875437+02:00",
+    "checkedAt": "2026-12-22T14:09:14.411509+02:00",
     "imagesAnalyzed": 36,
     "results": [
       {
@@ -14127,7 +14127,7 @@
     ]
   },
   "scheduleCorrections": {
-    "checkedAt": "2026-12-22T13:53:34.875437+02:00",
+    "checkedAt": "2026-12-22T14:09:14.411509+02:00",
     "count": 1,
     "notices": [
       {
@@ -14143,7 +14143,7 @@
     ]
   },
   "emergencyOutageMonitoring": {
-    "checkedAt": "2026-12-22T13:53:34.875437+02:00",
+    "checkedAt": "2026-12-22T14:09:14.411509+02:00",
     "count": 0,
     "notices": []
   },
@@ -14151,7 +14151,7 @@
     {
       "name": "Полтаваобленерго",
       "channel": "https://t.me/s/poltavaOE",
-      "checkedAt": "2026-12-22T13:53:34.875437+02:00",
+      "checkedAt": "2026-12-22T14:09:14.411509+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -14756,9 +14756,25 @@
     {
       "name": "Труха Полтава",
       "channel": "https://t.me/s/truexapoltava",
-      "checkedAt": "2026-12-22T13:53:34.875437+02:00",
+      "checkedAt": "2026-12-22T14:09:14.411509+02:00",
       "available": true,
       "recentPosts": [
+        {
+          "id": "78570",
+          "url": "https://t.me/truexapoltava/78570",
+          "text": "Пара крилатих ракет в районі Чутового та Карлівки. ㅤ Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-22T08:40:16+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
         {
           "id": "78571",
           "url": "https://t.me/truexapoltava/78571",
@@ -15072,22 +15088,6 @@
           "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
-        },
-        {
-          "id": "78594",
-          "url": "https://t.me/truexapoltava/78594",
-          "text": "Відбій ✅",
-          "date": "2026-12-22T11:41:22+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/b0OVxutyvqMFZcEx8-hhk0k70MTqmdBtzwlazTgqE627EuwFkxpzW3VKOwkst-ntdxpoQq6GJkfFkmpTSodKxZhK5bBp2IYPuNCwBNdklG9YXKroF730FX3euDu0VLMJkL366qT4gS282oFlgEQuOdszTfWxrK_kp5BnyvfnWWf_AXsI11PT32VWeWIRT1t2j0gdJwPXqHqJ9gqRwQBFBAHSxLemfz8BHK9wFQ01w8g2y_ZahEVKpeTPaXm1fHGr5Vxukn9byrR6syhSn8ea1rGuaHFDnskmTFJlop5EMDJT3eBn1irDGOF7WexZ-bD7c3AJEIIxlpw2fYFECySvcQ.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
-          "emergencyIntervals": [],
-          "relevant": false
         }
       ],
       "relevantPosts": [
@@ -15113,25 +15113,9 @@
     {
       "name": "Головні новини Полтави",
       "channel": "https://t.me/s/poltava_tg1",
-      "checkedAt": "2026-12-22T13:53:34.875437+02:00",
+      "checkedAt": "2026-12-22T14:09:14.411509+02:00",
       "available": true,
       "recentPosts": [
-        {
-          "id": "25925",
-          "url": "https://t.me/poltava_tg1/25925",
-          "text": "❎ Полтавська область — відбій тривоги Полтава | Підписатися",
-          "date": "2026-12-22T05:14:09+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/q59Hf-RaKoQyKRhwgIQM8leyMyJz7wtSVZY8qiyBmseEg1a8nc7DeyqYU9yajd6D0Z33TU4Mk8vm2r4LXgIX_F0Pfir3g8B3hsgaZuXA8jtSwE91F7OsaeEiMNj3uVAcuafWDa2GiYRtZTJiA3-uG0Exp_JRFU8HfzbTkbc79kY7XSRdFPsqKZArXVjjDPVX63Vcmc-eSTVCe0f_7Xhfw30O0JW6FLsgOzpKZYiUNb5aR7wWAPstpMvPqkyn8RgPaRzoyc5W-5dFMawiriuClb4hOrZwUTGf3tGqJoKg8icJgBg_P-c9OW7lnI3HX1hzW57jwr9zjXPCvSPT-upCRg.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
-          "emergencyIntervals": [],
-          "relevant": false
-        },
         {
           "id": "25926",
           "url": "https://t.me/poltava_tg1/25926",
@@ -15426,6 +15410,22 @@
           "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
+        },
+        {
+          "id": "25945",
+          "url": "https://t.me/poltava_tg1/25945",
+          "text": "У Кременчуці зафіксовано влучання в районі Крюківського мосту, інформація щодо наслідків атаки уточнюється, — ОВА 🔴 Полтава | Підписатися",
+          "date": "2026-12-22T12:07:10+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/q59Hf-RaKoQyKRhwgIQM8leyMyJz7wtSVZY8qiyBmseEg1a8nc7DeyqYU9yajd6D0Z33TU4Mk8vm2r4LXgIX_F0Pfir3g8B3hsgaZuXA8jtSwE91F7OsaeEiMNj3uVAcuafWDa2GiYRtZTJiA3-uG0Exp_JRFU8HfzbTkbc79kY7XSRdFPsqKZArXVjjDPVX63Vcmc-eSTVCe0f_7Xhfw30O0JW6FLsgOzpKZYiUNb5aR7wWAPstpMvPqkyn8RgPaRzoyc5W-5dFMawiriuClb4hOrZwUTGf3tGqJoKg8icJgBg_P-c9OW7lnI3HX1hzW57jwr9zjXPCvSPT-upCRg.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
         }
       ],
       "relevantPosts": [
@@ -15466,7 +15466,7 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-22T13:53:34.875437+02:00",
+  "fetchedAt": "2026-12-22T14:09:14.411509+02:00",
   "scheduleHash": "46147ee4846395d3a3a667e324fcb9b03c7cbc5e710a1bc18b07997b862b90c5",
   "scheduleChangedAt": "2026-12-22T13:04:32.930474+02:00",
   "confirmed": true,
