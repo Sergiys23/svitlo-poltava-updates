@@ -10,7 +10,7 @@
   "officialNoticeSeen": true,
   "telegramMonitor": {
     "channel": "https://t.me/s/poltavaOE",
-    "checkedAt": "2026-12-22T23:12:21.924078+02:00",
+    "checkedAt": "2026-12-22T23:29:29.441780+02:00",
     "available": true,
     "recentPosts": [
       {
@@ -613,7 +613,7 @@
     ]
   },
   "imageAnalysis": {
-    "checkedAt": "2026-12-22T23:12:21.924078+02:00",
+    "checkedAt": "2026-12-22T23:29:29.441780+02:00",
     "imagesAnalyzed": 52,
     "results": [
       {
@@ -21805,7 +21805,7 @@
     ]
   },
   "scheduleCorrections": {
-    "checkedAt": "2026-12-22T23:12:21.924078+02:00",
+    "checkedAt": "2026-12-22T23:29:29.441780+02:00",
     "count": 6,
     "notices": [
       {
@@ -21871,7 +21871,7 @@
     ]
   },
   "emergencyOutageMonitoring": {
-    "checkedAt": "2026-12-22T23:12:21.924078+02:00",
+    "checkedAt": "2026-12-22T23:29:29.441780+02:00",
     "count": 0,
     "notices": []
   },
@@ -21879,7 +21879,7 @@
     {
       "name": "Полтаваобленерго",
       "channel": "https://t.me/s/poltavaOE",
-      "checkedAt": "2026-12-22T23:12:21.924078+02:00",
+      "checkedAt": "2026-12-22T23:29:29.441780+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -22484,25 +22484,9 @@
     {
       "name": "Труха Полтава",
       "channel": "https://t.me/s/truexapoltava",
-      "checkedAt": "2026-12-22T23:12:21.924078+02:00",
+      "checkedAt": "2026-12-22T23:29:29.441780+02:00",
       "available": true,
       "recentPosts": [
-        {
-          "id": "78614",
-          "url": "https://t.me/truexapoltava/78614",
-          "text": "❗️ Загроза ракетного удару із застосуванням стратегічної авіації цієї ночі , – монітори. Фіксують дії ворога, що вказують на підготовку до атаки, зокрема потенційна активність авіації. Чекаємо на більшу інформацію. Не ігноруйте сигнали тривоги! Труха ⚡️ Полтава | Надіслати новину",
-          "date": "2026-12-22T15:40:29+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/uANw7msj6BR6wwmdtTIf3RLRX-CHJy3D28nEdPLBbJ-WHmYwSW59gB84DgjknTuttiDnhUgGZk1vOWwVm5C9WAKPwHdJLQWIws405VwYZqknmnavfAYQrMi6BlAwXcxjYE3EvbN7DJmD5hOpmHZh7ZLEUhh3VBiP9mOPKHfhj7ZupN_bAVPX7lxEMhRbpics77pddfFDYNew-dm2uUsATKSNj6RJorKAvdpD_JlOwiHOqxPLg3Yl57Ih23HL5k2Kt5r3d8Qt17CtEG_8Ch7aDEy00smNUEv3B8ymbLrGzI6tFzxo-4WuD2KUMod070cCMjS-PV8865wS8I9AAdaY9A.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
-          "emergencyIntervals": [],
-          "relevant": false
-        },
         {
           "id": "78617",
           "url": "https://t.me/truexapoltava/78617",
@@ -22738,6 +22722,22 @@
           "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
+        },
+        {
+          "id": "78642",
+          "url": "https://t.me/truexapoltava/78642",
+          "text": "Ракета на Миргород/Лубни. @",
+          "date": "2026-12-22T21:28:57+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/uANw7msj6BR6wwmdtTIf3RLRX-CHJy3D28nEdPLBbJ-WHmYwSW59gB84DgjknTuttiDnhUgGZk1vOWwVm5C9WAKPwHdJLQWIws405VwYZqknmnavfAYQrMi6BlAwXcxjYE3EvbN7DJmD5hOpmHZh7ZLEUhh3VBiP9mOPKHfhj7ZupN_bAVPX7lxEMhRbpics77pddfFDYNew-dm2uUsATKSNj6RJorKAvdpD_JlOwiHOqxPLg3Yl57Ih23HL5k2Kt5r3d8Qt17CtEG_8Ch7aDEy00smNUEv3B8ymbLrGzI6tFzxo-4WuD2KUMod070cCMjS-PV8865wS8I9AAdaY9A.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
         }
       ],
       "relevantPosts": [
@@ -22865,7 +22865,7 @@
     {
       "name": "Головні новини Полтави",
       "channel": "https://t.me/s/poltava_tg1",
-      "checkedAt": "2026-12-22T23:12:21.924078+02:00",
+      "checkedAt": "2026-12-22T23:29:29.441780+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -23266,9 +23266,9 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-22T23:12:21.924078+02:00",
-  "scheduleHash": "ae2625a413d142c474a9f481f02c78f7ec56f7d6764c3d33d1d1bfe4821c9a92",
-  "scheduleChangedAt": "2026-12-22T20:57:53.891225+02:00",
+  "fetchedAt": "2026-12-22T23:29:29.441780+02:00",
+  "scheduleHash": "3360c96a1526912e2c4cdd2eb6ed9da33fe97a56aba2e3a3f6f3a9dd11d87375",
+  "scheduleChangedAt": "2026-12-22T23:29:29.441780+02:00",
   "confirmed": true,
   "queues": {
     "1.1": {
@@ -23285,10 +23285,6 @@
       ],
       "tomorrowConfirmed": true,
       "tomorrowOutages": [
-        {
-          "start": 300,
-          "end": 330
-        },
         {
           "start": 660,
           "end": 780
@@ -23318,10 +23314,6 @@
       "tomorrowConfirmed": true,
       "tomorrowOutages": [
         {
-          "start": 330,
-          "end": 360
-        },
-        {
           "start": 690,
           "end": 810
         },
@@ -23350,7 +23342,7 @@
       "tomorrowConfirmed": true,
       "tomorrowOutages": [
         {
-          "start": 360,
+          "start": 420,
           "end": 450
         },
         {
@@ -23406,10 +23398,6 @@
       "tomorrowConfirmed": true,
       "tomorrowOutages": [
         {
-          "start": 0,
-          "end": 60
-        },
-        {
           "start": 420,
           "end": 510
         },
@@ -23437,10 +23425,6 @@
       ],
       "tomorrowConfirmed": true,
       "tomorrowOutages": [
-        {
-          "start": 60,
-          "end": 120
-        },
         {
           "start": 450,
           "end": 540
@@ -23470,10 +23454,6 @@
       "tomorrowConfirmed": true,
       "tomorrowOutages": [
         {
-          "start": 120,
-          "end": 150
-        },
-        {
           "start": 480,
           "end": 570
         },
@@ -23501,10 +23481,6 @@
       ],
       "tomorrowConfirmed": true,
       "tomorrowOutages": [
-        {
-          "start": 150,
-          "end": 180
-        },
         {
           "start": 510,
           "end": 630
@@ -23534,10 +23510,6 @@
       "tomorrowConfirmed": true,
       "tomorrowOutages": [
         {
-          "start": 180,
-          "end": 210
-        },
-        {
           "start": 540,
           "end": 660
         },
@@ -23565,10 +23537,6 @@
       ],
       "tomorrowConfirmed": true,
       "tomorrowOutages": [
-        {
-          "start": 210,
-          "end": 240
-        },
         {
           "start": 570,
           "end": 690
@@ -23598,10 +23566,6 @@
       "tomorrowConfirmed": true,
       "tomorrowOutages": [
         {
-          "start": 240,
-          "end": 270
-        },
-        {
           "start": 600,
           "end": 720
         },
@@ -23630,10 +23594,6 @@
       "tomorrowConfirmed": true,
       "tomorrowOutages": [
         {
-          "start": 270,
-          "end": 300
-        },
-        {
           "start": 630,
           "end": 750
         },
@@ -23660,10 +23620,6 @@
     }
   ],
   "tomorrowOutages": [
-    {
-      "start": 300,
-      "end": 330
-    },
     {
       "start": 660,
       "end": 780
