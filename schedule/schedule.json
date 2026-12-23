@@ -10,7 +10,7 @@
   "officialNoticeSeen": true,
   "telegramMonitor": {
     "channel": "https://t.me/s/poltavaOE",
-    "checkedAt": "2026-12-23T22:45:44.015133+02:00",
+    "checkedAt": "2026-12-23T23:07:27.255979+02:00",
     "available": true,
     "recentPosts": [
       {
@@ -579,971 +579,9 @@
     ]
   },
   "imageAnalysis": {
-    "checkedAt": "2026-12-23T22:45:44.015133+02:00",
-    "imagesAnalyzed": 36,
+    "checkedAt": "2026-12-23T23:07:27.255979+02:00",
+    "imagesAnalyzed": 38,
     "results": [
-      {
-        "type": "radial_or_spiral_chart",
-        "ocrText": "о ос о о6о о о о о о о о @\nо о\nee\nSe\n%\nЗАСТОСОВАНО\nМ\n3 Sy\nГРАФІК\n8\nУ,\nА\nПОГОДИННИХ\nУж.\nВІДКЛЮЧЕНЬ\n? ©\nо о о о е\nв”\nЗ\n‘i\nУ РУ\n@\n3ACTOCOBAHO AP oss\nГРАФІК і Wye. ..\nПОГОДИННИХ я №.\nВІДКЛЮЧЕНЬ |\n.\nЗАСТОСОВАНО / \" Я...\nГРАФІК р\nПОГОДИННИХ а 8 №.",
-        "ocrPasses": [
-          {
-            "pass": "gray_psm6",
-            "characters": 63,
-            "returnCode": 0
-          },
-          {
-            "pass": "contrast_psm11",
-            "characters": 112,
-            "returnCode": 0
-          },
-          {
-            "pass": "sharp_psm11",
-            "characters": 80,
-            "returnCode": 0
-          },
-          {
-            "pass": "threshold_psm6",
-            "characters": 67,
-            "returnCode": 0
-          }
-        ],
-        "visual": {
-          "width": 800,
-          "height": 562,
-          "format": "JPEG",
-          "hasRadialStructure": true,
-          "circleCount": 48,
-          "circles": [
-            {
-              "center": [
-                474.6,
-                525.0
-              ],
-              "radius": 272.9,
-              "normalizedRadius": 0.4856
-            },
-            {
-              "center": [
-                695.4,
-                67.8
-              ],
-              "radius": 270.3,
-              "normalizedRadius": 0.4809
-            },
-            {
-              "center": [
-                411.0,
-                418.2
-              ],
-              "radius": 267.6,
-              "normalizedRadius": 0.4762
-            },
-            {
-              "center": [
-                784.2,
-                124.2
-              ],
-              "radius": 267.6,
-              "normalizedRadius": 0.4762
-            },
-            {
-              "center": [
-                382.2,
-                508.2
-              ],
-              "radius": 254.4,
-              "normalizedRadius": 0.4527
-            },
-            {
-              "center": [
-                305.4,
-                250.2
-              ],
-              "radius": 241.2,
-              "normalizedRadius": 0.4293
-            },
-            {
-              "center": [
-                184.2,
-                253.8
-              ],
-              "radius": 236.0,
-              "normalizedRadius": 0.4199
-            },
-            {
-              "center": [
-                328.2,
-                317.4
-              ],
-              "radius": 228.0,
-              "normalizedRadius": 0.4058
-            },
-            {
-              "center": [
-                309.0,
-                505.8
-              ],
-              "radius": 228.0,
-              "normalizedRadius": 0.4058
-            },
-            {
-              "center": [
-                246.6,
-                214.2
-              ],
-              "radius": 222.8,
-              "normalizedRadius": 0.3964
-            },
-            {
-              "center": [
-                294.6,
-                84.6
-              ],
-              "radius": 220.0,
-              "normalizedRadius": 0.3915
-            },
-            {
-              "center": [
-                444.6,
-                113.4
-              ],
-              "radius": 212.2,
-              "normalizedRadius": 0.3776
-            }
-          ],
-          "radialColorSamples": [
-            {
-              "ring": 0,
-              "samples": [
-                {
-                  "slot": 0,
-                  "rgb": [
-                    59,
-                    49,
-                    37
-                  ],
-                  "hsv": [
-                    16,
-                    95,
-                    59
-                  ]
-                },
-                {
-                  "slot": 1,
-                  "rgb": [
-                    65,
-                    53,
-                    27
-                  ],
-                  "hsv": [
-                    21,
-                    149,
-                    65
-                  ]
-                },
-                {
-                  "slot": 2,
-                  "rgb": [
-                    72,
-                    59,
-                    40
-                  ],
-                  "hsv": [
-                    18,
-                    113,
-                    72
-                  ]
-                },
-                {
-                  "slot": 3,
-                  "rgb": [
-                    74,
-                    60,
-                    33
-                  ],
-                  "hsv": [
-                    20,
-                    141,
-                    74
-                  ]
-                },
-                {
-                  "slot": 4,
-                  "rgb": [
-                    59,
-                    47,
-                    21
-                  ],
-                  "hsv": [
-                    21,
-                    164,
-                    59
-                  ]
-                },
-                {
-                  "slot": 5,
-                  "rgb": [
-                    64,
-                    52,
-                    26
-                  ],
-                  "hsv": [
-                    21,
-                    151,
-                    64
-                  ]
-                },
-                {
-                  "slot": 6,
-                  "rgb": [
-                    10,
-                    70,
-                    142
-                  ],
-                  "hsv": [
-                    106,
-                    237,
-                    142
-                  ]
-                },
-                {
-                  "slot": 18,
-                  "rgb": [
-                    1,
-                    1,
-                    1
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                {
-                  "slot": 19,
-                  "rgb": [
-                    4,
-                    4,
-                    4
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    4
-                  ]
-                },
-                {
-                  "slot": 20,
-                  "rgb": [
-                    8,
-                    8,
-                    8
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    8
-                  ]
-                },
-                {
-                  "slot": 21,
-                  "rgb": [
-                    16,
-                    16,
-                    16
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    16
-                  ]
-                },
-                {
-                  "slot": 22,
-                  "rgb": [
-                    25,
-                    25,
-                    25
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    25
-                  ]
-                },
-                {
-                  "slot": 23,
-                  "rgb": [
-                    97,
-                    98,
-                    100
-                  ],
-                  "hsv": [
-                    110,
-                    8,
-                    100
-                  ]
-                }
-              ]
-            },
-            {
-              "ring": 1,
-              "samples": [
-                {
-                  "slot": 11,
-                  "rgb": [
-                    4,
-                    6,
-                    1
-                  ],
-                  "hsv": [
-                    42,
-                    213,
-                    6
-                  ]
-                },
-                {
-                  "slot": 12,
-                  "rgb": [
-                    10,
-                    9,
-                    7
-                  ],
-                  "hsv": [
-                    20,
-                    77,
-                    10
-                  ]
-                },
-                {
-                  "slot": 13,
-                  "rgb": [
-                    41,
-                    28,
-                    19
-                  ],
-                  "hsv": [
-                    12,
-                    137,
-                    41
-                  ]
-                },
-                {
-                  "slot": 14,
-                  "rgb": [
-                    120,
-                    147,
-                    154
-                  ],
-                  "hsv": [
-                    96,
-                    56,
-                    154
-                  ]
-                },
-                {
-                  "slot": 15,
-                  "rgb": [
-                    165,
-                    170,
-                    163
-                  ],
-                  "hsv": [
-                    51,
-                    11,
-                    170
-                  ]
-                },
-                {
-                  "slot": 16,
-                  "rgb": [
-                    28,
-                    24,
-                    15
-                  ],
-                  "hsv": [
-                    21,
-                    118,
-                    28
-                  ]
-                },
-                {
-                  "slot": 17,
-                  "rgb": [
-                    12,
-                    14,
-                    13
-                  ],
-                  "hsv": [
-                    75,
-                    36,
-                    14
-                  ]
-                },
-                {
-                  "slot": 18,
-                  "rgb": [
-                    11,
-                    12,
-                    14
-                  ],
-                  "hsv": [
-                    110,
-                    55,
-                    14
-                  ]
-                },
-                {
-                  "slot": 19,
-                  "rgb": [
-                    255,
-                    255,
-                    255
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    255
-                  ]
-                }
-              ]
-            },
-            {
-              "ring": 2,
-              "samples": [
-                {
-                  "slot": 0,
-                  "rgb": [
-                    36,
-                    111,
-                    134
-                  ],
-                  "hsv": [
-                    97,
-                    187,
-                    134
-                  ]
-                },
-                {
-                  "slot": 1,
-                  "rgb": [
-                    50,
-                    37,
-                    21
-                  ],
-                  "hsv": [
-                    17,
-                    148,
-                    50
-                  ]
-                },
-                {
-                  "slot": 2,
-                  "rgb": [
-                    35,
-                    29,
-                    15
-                  ],
-                  "hsv": [
-                    21,
-                    146,
-                    35
-                  ]
-                },
-                {
-                  "slot": 3,
-                  "rgb": [
-                    173,
-                    186,
-                    194
-                  ],
-                  "hsv": [
-                    101,
-                    28,
-                    194
-                  ]
-                },
-                {
-                  "slot": 4,
-                  "rgb": [
-                    63,
-                    54,
-                    37
-                  ],
-                  "hsv": [
-                    20,
-                    105,
-                    63
-                  ]
-                },
-                {
-                  "slot": 5,
-                  "rgb": [
-                    132,
-                    100,
-                    59
-                  ],
-                  "hsv": [
-                    17,
-                    141,
-                    132
-                  ]
-                },
-                {
-                  "slot": 6,
-                  "rgb": [
-                    61,
-                    49,
-                    37
-                  ],
-                  "hsv": [
-                    15,
-                    100,
-                    61
-                  ]
-                },
-                {
-                  "slot": 7,
-                  "rgb": [
-                    2,
-                    6,
-                    7
-                  ],
-                  "hsv": [
-                    96,
-                    182,
-                    7
-                  ]
-                },
-                {
-                  "slot": 8,
-                  "rgb": [
-                    1,
-                    1,
-                    1
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                {
-                  "slot": 16,
-                  "rgb": [
-                    1,
-                    1,
-                    1
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                {
-                  "slot": 17,
-                  "rgb": [
-                    212,
-                    212,
-                    212
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    212
-                  ]
-                },
-                {
-                  "slot": 18,
-                  "rgb": [
-                    239,
-                    239,
-                    239
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    239
-                  ]
-                },
-                {
-                  "slot": 19,
-                  "rgb": [
-                    17,
-                    17,
-                    17
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    17
-                  ]
-                },
-                {
-                  "slot": 20,
-                  "rgb": [
-                    30,
-                    30,
-                    30
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    30
-                  ]
-                },
-                {
-                  "slot": 21,
-                  "rgb": [
-                    42,
-                    42,
-                    42
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    42
-                  ]
-                },
-                {
-                  "slot": 22,
-                  "rgb": [
-                    59,
-                    59,
-                    59
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    59
-                  ]
-                },
-                {
-                  "slot": 23,
-                  "rgb": [
-                    63,
-                    63,
-                    63
-                  ],
-                  "hsv": [
-                    0,
-                    0,
-                    63
-                  ]
-                }
-              ]
-            },
-            {
-              "ring": 3,
-              "samples": [
-                {
-                  "slot": 12,
-                  "rgb": [
-                    12,
-                    8,
-                    5
-                  ],
-                  "hsv": [
-                    13,
-                    149,
-                    12
-                  ]
-                },
-                {
-                  "slot": 13,
-                  "rgb": [
-                    61,
-                    52,
-                    43
-                  ],
-                  "hsv": [
-                    15,
-                    75,
-                    61
-                  ]
-                },
-                {
-                  "slot": 14,
-                  "rgb": [
-                    54,
-                    55,
-                    39
-                  ],
-                  "hsv": [
-                    32,
-                    74,
-                    55
-                  ]
-                },
-                {
-                  "slot": 15,
-                  "rgb": [
-                    50,
-                    41,
-                    26
-                  ],
-                  "hsv": [
-                    19,
-                    122,
-                    50
-                  ]
-                },
-                {
-                  "slot": 16,
-                  "rgb": [
-                    9,
-                    8,
-                    4
-                  ],
-                  "hsv": [
-                    24,
-                    142,
-                    9
-                  ]
-                },
-                {
-                  "slot": 17,
-                  "rgb": [
-                    44,
-                    42,
-                    30
-                  ],
-                  "hsv": [
-                    26,
-                    81,
-                    44
-                  ]
-                },
-                {
-                  "slot": 18,
-                  "rgb": [
-                    46,
-                    39,
-                    29
-                  ],
-                  "hsv": [
-                    18,
-                    94,
-                    46
-                  ]
-                },
-                {
-                  "slot": 19,
-                  "rgb": [
-                    20,
-                    19,
-                    17
-                  ],
-                  "hsv": [
-                    20,
-                    38,
-                    20
-                  ]
-                },
-                {
-                  "slot": 20,
-                  "rgb": [
-                    83,
-                    86,
-                    75
-                  ],
-                  "hsv": [
-                    38,
-                    33,
-                    86
-                  ]
-                }
-              ]
-            }
-          ],
-          "dominantColors": [
-            {
-              "rgb": [
-                0,
-                0,
-                0
-              ],
-              "share": 0.345
-            },
-            {
-              "rgb": [
-                32,
-                32,
-                32
-              ],
-              "share": 0.131
-            },
-            {
-              "rgb": [
-                64,
-                64,
-                64
-              ],
-              "share": 0.081
-            },
-            {
-              "rgb": [
-                224,
-                224,
-                224
-              ],
-              "share": 0.076
-            },
-            {
-              "rgb": [
-                96,
-                96,
-                96
-              ],
-              "share": 0.067
-            },
-            {
-              "rgb": [
-                32,
-                32,
-                0
-              ],
-              "share": 0.062
-            },
-            {
-              "rgb": [
-                128,
-                128,
-                128
-              ],
-              "share": 0.033
-            },
-            {
-              "rgb": [
-                0,
-                96,
-                160
-              ],
-              "share": 0.02
-            }
-          ],
-          "analysis": "opencv_geometry_profile"
-        },
-        "recognizedQueues": [],
-        "parsedQueueCount": 0,
-        "timeMarks": [],
-        "intervals": {},
-        "status": "radial_detected_needs_semantic_mapping",
-        "sourceUrl": "https://t.me/poltavaOE/4733",
-        "imageUrl": "https://cdn4.telesco.pe/file/fvQkCKY069GXHOzU8uqdQXMcv04hCfBabC8n6nTmNn_Uhr5WtZgbG4rt4xrJGjwDP1eGibRRNyRWNrXxxShpd7arRblNKtIDoQd4XJh8RwsC4jOjPv0F7P7QPdo07_xgrA_68CPrI3yxRtp9IHaC34pZANPqL6_gQQq-YepKixeG0kiK-6QcchZXSxdEbzcMkwnHdqBzI6QssADwyMJlRPb0umeRjBthUxShHjuk44qNMFzw7oZMPfF2GQfuJfU4WUOMIF9K1oRtA80esnSe5FKxkBKZr4jmtwy-fT1JUSKGEIusFE7ymwsBEy5Husq_JXrjr8-zv_emMOCeig2Fvw.jpg",
-        "publishedAt": "2026-12-22T18:05:25+00:00"
-      },
-      {
-        "type": "text_or_infographic",
-        "ocrText": "aR ona\nOBsGEHERKO\nПОЛТАВА\n=НЕРПО\nОБЛ ЕНЕВ ПО\nиво",
-        "ocrPasses": [
-          {
-            "pass": "gray_psm6",
-            "characters": 12,
-            "returnCode": 0
-          },
-          {
-            "pass": "contrast_psm11",
-            "characters": 4,
-            "returnCode": 0
-          },
-          {
-            "pass": "sharp_psm11",
-            "characters": 16,
-            "returnCode": 0
-          },
-          {
-            "pass": "threshold_psm6",
-            "characters": 18,
-            "returnCode": 0
-          }
-        ],
-        "visual": {
-          "width": 160,
-          "height": 160,
-          "format": "JPEG",
-          "hasRadialStructure": false,
-          "circleCount": 0,
-          "circles": [],
-          "radialColorSamples": [],
-          "dominantColors": [
-            {
-              "rgb": [
-                224,
-                224,
-                224
-              ],
-              "share": 0.911
-            },
-            {
-              "rgb": [
-                192,
-                224,
-                224
-              ],
-              "share": 0.017
-            },
-            {
-              "rgb": [
-                32,
-                96,
-                128
-              ],
-              "share": 0.011
-            },
-            {
-              "rgb": [
-                160,
-                192,
-                224
-              ],
-              "share": 0.006
-            },
-            {
-              "rgb": [
-                64,
-                96,
-                128
-              ],
-              "share": 0.005
-            },
-            {
-              "rgb": [
-                224,
-                192,
-                0
-              ],
-              "share": 0.005
-            },
-            {
-              "rgb": [
-                128,
-                160,
-                192
-              ],
-              "share": 0.005
-            },
-            {
-              "rgb": [
-                64,
-                128,
-                160
-              ],
-              "share": 0.004
-            }
-          ],
-          "analysis": "opencv_geometry_profile"
-        },
-        "recognizedQueues": [],
-        "parsedQueueCount": 0,
-        "timeMarks": [],
-        "intervals": {},
-        "status": "text_extracted_needs_review",
-        "sourceUrl": "https://t.me/poltavaOE/4733",
-        "imageUrl": "https://cdn4.telesco.pe/file/plzTLux11mXWns0CqeApmYPuvo3k0HTASnb-GEy15_96tZ1oOstEmeUb1ecQiy5P-AlQ720jfK146NhxjvnEuYTovSe7EONORcg_znH2OFvVbU7z0lmJ3sMCCWYaG5fhfa0mXDJvMp42Xe-7XI-H2b4Y_KJt0yMhpH5VdCDjhRwLZ31nN7lQq77uxRPuh4W2wyt1CWkeyZ99xAlSL_WuSbfiRdQZWxUS6FoPGquV5mEdc_yQff0Cci40xD-4i_iJ30AIPygLAujrhi06eDnDSLm0Jgrk2Bv_KrZIhMuMPPpyBC7jP3WsEJmB9NpClOqasToPQpIyYz7eehf3ZFMtkA.jpg",
-        "publishedAt": "2026-12-22T18:05:25+00:00"
-      },
       {
         "type": "radial_or_spiral_chart",
         "ocrText": "Е 22\nЗАСТОСОВАНО ГРАФІК\nАВАРІЙНИХ ВІДКЛЮЧЕНЬ\nЗ\nй\ni\n(\nЗАС п РАФІК",
@@ -10633,6 +9671,1811 @@
         "publishedAt": "2026-12-23T19:09:20+00:00"
       },
       {
+        "type": "radial_or_spiral_chart",
+        "ocrText": "wa Графік відключень - Полтавська область\n= 24.12.2026\nг епегду-ца.іпіа\n1.1\n1.2\n12:00-14:30\n18:00-20:00\n07:00-07:30\n12:30-15:00\n18:30-20:00\n+19.5 -4.5\n2.1\n07:00-08:00\n13:00-15:30\n2.2\n07:30-08:30\n13:30-16:00\n19:00-20:30\n19:30-21:00\n+19 -5\n3.1\n3.2\n08:00-09:00\n14:00-16:30\n08:30-10:30\n14:30-17:00\n20:00-21:30\n20:30-22:00\n+18 -6\n4.1\n09:00-11:00\n15:00-17:30\n4.2\n10:00-11:30\n15:30-18:00\n21:00-22:30\n21:30-23:00\n+18.5 -5.5\n5.1\n10:00-12:00\n16:00-18:30\n5.2\n10:30-12:30\n16:30-19:00\n22:00-23:30\n22:30-00:00\n6.1\n11:00-13:00\n17:00-19:30\n6.2\n11:30-13:30\n17:30-20:00\n23:00-00:00\n23:30-00:00\nБу Графік відключень - Полтавська область\nг energy-ua.info\n1.2 07:00-07:30\n418.5 -5.5\n+18 -Б\noa Графік відключень - Полтавська область\n™ 24.12.2026 г energy-ua.info\n1.1 12:00-14:30 18:00-20:00 1.2 07:00-07:30 12:30-15:00\n+19.5 -4.5 +19.5 -4.5\n2.1 07:00-08:00 13:00-15:30 2.2 07:30-08:30 13:30-16:00\n19:00-20:30 19:30-21:00\n+19 -5 +19 -5\n3.1 08:00-09:00 14:00-16:30 3-2 08:30-10:30 14:30-17:00\n20:00-21:30 20:30-22:00\n+19 -5 +18 -6\n4.1 09:00-11:00 15:00-17:30 4-2 10:00-11:30 15:30-18:00\n21:00-22:30 21:30-23:00\n+18 -6 +18.5 -5.5\n5.1 10:00-12:00 16:00-18:30 5-2 10:30-12:30 16:30-19:00\n22:00-23:30 22:30-00:00\n+18 -6 +18 -6\n6.1 11:00-13:00 17:00-19:30 6.2 11:30-13:30 17:30-20:00\n23:00-00:00 23:30-00:00\n+18.5 -5.5 +19 -5\n5 Графік відключень - Полтавська область\n3.1 08:00-09:00 14:00-16:30 3.2 08:30-10:30 14:30-17:00\n+18 -Б +18.5 -5.5\n5.1 10:00-12:00 16:00-18:30 5.2 10:30-12:30 16:30-19:00",
+        "ocrPasses": [
+          {
+            "pass": "gray_psm6",
+            "characters": 640,
+            "returnCode": 0
+          },
+          {
+            "pass": "contrast_psm11",
+            "characters": 701,
+            "returnCode": 0
+          },
+          {
+            "pass": "sharp_psm11",
+            "characters": 700,
+            "returnCode": 0
+          },
+          {
+            "pass": "threshold_psm6",
+            "characters": 639,
+            "returnCode": 0
+          }
+        ],
+        "visual": {
+          "width": 622,
+          "height": 800,
+          "format": "JPEG",
+          "hasRadialStructure": true,
+          "circleCount": 17,
+          "circles": [
+            {
+              "center": [
+                287.4,
+                269.4
+              ],
+              "radius": 257.1,
+              "normalizedRadius": 0.4134
+            },
+            {
+              "center": [
+                12.6,
+                460.2
+              ],
+              "radius": 245.0,
+              "normalizedRadius": 0.3939
+            },
+            {
+              "center": [
+                331.8,
+                462.6
+              ],
+              "radius": 243.9,
+              "normalizedRadius": 0.3922
+            },
+            {
+              "center": [
+                316.2,
+                345.0
+              ],
+              "radius": 241.3,
+              "normalizedRadius": 0.3879
+            },
+            {
+              "center": [
+                323.4,
+                575.4
+              ],
+              "radius": 240.0,
+              "normalizedRadius": 0.3858
+            },
+            {
+              "center": [
+                263.4,
+                690.6
+              ],
+              "radius": 167.8,
+              "normalizedRadius": 0.2698
+            },
+            {
+              "center": [
+                36.6,
+                229.8
+              ],
+              "radius": 164.0,
+              "normalizedRadius": 0.2637
+            },
+            {
+              "center": [
+                269.4,
+                23.4
+              ],
+              "radius": 159.1,
+              "normalizedRadius": 0.2558
+            },
+            {
+              "center": [
+                233.4,
+                109.8
+              ],
+              "radius": 122.2,
+              "normalizedRadius": 0.1965
+            },
+            {
+              "center": [
+                252.6,
+                459.0
+              ],
+              "radius": 121.0,
+              "normalizedRadius": 0.1946
+            },
+            {
+              "center": [
+                365.4,
+                690.6
+              ],
+              "radius": 120.0,
+              "normalizedRadius": 0.1929
+            },
+            {
+              "center": [
+                174.6,
+                459.0
+              ],
+              "radius": 119.1,
+              "normalizedRadius": 0.1915
+            }
+          ],
+          "radialColorSamples": [
+            {
+              "ring": 0,
+              "samples": [
+                {
+                  "slot": 0,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 1,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 2,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 3,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 4,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 5,
+                  "rgb": [
+                    236,
+                    242,
+                    255
+                  ],
+                  "hsv": [
+                    111,
+                    19,
+                    255
+                  ]
+                },
+                {
+                  "slot": 6,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 7,
+                  "rgb": [
+                    240,
+                    244,
+                    253
+                  ],
+                  "hsv": [
+                    111,
+                    13,
+                    253
+                  ]
+                },
+                {
+                  "slot": 8,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 9,
+                  "rgb": [
+                    255,
+                    254,
+                    255
+                  ],
+                  "hsv": [
+                    150,
+                    1,
+                    255
+                  ]
+                },
+                {
+                  "slot": 10,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 11,
+                  "rgb": [
+                    235,
+                    243,
+                    255
+                  ],
+                  "hsv": [
+                    108,
+                    20,
+                    255
+                  ]
+                },
+                {
+                  "slot": 12,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 13,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 14,
+                  "rgb": [
+                    253,
+                    253,
+                    255
+                  ],
+                  "hsv": [
+                    120,
+                    2,
+                    255
+                  ]
+                },
+                {
+                  "slot": 15,
+                  "rgb": [
+                    255,
+                    254,
+                    255
+                  ],
+                  "hsv": [
+                    150,
+                    1,
+                    255
+                  ]
+                },
+                {
+                  "slot": 16,
+                  "rgb": [
+                    254,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    90,
+                    1,
+                    255
+                  ]
+                },
+                {
+                  "slot": 17,
+                  "rgb": [
+                    241,
+                    244,
+                    253
+                  ],
+                  "hsv": [
+                    113,
+                    12,
+                    253
+                  ]
+                },
+                {
+                  "slot": 18,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 19,
+                  "rgb": [
+                    235,
+                    243,
+                    254
+                  ],
+                  "hsv": [
+                    107,
+                    19,
+                    254
+                  ]
+                },
+                {
+                  "slot": 20,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 21,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 22,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 23,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                }
+              ]
+            },
+            {
+              "ring": 1,
+              "samples": [
+                {
+                  "slot": 0,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 1,
+                  "rgb": [
+                    254,
+                    254,
+                    254
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    254
+                  ]
+                },
+                {
+                  "slot": 2,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 3,
+                  "rgb": [
+                    252,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    90,
+                    3,
+                    255
+                  ]
+                },
+                {
+                  "slot": 4,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 5,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 6,
+                  "rgb": [
+                    21,
+                    21,
+                    23
+                  ],
+                  "hsv": [
+                    120,
+                    22,
+                    23
+                  ]
+                },
+                {
+                  "slot": 7,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 8,
+                  "rgb": [
+                    236,
+                    244,
+                    255
+                  ],
+                  "hsv": [
+                    107,
+                    19,
+                    255
+                  ]
+                },
+                {
+                  "slot": 9,
+                  "rgb": [
+                    61,
+                    61,
+                    63
+                  ],
+                  "hsv": [
+                    120,
+                    8,
+                    63
+                  ]
+                },
+                {
+                  "slot": 10,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 11,
+                  "rgb": [
+                    236,
+                    240,
+                    251
+                  ],
+                  "hsv": [
+                    112,
+                    15,
+                    251
+                  ]
+                },
+                {
+                  "slot": 12,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                }
+              ]
+            },
+            {
+              "ring": 2,
+              "samples": [
+                {
+                  "slot": 0,
+                  "rgb": [
+                    236,
+                    242,
+                    254
+                  ],
+                  "hsv": [
+                    110,
+                    18,
+                    254
+                  ]
+                },
+                {
+                  "slot": 1,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 2,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 3,
+                  "rgb": [
+                    254,
+                    254,
+                    254
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    254
+                  ]
+                },
+                {
+                  "slot": 4,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 5,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 6,
+                  "rgb": [
+                    23,
+                    22,
+                    27
+                  ],
+                  "hsv": [
+                    126,
+                    47,
+                    27
+                  ]
+                },
+                {
+                  "slot": 7,
+                  "rgb": [
+                    255,
+                    255,
+                    251
+                  ],
+                  "hsv": [
+                    30,
+                    4,
+                    255
+                  ]
+                },
+                {
+                  "slot": 8,
+                  "rgb": [
+                    236,
+                    243,
+                    251
+                  ],
+                  "hsv": [
+                    106,
+                    15,
+                    251
+                  ]
+                },
+                {
+                  "slot": 9,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 10,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 11,
+                  "rgb": [
+                    238,
+                    242,
+                    254
+                  ],
+                  "hsv": [
+                    113,
+                    16,
+                    254
+                  ]
+                },
+                {
+                  "slot": 12,
+                  "rgb": [
+                    231,
+                    234,
+                    243
+                  ],
+                  "hsv": [
+                    113,
+                    13,
+                    243
+                  ]
+                },
+                {
+                  "slot": 13,
+                  "rgb": [
+                    236,
+                    242,
+                    254
+                  ],
+                  "hsv": [
+                    110,
+                    18,
+                    254
+                  ]
+                },
+                {
+                  "slot": 14,
+                  "rgb": [
+                    254,
+                    254,
+                    254
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    254
+                  ]
+                },
+                {
+                  "slot": 15,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 16,
+                  "rgb": [
+                    236,
+                    243,
+                    251
+                  ],
+                  "hsv": [
+                    106,
+                    15,
+                    251
+                  ]
+                },
+                {
+                  "slot": 17,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 18,
+                  "rgb": [
+                    80,
+                    80,
+                    82
+                  ],
+                  "hsv": [
+                    120,
+                    6,
+                    82
+                  ]
+                },
+                {
+                  "slot": 19,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 20,
+                  "rgb": [
+                    254,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    90,
+                    1,
+                    255
+                  ]
+                },
+                {
+                  "slot": 21,
+                  "rgb": [
+                    255,
+                    253,
+                    254
+                  ],
+                  "hsv": [
+                    165,
+                    2,
+                    255
+                  ]
+                },
+                {
+                  "slot": 22,
+                  "rgb": [
+                    251,
+                    253,
+                    250
+                  ],
+                  "hsv": [
+                    50,
+                    3,
+                    253
+                  ]
+                },
+                {
+                  "slot": 23,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                }
+              ]
+            },
+            {
+              "ring": 3,
+              "samples": [
+                {
+                  "slot": 0,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 1,
+                  "rgb": [
+                    255,
+                    255,
+                    251
+                  ],
+                  "hsv": [
+                    30,
+                    4,
+                    255
+                  ]
+                },
+                {
+                  "slot": 2,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 3,
+                  "rgb": [
+                    254,
+                    252,
+                    253
+                  ],
+                  "hsv": [
+                    165,
+                    2,
+                    254
+                  ]
+                },
+                {
+                  "slot": 4,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 5,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 6,
+                  "rgb": [
+                    6,
+                    6,
+                    8
+                  ],
+                  "hsv": [
+                    120,
+                    64,
+                    8
+                  ]
+                },
+                {
+                  "slot": 7,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 8,
+                  "rgb": [
+                    235,
+                    244,
+                    255
+                  ],
+                  "hsv": [
+                    107,
+                    20,
+                    255
+                  ]
+                },
+                {
+                  "slot": 9,
+                  "rgb": [
+                    46,
+                    46,
+                    48
+                  ],
+                  "hsv": [
+                    120,
+                    11,
+                    48
+                  ]
+                },
+                {
+                  "slot": 10,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 11,
+                  "rgb": [
+                    252,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    90,
+                    3,
+                    255
+                  ]
+                },
+                {
+                  "slot": 12,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 13,
+                  "rgb": [
+                    254,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    90,
+                    1,
+                    255
+                  ]
+                },
+                {
+                  "slot": 14,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 15,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 16,
+                  "rgb": [
+                    235,
+                    244,
+                    255
+                  ],
+                  "hsv": [
+                    107,
+                    20,
+                    255
+                  ]
+                },
+                {
+                  "slot": 17,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 18,
+                  "rgb": [
+                    31,
+                    31,
+                    33
+                  ],
+                  "hsv": [
+                    120,
+                    15,
+                    33
+                  ]
+                },
+                {
+                  "slot": 19,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 20,
+                  "rgb": [
+                    50,
+                    50,
+                    50
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    50
+                  ]
+                },
+                {
+                  "slot": 21,
+                  "rgb": [
+                    254,
+                    252,
+                    253
+                  ],
+                  "hsv": [
+                    165,
+                    2,
+                    254
+                  ]
+                },
+                {
+                  "slot": 22,
+                  "rgb": [
+                    244,
+                    255,
+                    251
+                  ],
+                  "hsv": [
+                    79,
+                    11,
+                    255
+                  ]
+                },
+                {
+                  "slot": 23,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                }
+              ]
+            }
+          ],
+          "dominantColors": [
+            {
+              "rgb": [
+                224,
+                224,
+                224
+              ],
+              "share": 0.935
+            },
+            {
+              "rgb": [
+                0,
+                0,
+                0
+              ],
+              "share": 0.014
+            },
+            {
+              "rgb": [
+                192,
+                224,
+                224
+              ],
+              "share": 0.005
+            },
+            {
+              "rgb": [
+                32,
+                32,
+                32
+              ],
+              "share": 0.005
+            },
+            {
+              "rgb": [
+                192,
+                192,
+                192
+              ],
+              "share": 0.004
+            },
+            {
+              "rgb": [
+                128,
+                128,
+                128
+              ],
+              "share": 0.004
+            },
+            {
+              "rgb": [
+                64,
+                64,
+                64
+              ],
+              "share": 0.003
+            },
+            {
+              "rgb": [
+                160,
+                160,
+                160
+              ],
+              "share": 0.003
+            }
+          ],
+          "analysis": "opencv_geometry_profile"
+        },
+        "recognizedQueues": [],
+        "parsedQueueCount": 0,
+        "timeMarks": [
+          0,
+          420,
+          450,
+          480,
+          510,
+          540,
+          600,
+          630,
+          660,
+          690,
+          720,
+          750,
+          780,
+          810,
+          840,
+          870,
+          900,
+          930,
+          960,
+          990,
+          1020,
+          1050,
+          1080,
+          1110,
+          1140,
+          1170,
+          1200,
+          1230,
+          1260,
+          1290,
+          1320,
+          1350,
+          1380,
+          1410
+        ],
+        "intervals": {},
+        "status": "radial_detected_needs_semantic_mapping",
+        "sourceUrl": "https://t.me/truexapoltava/78705",
+        "imageUrl": "https://cdn4.telesco.pe/file/XcQmKEEEO3jIwyuX_99JFM1e8MaW2Obxs-pJYhleSmeBZ2Ib_e0GxxCixAGKdixjApLVmxaiWP-uxVMnaOkQDQVmjVv6La-Ky-UhAS-gPZH37yYn2nnvS3eoTD3TcbI3AaUmkLwVHF3APDsJgYuP3VD5X9KkHdxYmX1CcPFli3pj4f1f_JHKhUTy-ICrO1bsmIDb-TbUTeGQLL4I9oAzw-KtJYWclS5VVhi74jgimTgMWnkDmi8IbKaBH3FHuksnsD4rvZJVHjNRmOzYgQdtsQNMUvCIaUg2ey4jGTnT8JC4IwvuYI3NOoy2XlG9kMwkQ_MGEVTMGstzzeLRhRvuZg.jpg",
+        "publishedAt": "2026-12-23T21:05:20+00:00"
+      },
+      {
+        "type": "radial_or_spiral_chart",
+        "ocrText": "ТР ХА\nТР XA",
+        "ocrPasses": [
+          {
+            "pass": "gray_psm6",
+            "characters": 6,
+            "returnCode": 0
+          },
+          {
+            "pass": "contrast_psm11",
+            "characters": 6,
+            "returnCode": 0
+          },
+          {
+            "pass": "sharp_psm11",
+            "characters": 6,
+            "returnCode": 0
+          },
+          {
+            "pass": "threshold_psm6",
+            "characters": 6,
+            "returnCode": 0
+          }
+        ],
+        "visual": {
+          "width": 160,
+          "height": 160,
+          "format": "JPEG",
+          "hasRadialStructure": true,
+          "circleCount": 1,
+          "circles": [
+            {
+              "center": [
+                79.8,
+                79.8
+              ],
+              "radius": 70.0,
+              "normalizedRadius": 0.4375
+            }
+          ],
+          "radialColorSamples": [
+            {
+              "ring": 0,
+              "samples": [
+                {
+                  "slot": 0,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 1,
+                  "rgb": [
+                    254,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    90,
+                    1,
+                    255
+                  ]
+                },
+                {
+                  "slot": 2,
+                  "rgb": [
+                    255,
+                    255,
+                    253
+                  ],
+                  "hsv": [
+                    30,
+                    2,
+                    255
+                  ]
+                },
+                {
+                  "slot": 3,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 4,
+                  "rgb": [
+                    254,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    90,
+                    1,
+                    255
+                  ]
+                },
+                {
+                  "slot": 5,
+                  "rgb": [
+                    254,
+                    254,
+                    254
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    254
+                  ]
+                },
+                {
+                  "slot": 6,
+                  "rgb": [
+                    253,
+                    253,
+                    253
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    253
+                  ]
+                },
+                {
+                  "slot": 7,
+                  "rgb": [
+                    253,
+                    254,
+                    255
+                  ],
+                  "hsv": [
+                    105,
+                    2,
+                    255
+                  ]
+                },
+                {
+                  "slot": 8,
+                  "rgb": [
+                    254,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    90,
+                    1,
+                    255
+                  ]
+                },
+                {
+                  "slot": 9,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 10,
+                  "rgb": [
+                    254,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    90,
+                    1,
+                    255
+                  ]
+                },
+                {
+                  "slot": 11,
+                  "rgb": [
+                    254,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    90,
+                    1,
+                    255
+                  ]
+                },
+                {
+                  "slot": 12,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 13,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 14,
+                  "rgb": [
+                    254,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    90,
+                    1,
+                    255
+                  ]
+                },
+                {
+                  "slot": 15,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 16,
+                  "rgb": [
+                    255,
+                    255,
+                    253
+                  ],
+                  "hsv": [
+                    30,
+                    2,
+                    255
+                  ]
+                },
+                {
+                  "slot": 17,
+                  "rgb": [
+                    253,
+                    254,
+                    255
+                  ],
+                  "hsv": [
+                    105,
+                    2,
+                    255
+                  ]
+                },
+                {
+                  "slot": 18,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 19,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 20,
+                  "rgb": [
+                    255,
+                    255,
+                    253
+                  ],
+                  "hsv": [
+                    30,
+                    2,
+                    255
+                  ]
+                },
+                {
+                  "slot": 21,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                },
+                {
+                  "slot": 22,
+                  "rgb": [
+                    255,
+                    255,
+                    253
+                  ],
+                  "hsv": [
+                    30,
+                    2,
+                    255
+                  ]
+                },
+                {
+                  "slot": 23,
+                  "rgb": [
+                    255,
+                    255,
+                    255
+                  ],
+                  "hsv": [
+                    0,
+                    0,
+                    255
+                  ]
+                }
+              ]
+            }
+          ],
+          "dominantColors": [
+            {
+              "rgb": [
+                224,
+                224,
+                224
+              ],
+              "share": 0.492
+            },
+            {
+              "rgb": [
+                224,
+                192,
+                0
+              ],
+              "share": 0.397
+            },
+            {
+              "rgb": [
+                0,
+                0,
+                0
+              ],
+              "share": 0.049
+            },
+            {
+              "rgb": [
+                224,
+                224,
+                192
+              ],
+              "share": 0.013
+            },
+            {
+              "rgb": [
+                224,
+                192,
+                32
+              ],
+              "share": 0.012
+            },
+            {
+              "rgb": [
+                224,
+                224,
+                128
+              ],
+              "share": 0.007
+            },
+            {
+              "rgb": [
+                224,
+                224,
+                160
+              ],
+              "share": 0.006
+            },
+            {
+              "rgb": [
+                224,
+                192,
+                64
+              ],
+              "share": 0.006
+            }
+          ],
+          "analysis": "opencv_geometry_profile"
+        },
+        "recognizedQueues": [],
+        "parsedQueueCount": 0,
+        "timeMarks": [],
+        "intervals": {},
+        "status": "radial_detected_needs_semantic_mapping",
+        "sourceUrl": "https://t.me/truexapoltava/78705",
+        "imageUrl": "https://cdn4.telesco.pe/file/ERoIW_7FFBi0gbl8G2-zdYjFinbvC62iU_NTnPSeKsGWaf7fuwsbRi_MH-NhO2Q0-WUZMGIafavMwGbupqDrNt7rGboGmxMcofMRfdJTyNSEQwQZejJRSbwr2CaOB2OzoNdRt7W_3cFgXHRQxW2pdLFtaZAbw8zerq3S45rHCkCcTiIJ49gM6lRg4sE_yZ72icOV_e4rX4IXJGLa4frv1Z0rCzAzKUJ2o4brxjMaoy0EWuJB2WZfn6ry68svliYTDvcR-nfeQN_WMZt4fhWrtU5w3ZCzBkTS_GWW80xDXirkd5y-u67jHIKsPVVCh3voEH9_ZkuD60b7GjtfRFe30Q.jpg",
+        "publishedAt": "2026-12-23T21:05:20+00:00"
+      },
+      {
         "type": "queue_table_or_schedule",
         "ocrText": "==]\nя\nSy\n23\n13\n11\n11,\nДи\n0\nус\n22\nее\nи\n2)\n10.\nо.\n1.1 черга\n==\n1.2 черга\n2.1 черга\nAt:\n9-\nгри запланованому\nтрафіку відключень\n-3\n7\n9\nпри запланованому 12 81-15\nтраціку відключень\n9.\nпри залланошаному\nграфику вахлючень\nср 23.12.2026\nA\n87\n-4,5°1,418,5 474,\nor\n41419\n16\nawe\n41,419\n20\nре\n5\nУ\n“ik\nи.\n72\nие\n12\n13»,\n13.\nп)\nLy\n10,\n2.2 черга\n2\n3.1 uepra <2\n3.2 черга\n9 гра запланованому\nпри зулланованому\nEs\nзы\nпри залланованому\n3\nграфіку відключень.\nграфіку відключень\nС\n-42 319\n-42.519\n-42,419\nт\ni\n<\n19\n17\nЛе\n18\nм\nуд\n1\n{ae\nху\n44\n4.1 черга\n4.2 черга\nі 5.1 черт\n>\nx\nграціку відклочень.\ncp 23.12.2026\nср 23.12.2025\naX:\n-41319\n-4,5 1,5 +18\n54,\n7,5\nей\nu\nр +1\nб\nЄ\n5057\n14\n25\n=\nae\nу:\nподо\nAQ\n5.2 черга\n6.1 чарта\n6.2 черга\no-\nгри запланованому з\n21\nпри запланованому\n31315\nпри залланованому З!\nграфіку відхлючен\nграфіку підключень\nграфиху відхлючсг,\n‘4\nА.\n64,5 +16,5\n-5,5:2, 417,5\n5515 +17 ©\n\"\nР,\nUy\n1820.16\n1) світло є\n| світла немає\n‚ перемикання (до 30 хв)\n@ZZ, зміни (штриховка)\nпри запланмовамі\nграфику відюлючень\nпри залланої\n4,51. 118,5\n41+19\n414 419\nА\n3.1 черга\nпри заплановамчі\nпри заллано\nвідключень\nep 23.12.2026\n41319\n412319\n-41+19\n716\n5.1 черга\nпри заплановані\nграфику відключень\n23.12.2026\n44 +19\n4,5 56 +18\n51,5 17,5\n‘12\n6.1 черга\nгрокрку підключень\n-5,5 4. 317,5\n51,5 +17\n6 1,5 +16,5\n1820\nтаб\n№ світло є\n_ світла немає\nперемикання (до 30 хв)\n@Z зміни (штриховка)\n1.1 черга 1.2 черга 2.1 черга й\nграфу відключень. гракріку віджлючень. графіку відхлкючень\nср 23.12.2026 ср 23.12.2026 ср 23.12.2026\n-4,51.418,5 : 42419 : -4 +19 7\n2.2 черга Ч. | 3.1 черга <= 7 зачерга \"2.\nср 23.12.2026 a ср 23.12.2026 З ПЕ cp 23.12.2026 -\n-44, +19 / СМ -44, +19 4 ЧК -44.419 Len)\nЗ 4.1 черга 77 | | pee 4.2 черга р б 5.1 черга\noe графіку відключень ey po) Ke графику відключень. бет графіку відключень, ка\nЕ cp 23.12.2026 a З ср 23122026 Е. cp 23.12.2025 м\neal 44419 sat Bm 1.515 +18 gay x 545 +17,5 МУ 7\n= 5.2 черга 6.1 черга 6.2 черга\nграфіку відключень. гракру вуклечень графіку відключень,\nср 23.12.2026 + ср 23.12.2026 cp 23.12.2026\n-5,54,8 +17 и -6 1,5 +16,5 -5,54, 17,5 МІЙ\n=, Би 18:20, №6\n№ світлоє | | свпла немае перемикання (до 30 хв) Ш змни (штриховка)\nа Мор. . 2 За, а З'о'у,\n- г І2черга 7. . 5.7 12черга <? . - о, 2.1 черга 77...\n\"la. ки. Y pry р weg Lan\n18 16 18 и 18.\n2.22 черга \"2. зл) ЗА черга\" <2 .. «732 черга\" “2 ..\n3. * ¢p23.12.2026 7 « с 7. срозлаов Г .- 2 “ 6234422026 2.\nae ум ую\n19 “a * i ва: “age a a\nBA cay РР ии во\nзщ. цв цв\n- . 4.1 черга =. - | 4.2 черга “2 we - , 5Ачерга +2 le\n2-9- роти 78-5 0 21-89 Bey BAS Ad Oe ee 78315\n2. ™ ср 23.12.2026 я п -. Т ср2312.2026 Sq - КО 7, ep 23.12.2026 4 -\n87 1:52 74, є 15 16 ge 3517578,\nж Prose? щі утво № шо yore\n2. 0 4, 2` ea we Og,\n> , Бачерга ^^ 2 5. 6.1 черга 27, то. бачерга =”...\n2-э- новому 28-48 21-9- Toman, “SOB BAe B= пенали 2196\n20°. чо re в ж, т чі 8 20°, 7 МАР eu\nзав iz 16 сі обої\n. світло є світла немає перемикання (до 30 хв) УА зміни (штриховка)",
         "ocrPasses": [
@@ -15860,9 +16703,19 @@
     ]
   },
   "scheduleCorrections": {
-    "checkedAt": "2026-12-23T22:45:44.015133+02:00",
-    "count": 2,
+    "checkedAt": "2026-12-23T23:07:27.255979+02:00",
+    "count": 3,
     "notices": [
+      {
+        "channel": "Труха Полтава",
+        "url": "https://t.me/truexapoltava/78705",
+        "publishedAt": "2026-12-23T21:05:20+00:00",
+        "text": "💡 Оновлено графіки відключень на завтра для Полтавщини. О 23:05 «Полтаваобленерго» оновили графіки погодинних відключень На завтра. Труха ⚡️ Полтава | Надіслати новину",
+        "kind": "schedule_updated",
+        "affectedQueues": [],
+        "hasImage": true,
+        "status": "awaiting_ocr"
+      },
       {
         "channel": "Труха Полтава",
         "url": "https://t.me/truexapoltava/78700",
@@ -15886,7 +16739,7 @@
     ]
   },
   "emergencyOutageMonitoring": {
-    "checkedAt": "2026-12-23T22:45:44.015133+02:00",
+    "checkedAt": "2026-12-23T23:07:27.255979+02:00",
     "count": 1,
     "notices": [
       {
@@ -15905,7 +16758,7 @@
     {
       "name": "Полтаваобленерго",
       "channel": "https://t.me/s/poltavaOE",
-      "checkedAt": "2026-12-23T22:45:44.015133+02:00",
+      "checkedAt": "2026-12-23T23:07:27.255979+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -16476,42 +17329,9 @@
     {
       "name": "Труха Полтава",
       "channel": "https://t.me/s/truexapoltava",
-      "checkedAt": "2026-12-23T22:45:44.015133+02:00",
+      "checkedAt": "2026-12-23T23:07:27.255979+02:00",
       "available": true,
       "recentPosts": [
-        {
-          "id": "78676",
-          "url": "https://t.me/truexapoltava/78676",
-          "text": "26-27 грудня запрошуємо на відкриття супермаркету «Епіцентр Food&Home» у м. Полтава, вул. Незалежності, 7 У дні відкриття — 🎁 ДАРУНКИ 🎁 кожному покупцю за покупки від 500 грн! У «Епіцентр Food&Home» на вас чекає: 🔸 економія до 50% 🔸 широкий вибір продуктів і товарів для дому 🔸 сучасний і зручний формат покупок для всієї родини В «Епіцентр Food&Home» можна: 🍎 Купити свіжі продукти на кожен день. 🏠 Обрати все для дому, затишку та комфорту. 🛒 Зробити вигідні покупки швидко та зручно. «Епіцентр Food&Home» — смачно жити та комфортно купувати щодня! 📍 м. Полтава, вул. Незалежності, 7 # реклама",
-          "date": "2026-12-23T11:00:09+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/W7ymS01TJ86cSxebWOCNbp2qDhQbDTINjYdeNZH1CiEwsXoM5uC-okEjUIGRpKZ6bedUz4x30CMaYyR7Rv7f49N0nLpAJ5mzN2I0nJq5sygk_yprlplP_FhiJ1_E0CyhSbgSJPV5VPm_Evxh_fdC24sbcu8Qm4IMLgIZNu6MAQVn9zEbabiKBc_MWGdBgEu54M6dGJAu8WxDgAC1jdksqKnfsE8Vs4GY7V2_GuMJivQ2YbQ-QemxlexCyQf3oXlzUS8VBagg-3rBhIAo49wKXXUqrD800wLdJhpk-ZM3A0eacmSu1zpmhCc_19uJN4donuoZhnHZ6iQGkkST-yHsMA",
-            "https://cdn4.telesco.pe/file/ERoIW_7FFBi0gbl8G2-zdYjFinbvC62iU_NTnPSeKsGWaf7fuwsbRi_MH-NhO2Q0-WUZMGIafavMwGbupqDrNt7rGboGmxMcofMRfdJTyNSEQwQZejJRSbwr2CaOB2OzoNdRt7W_3cFgXHRQxW2pdLFtaZAbw8zerq3S45rHCkCcTiIJ49gM6lRg4sE_yZ72icOV_e4rX4IXJGLa4frv1Z0rCzAzKUJ2o4brxjMaoy0EWuJB2WZfn6ry68svliYTDvcR-nfeQN_WMZt4fhWrtU5w3ZCzBkTS_GWW80xDXirkd5y-u67jHIKsPVVCh3voEH9_ZkuD60b7GjtfRFe30Q.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
-          "emergencyIntervals": [],
-          "relevant": false
-        },
-        {
-          "id": "78678",
-          "url": "https://t.me/truexapoltava/78678",
-          "text": "❗️ Загроза пусків ракет Х-59/69. Труха ⚡️ Полтава | Надіслати новину",
-          "date": "2026-12-23T11:02:20+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/ERoIW_7FFBi0gbl8G2-zdYjFinbvC62iU_NTnPSeKsGWaf7fuwsbRi_MH-NhO2Q0-WUZMGIafavMwGbupqDrNt7rGboGmxMcofMRfdJTyNSEQwQZejJRSbwr2CaOB2OzoNdRt7W_3cFgXHRQxW2pdLFtaZAbw8zerq3S45rHCkCcTiIJ49gM6lRg4sE_yZ72icOV_e4rX4IXJGLa4frv1Z0rCzAzKUJ2o4brxjMaoy0EWuJB2WZfn6ry68svliYTDvcR-nfeQN_WMZt4fhWrtU5w3ZCzBkTS_GWW80xDXirkd5y-u67jHIKsPVVCh3voEH9_ZkuD60b7GjtfRFe30Q.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
-          "emergencyIntervals": [],
-          "relevant": false
-        },
         {
           "id": "78679",
           "url": "https://t.me/truexapoltava/78679",
@@ -16814,6 +17634,39 @@
           "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
+        },
+        {
+          "id": "78704",
+          "url": "https://t.me/truexapoltava/78704",
+          "text": "Розпочалося Різдвяне перемир’я. Режим припинення вогню має тривати 48 годин, до 23:01 25 грудня. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-23T21:03:35+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/ERoIW_7FFBi0gbl8G2-zdYjFinbvC62iU_NTnPSeKsGWaf7fuwsbRi_MH-NhO2Q0-WUZMGIafavMwGbupqDrNt7rGboGmxMcofMRfdJTyNSEQwQZejJRSbwr2CaOB2OzoNdRt7W_3cFgXHRQxW2pdLFtaZAbw8zerq3S45rHCkCcTiIJ49gM6lRg4sE_yZ72icOV_e4rX4IXJGLa4frv1Z0rCzAzKUJ2o4brxjMaoy0EWuJB2WZfn6ry68svliYTDvcR-nfeQN_WMZt4fhWrtU5w3ZCzBkTS_GWW80xDXirkd5y-u67jHIKsPVVCh3voEH9_ZkuD60b7GjtfRFe30Q.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "78705",
+          "url": "https://t.me/truexapoltava/78705",
+          "text": "💡 Оновлено графіки відключень на завтра для Полтавщини. О 23:05 «Полтаваобленерго» оновили графіки погодинних відключень На завтра. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-23T21:05:20+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/XcQmKEEEO3jIwyuX_99JFM1e8MaW2Obxs-pJYhleSmeBZ2Ib_e0GxxCixAGKdixjApLVmxaiWP-uxVMnaOkQDQVmjVv6La-Ky-UhAS-gPZH37yYn2nnvS3eoTD3TcbI3AaUmkLwVHF3APDsJgYuP3VD5X9KkHdxYmX1CcPFli3pj4f1f_JHKhUTy-ICrO1bsmIDb-TbUTeGQLL4I9oAzw-KtJYWclS5VVhi74jgimTgMWnkDmi8IbKaBH3FHuksnsD4rvZJVHjNRmOzYgQdtsQNMUvCIaUg2ey4jGTnT8JC4IwvuYI3NOoy2XlG9kMwkQ_MGEVTMGstzzeLRhRvuZg.jpg",
+            "https://cdn4.telesco.pe/file/ERoIW_7FFBi0gbl8G2-zdYjFinbvC62iU_NTnPSeKsGWaf7fuwsbRi_MH-NhO2Q0-WUZMGIafavMwGbupqDrNt7rGboGmxMcofMRfdJTyNSEQwQZejJRSbwr2CaOB2OzoNdRt7W_3cFgXHRQxW2pdLFtaZAbw8zerq3S45rHCkCcTiIJ49gM6lRg4sE_yZ72icOV_e4rX4IXJGLa4frv1Z0rCzAzKUJ2o4brxjMaoy0EWuJB2WZfn6ry68svliYTDvcR-nfeQN_WMZt4fhWrtU5w3ZCzBkTS_GWW80xDXirkd5y-u67jHIKsPVVCh3voEH9_ZkuD60b7GjtfRFe30Q.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "schedule_updated",
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
         }
       ],
       "relevantPosts": [
@@ -16867,32 +17720,32 @@
           "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
+        },
+        {
+          "id": "78705",
+          "url": "https://t.me/truexapoltava/78705",
+          "text": "💡 Оновлено графіки відключень на завтра для Полтавщини. О 23:05 «Полтаваобленерго» оновили графіки погодинних відключень На завтра. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-23T21:05:20+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/XcQmKEEEO3jIwyuX_99JFM1e8MaW2Obxs-pJYhleSmeBZ2Ib_e0GxxCixAGKdixjApLVmxaiWP-uxVMnaOkQDQVmjVv6La-Ky-UhAS-gPZH37yYn2nnvS3eoTD3TcbI3AaUmkLwVHF3APDsJgYuP3VD5X9KkHdxYmX1CcPFli3pj4f1f_JHKhUTy-ICrO1bsmIDb-TbUTeGQLL4I9oAzw-KtJYWclS5VVhi74jgimTgMWnkDmi8IbKaBH3FHuksnsD4rvZJVHjNRmOzYgQdtsQNMUvCIaUg2ey4jGTnT8JC4IwvuYI3NOoy2XlG9kMwkQ_MGEVTMGstzzeLRhRvuZg.jpg",
+            "https://cdn4.telesco.pe/file/ERoIW_7FFBi0gbl8G2-zdYjFinbvC62iU_NTnPSeKsGWaf7fuwsbRi_MH-NhO2Q0-WUZMGIafavMwGbupqDrNt7rGboGmxMcofMRfdJTyNSEQwQZejJRSbwr2CaOB2OzoNdRt7W_3cFgXHRQxW2pdLFtaZAbw8zerq3S45rHCkCcTiIJ49gM6lRg4sE_yZ72icOV_e4rX4IXJGLa4frv1Z0rCzAzKUJ2o4brxjMaoy0EWuJB2WZfn6ry68svliYTDvcR-nfeQN_WMZt4fhWrtU5w3ZCzBkTS_GWW80xDXirkd5y-u67jHIKsPVVCh3voEH9_ZkuD60b7GjtfRFe30Q.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": true,
+          "correctionKind": "schedule_updated",
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": true
         }
       ]
     },
     {
       "name": "Головні новини Полтави",
       "channel": "https://t.me/s/poltava_tg1",
-      "checkedAt": "2026-12-23T22:45:44.015133+02:00",
+      "checkedAt": "2026-12-23T23:07:27.255979+02:00",
       "available": true,
       "recentPosts": [
-        {
-          "id": "26001",
-          "url": "https://t.me/poltava_tg1/26001",
-          "text": "🚆 Із Кременчука запускають нові поїзди до Києва, Івано-Франківська, Чернівців та Ворохти З 26 грудня почне курсувати щоденний нічний поїзд до столиці № 246/245. Також призначають швидкі поїзди до Івано-Франківська та Чернівців, які ходитимуть через день. Окремо запускають маршрут до Ворохти через Львів, Яремче та Татарів-Буковель — для тих, хто планує зимовий відпочинок у Карпатах. Полтава | Підписатися",
-          "date": "2026-12-23T13:10:56+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/BzV7H5c1mQhyie0F2IFX5_qqLTphFqpBpNGxw1k5gRY3YsOje5Y9hwhDuShfuaB7ntpJ6q5sEp3uGJFTlWFxcrl7bwaEemAxV56VzAhszLWw-RuKlJ7pOukzMQv7DCWYnSPHB6CBxO_7p0iF64r1mhedfMN8m7RpltSBZ_v_1UgI9kHKlB-4NCoplw-qyIEUdMvo3pDPTyuX1xyWj5MoHSc1g-FA6-5G3PHDU9n0Ga-tQHAOJztEa109n4RM7dxGMZtoLuTqfWi7zDvwU4MOALWqgU38E18hKvxA1PhXvcbMmMh-WCPHiqg3C_384bh0ZcRR2Xof32-LrG4x46L9AQ.jpg",
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
-          "emergencyIntervals": [],
-          "relevant": false
-        },
         {
           "id": "26002",
           "url": "https://t.me/poltava_tg1/26002",
@@ -17201,6 +18054,22 @@
           "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
+        },
+        {
+          "id": "26021",
+          "url": "https://t.me/poltava_tg1/26021",
+          "text": "❗️ О 23:00 офіційно розпочалося Різдвяне перемир'я Режим припинення вогню має тривати 48 годин, до 23:01 25 грудня за київським часом. Полтава | Підписатися",
+          "date": "2026-12-23T21:04:56+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
         }
       ],
       "relevantPosts": [
@@ -17241,7 +18110,7 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-23T22:45:44.015133+02:00",
+  "fetchedAt": "2026-12-23T23:07:27.255979+02:00",
   "scheduleHash": "c091293c997c0d060ff8c9f9acc42625aa76242bfe6cf68a220cd9c6b933d44c",
   "scheduleChangedAt": "2026-12-23T22:45:44.015133+02:00",
   "confirmed": true,
