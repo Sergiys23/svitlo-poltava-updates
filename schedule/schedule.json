@@ -10,7 +10,7 @@
   "officialNoticeSeen": true,
   "telegramMonitor": {
     "channel": "https://t.me/s/poltavaOE",
-    "checkedAt": "2026-12-24T00:38:32.559174+02:00",
+    "checkedAt": "2026-12-24T02:57:49.487601+02:00",
     "available": true,
     "recentPosts": [
       {
@@ -579,7 +579,7 @@
     ]
   },
   "imageAnalysis": {
-    "checkedAt": "2026-12-24T00:38:32.559174+02:00",
+    "checkedAt": "2026-12-24T02:57:49.487601+02:00",
     "imagesAnalyzed": 38,
     "results": [
       {
@@ -14084,7 +14084,7 @@
         "intervals": {},
         "status": "radial_detected_needs_semantic_mapping",
         "sourceUrl": "https://t.me/poltava_tg1/26008",
-        "imageUrl": "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg",
+        "imageUrl": "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg",
         "publishedAt": "2026-12-23T16:20:55+00:00"
       },
       {
@@ -16697,13 +16697,13 @@
         "intervals": {},
         "status": "radial_detected_needs_semantic_mapping",
         "sourceUrl": "https://t.me/poltava_tg1/26017",
-        "imageUrl": "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg",
+        "imageUrl": "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg",
         "publishedAt": "2026-12-23T18:49:54+00:00"
       }
     ]
   },
   "scheduleCorrections": {
-    "checkedAt": "2026-12-24T00:38:32.559174+02:00",
+    "checkedAt": "2026-12-24T02:57:49.487601+02:00",
     "count": 3,
     "notices": [
       {
@@ -16739,7 +16739,7 @@
     ]
   },
   "emergencyOutageMonitoring": {
-    "checkedAt": "2026-12-24T00:38:32.559174+02:00",
+    "checkedAt": "2026-12-24T02:57:49.487601+02:00",
     "count": 1,
     "notices": [
       {
@@ -16758,7 +16758,7 @@
     {
       "name": "Полтаваобленерго",
       "channel": "https://t.me/s/poltavaOE",
-      "checkedAt": "2026-12-24T00:38:32.559174+02:00",
+      "checkedAt": "2026-12-24T02:57:49.487601+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -17329,7 +17329,7 @@
     {
       "name": "Труха Полтава",
       "channel": "https://t.me/s/truexapoltava",
-      "checkedAt": "2026-12-24T00:38:32.559174+02:00",
+      "checkedAt": "2026-12-24T02:57:49.487601+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -17743,7 +17743,7 @@
     {
       "name": "Головні новини Полтави",
       "channel": "https://t.me/s/poltava_tg1",
-      "checkedAt": "2026-12-24T00:38:32.559174+02:00",
+      "checkedAt": "2026-12-24T02:57:49.487601+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -17752,7 +17752,7 @@
           "text": "🎄 Полтавці розповіли, чи будуть вони дарувати подарунки на Різдво і Новий рік Полтава | Підписатися",
           "date": "2026-12-23T14:01:35+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17768,7 +17768,7 @@
           "text": "❎ Полтавська область — відбій тривоги Полтава | Підписатися",
           "date": "2026-12-23T14:31:53+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17785,7 +17785,7 @@
           "date": "2026-12-23T15:08:55+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/hCVrjDYucxsNZwf9CvzUeQweYx6KVNjBl5W9n-7qI3gUq2yqQMWqUx7xWK8y-GruZkwBuXpy6zcMLZBb0r5m6R6JitW7H3BuOb0QJwdDBlBJ0gKKJ3rIPeVBD43JNvo8ZEim2Ii1E1zdvjpws9PW-BWtpXQwaxRIz8JzYwwJiel6H_qpJactitg0bvFaHI-9ZfSLfkeSj-nK6-QhPAdfY-bt45LJzjvATh0OkJP9l5pF3LIQcuZ5z7Jyzi7yk8JWTS_hWruduLnrQWT2-kBVhnucqxzlaTz_aMQjZoaXq-5vjgz-lRW4L_KSb-QsSja4Qo_ytorzvEIvvMyZGbdLoA.jpg",
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17801,7 +17801,7 @@
           "text": "🚨 Полтавська область — повітряна тривога Полтава | Підписатися",
           "date": "2026-12-23T15:26:24+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17817,7 +17817,7 @@
           "text": "❎ Полтавська область — відбій тривоги Полтава | Підписатися",
           "date": "2026-12-23T15:48:23+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17833,7 +17833,7 @@
           "text": "🚨 Полтавська область — повітряна тривога Полтава | Підписатися",
           "date": "2026-12-23T16:08:26+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17850,7 +17850,7 @@
           "date": "2026-12-23T16:20:55+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/AlAahmN-zY4YlDYiF2ETYIriBtGLT-2-UuFuBG0JYEDsDyyBqcSyvuONJHtUrgJirZLFMecIwsFGheu5NKvHL_efuMrIzC6zqS7xHGCAsAZ4Fn_8D1uOrIAuQJnsWm4IyxMhzh7NHo0Z11ojH0-AGTnjJfI-RYg9o4GcRf1r07SQvKClxjrdTggj97VnS9f5O8zdI0EQ_Fb3awYmyLS8OqlLY2iTBKATDqKy8rzyk8V2yYyHMYLIt8lrHiW1ympVVTyc71bGuhCL2ahCsMUA8ihIZrTTBQOCyfidDp7wBqb6srYcXku0xsUkeNstUQF7CKqbdWuW4PKGqZpkZzBvcw.jpg",
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17866,7 +17866,7 @@
           "text": "БпЛА на Козельщину Полтава | Підписатися",
           "date": "2026-12-23T16:29:23+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17883,7 +17883,7 @@
           "date": "2026-12-23T17:03:55+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/bw2DwAOehlZwPhQISaxH1ImkNE_MidmavbKxcHsJ-Ky0FJ_ToWUAATImWP37LeRtT7e84UgcjJwRMftRDT2kMuKSK061OH8mgMyZnQvslFB5AlFj5eU3ohkW61019SNrSoIlJXpYsBFw45uGEul-Q-KKCe7gqIMITtgmW3i20Iuoi0a5Ez-DkNHB9IKlP7JI8c32zkY07MoK5k4EO40pT0JKCYXqk-jDfVMFmfLiziqLnTsuML_lqLkmka_LkFz_eimG2jt0lgfXPyxgvPf7BklHz4z9w2ZWxwRa_sBVRxrsr18EMr-Uv1LOsw3AQ93Z95OlSm-YDicsqqmzn23QnA.jpg",
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17899,7 +17899,7 @@
           "text": "❎ Полтавська область — відбій тривоги Полтава | Підписатися",
           "date": "2026-12-23T17:18:23+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17915,7 +17915,7 @@
           "text": "🚨 Полтавська область — повітряна тривога Загроза БпЛА Полтава | Підписатися",
           "date": "2026-12-23T17:32:53+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17931,7 +17931,7 @@
           "text": "БпЛА на Зіньків Полтава | Підписатися",
           "date": "2026-12-23T17:33:23+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17947,7 +17947,7 @@
           "text": "У Миргороді внаслідок вибуху ворожого БпЛА пошкоджено скління вікон та покрівлі житлових будинків та господарчих споруд. Інформація уточнюється. Полтава | Підписатися",
           "date": "2026-12-23T17:37:25+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17963,7 +17963,7 @@
           "text": "Стало відомо, що пошкодження зафіксовані у 5 житлових будинках та 7 господарчих спорудах. Також пошкоджено лінію електропередач. За інформацією АТ «Полтаваобленерго», тимчасово без світла залишилися близько 800 абонентів. Фахівці вже працюють над відновленням електропостачання. Полтава | Підписатися",
           "date": "2026-12-23T17:55:55+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17980,7 +17980,7 @@
           "date": "2026-12-23T18:35:38+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/dUy6Pr__ANrBpqiDObVY0lErpTA1UYoucGCUXZruK898fH5Opijo7-QL9EdhO39-HEmVLk8grcyldbf7vybumXh-cVbtZcGi_dsLvAyZdFBgz5kIfAMiBxYMwFabwBFH4RWEykTeee9Czq8ul9pmNILrR1RgVrPYzdtCsLZMo1ZkJWBJDsgTtQSSfPu_ty0xIBQAx8usmJdirj2r6Ng8uu4z7WvxBc9L3XY8LXIzggEO-0yOqJzLj0CCuyTj3c2zutYBOhtpmrvQg40KPbizE3MxpxTsMCttT-8rDiH1e3j6KcyYECF2YB_eCGvAFVe-nyvzdpiRkd6mI2-jtdlL2A",
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -17997,7 +17997,7 @@
           "date": "2026-12-23T18:49:54+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/S9NOF1bAoyfDWrLxQO-FqI1PibFs65J3B2vqTDOxTIcS3wZAq8_-uvlETvgEc-ZBejY19w62wr1ay51pzeGdmwxFiGH8CyLkKhml9bJ0DSJcTMnmWFlMeNPDgq-HG9zk5yYYGKLuq9uFesIKKA3r1sgjbhcrzXeT9P3EVAoarEp7L6YY5azTlxQvNga4QU9qyngHLWJ4R-mklGgmg6EdsxnF22YjYd3l2w-q_RdyivoM1bXBDtnZdYGqVnReFQ5Q7HbQumi_TBz2z1atdTqw0CAOgYD3Xke4h_DUd319v9_v6LkiyECmu1d2ATwZGNRXDePK2TCiWNmzRpYrw_5Asg.jpg",
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -18013,7 +18013,7 @@
           "text": "❎ Полтавська область — відбій тривоги Полтава | Підписатися",
           "date": "2026-12-23T18:54:24+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -18029,7 +18029,7 @@
           "text": "⚡️ Вразливі категорії українців отримуватимуть по 1000 грн щомісяця протягом зими, — Зеленський Допомогу передбачили для багатодітних родин, матерів-одиначок, пенсіонерів із виплатами до 7567 грн та сімей, які виховують дітей з інвалідністю. Загалом програма охопить понад 10 категорій населення. Її умови уряд затвердить завтра. Полтава | Підписатися",
           "date": "2026-12-23T19:01:56+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -18045,7 +18045,7 @@
           "text": "Наразі відомо про одну травмовану людину, їй надають меддопомогу Полтава | Підписатися",
           "date": "2026-12-23T20:17:54+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -18061,7 +18061,7 @@
           "text": "❗️ О 23:00 офіційно розпочалося Різдвяне перемир'я Режим припинення вогню має тривати 48 годин, до 23:01 25 грудня за київським часом. Полтава | Підписатися",
           "date": "2026-12-23T21:04:56+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -18080,7 +18080,7 @@
           "date": "2026-12-23T16:20:55+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/AlAahmN-zY4YlDYiF2ETYIriBtGLT-2-UuFuBG0JYEDsDyyBqcSyvuONJHtUrgJirZLFMecIwsFGheu5NKvHL_efuMrIzC6zqS7xHGCAsAZ4Fn_8D1uOrIAuQJnsWm4IyxMhzh7NHo0Z11ojH0-AGTnjJfI-RYg9o4GcRf1r07SQvKClxjrdTggj97VnS9f5O8zdI0EQ_Fb3awYmyLS8OqlLY2iTBKATDqKy8rzyk8V2yYyHMYLIt8lrHiW1ympVVTyc71bGuhCL2ahCsMUA8ihIZrTTBQOCyfidDp7wBqb6srYcXku0xsUkeNstUQF7CKqbdWuW4PKGqZpkZzBvcw.jpg",
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -18097,7 +18097,7 @@
           "date": "2026-12-23T18:49:54+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/S9NOF1bAoyfDWrLxQO-FqI1PibFs65J3B2vqTDOxTIcS3wZAq8_-uvlETvgEc-ZBejY19w62wr1ay51pzeGdmwxFiGH8CyLkKhml9bJ0DSJcTMnmWFlMeNPDgq-HG9zk5yYYGKLuq9uFesIKKA3r1sgjbhcrzXeT9P3EVAoarEp7L6YY5azTlxQvNga4QU9qyngHLWJ4R-mklGgmg6EdsxnF22YjYd3l2w-q_RdyivoM1bXBDtnZdYGqVnReFQ5Q7HbQumi_TBz2z1atdTqw0CAOgYD3Xke4h_DUd319v9_v6LkiyECmu1d2ATwZGNRXDePK2TCiWNmzRpYrw_5Asg.jpg",
-            "https://cdn4.telesco.pe/file/aluMGFkXCALIKJdypWSgk9UFKpMwZLz3HsyT28Zc4duWk1L1eRqWoW6n2bf87uR6c-SPZUXlkTmVtkwWHKWRxhzNLEGfWtIwapR-G077WYUrfqa2McNpUdfkaRMsOYLZWDjhWKq5cs_EvX1-8AH5yqOl0tYTBpXOOwyAYf5fh4IVtAwShBbO-Tu6atnyzOKspqy6FfD5mmT3b9SAR7Uxi5axS2TIz92shuFB63oy5dtMKS__gJaw4gUIO0U6gAbdiKtjmnnXROx6AuKxX8H02E7AH7O2-AmjCgzNXYUmDb4wKOU71MB9zZZ_0fWo4ADBW-zDei4xu2uVUGtgPpJCPw.jpg"
+            "https://cdn4.telesco.pe/file/I0DCderSm-iEA6L2oAgI6xIBWgwFpixlDKXYouacV2cD2luCiPxWvtsxpFl-rjZud8c0v5VBQn6P_-RP5thlBE5cd4RReLtQFC9MFGmwJJOPKST00ukh7GPvK6KBw88PB8haZBxunu9pmnWHLZ_3irmax2EGfmykeEVVGHBvYvfP-gzKvFreSdOsf2f_DLrx-WMI1x-UflUczasEzrOO1lhhm6hHPpVwMQ6rL8flPR7RbiFxlo1ZT-9vyrmdFFE-r5Kjdcj7ORFZl4E92ecOwK1aN1tXlxCIRabpLCVop8zqAcKXzB0W26ARJrJuHBWE0cDU3CNGY6RPZZt5lvT3rQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -18110,7 +18110,7 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-24T00:38:32.559174+02:00",
+  "fetchedAt": "2026-12-24T02:57:49.487601+02:00",
   "scheduleHash": "7e9f92e83202f9d1018e167db690f98012591370b833c3d970b0390c3050d93b",
   "scheduleChangedAt": "2026-12-24T00:38:32.559174+02:00",
   "confirmed": true,
