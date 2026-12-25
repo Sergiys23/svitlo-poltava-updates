@@ -10,7 +10,7 @@
   "officialNoticeSeen": true,
   "telegramMonitor": {
     "channel": "https://t.me/s/poltavaOE",
-    "checkedAt": "2026-12-25T12:08:17.182436+02:00",
+    "checkedAt": "2026-12-25T12:42:39.317025+02:00",
     "available": true,
     "recentPosts": [
       {
@@ -596,8 +596,8 @@
     ]
   },
   "imageAnalysis": {
-    "checkedAt": "2026-12-25T12:08:17.182436+02:00",
-    "imagesAnalyzed": 53,
+    "checkedAt": "2026-12-25T12:42:39.317025+02:00",
+    "imagesAnalyzed": 51,
     "results": [
       {
         "type": "radial_or_spiral_chart",
@@ -24205,8 +24205,8 @@
     ]
   },
   "scheduleCorrections": {
-    "checkedAt": "2026-12-25T12:08:17.182436+02:00",
-    "count": 9,
+    "checkedAt": "2026-12-25T12:42:39.317025+02:00",
+    "count": 8,
     "notices": [
       {
         "channel": "Труха Полтава",
@@ -24299,16 +24299,6 @@
         "status": "awaiting_ocr"
       },
       {
-        "channel": "Труха Полтава",
-        "url": "https://t.me/truexapoltava/78727",
-        "publishedAt": "2026-12-24T15:50:18+00:00",
-        "text": "💡 Оновлено графіки відключень на Полтавщині. О 17:49 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
-        "kind": "schedule_updated",
-        "affectedQueues": [],
-        "hasImage": true,
-        "status": "awaiting_ocr"
-      },
-      {
         "channel": "Головні новини Полтави",
         "url": "https://t.me/poltava_tg1/26029",
         "publishedAt": "2026-12-24T15:14:40+00:00",
@@ -24343,7 +24333,7 @@
     ]
   },
   "emergencyOutageMonitoring": {
-    "checkedAt": "2026-12-25T12:08:17.182436+02:00",
+    "checkedAt": "2026-12-25T12:42:39.317025+02:00",
     "count": 2,
     "notices": [
       {
@@ -24372,7 +24362,7 @@
     {
       "name": "Полтаваобленерго",
       "channel": "https://t.me/s/poltavaOE",
-      "checkedAt": "2026-12-25T12:08:17.182436+02:00",
+      "checkedAt": "2026-12-25T12:42:39.317025+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -24960,26 +24950,9 @@
     {
       "name": "Труха Полтава",
       "channel": "https://t.me/s/truexapoltava",
-      "checkedAt": "2026-12-25T12:08:17.182436+02:00",
+      "checkedAt": "2026-12-25T12:42:39.317025+02:00",
       "available": true,
       "recentPosts": [
-        {
-          "id": "78727",
-          "url": "https://t.me/truexapoltava/78727",
-          "text": "💡 Оновлено графіки відключень на Полтавщині. О 17:49 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
-          "date": "2026-12-24T15:50:18+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/qaC591Gbq9v9Og6GDik7dCSo_L1Nh6_d3QwLYjaFkjy4sWXV34HNmedSKZaCMa7M5Zn4PmgxGT6BPz8ZzuPoCRcii44kPVTDZOHDBIxA8jLdD_IEtj5-aDgoNpNZopcu927kKIOpqbt3xaImR6imiJuWST_jVHq6fgnOH2aRniAwKiukdfiivqxa5qHmSwg7lq3AStyqUZRhzRVcrSJl1476DlzZ9PEBjtjRRlBCdJyUdkFbBmzsJDz2_egmR6xsihFi5swEqFsMAsHEyXHY3-AXKdByIa-vJDZupRvI6MGGZnEL2BWSy7kr34ullV5iBgcIzInrAF3DHxBZf6mFgg.jpg",
-            "https://cdn4.telesco.pe/file/pHSW07qj66-Cw0uKkSfhFWpFEdlwuwMTkf6adot7q_XafKcf3ipoDM5HlusLwuoMnF_g5m2_bjkLFWjKKqRv3ng29_-XkTXAJnwgSwoY-d_uqCq7_aBuyF0UBWwRYqB1VWsojDhPtEIjDNJmzus_XKILkP6lTMnE4CTUL7k_hgOfuh2JtoC_2FaiTJQy70L0C9RKj1PeDlh1beKb11rcoZSfmU-KBSbhsxpvAGxNboIvz2tQg-43Px_YEL2WCBVCXliTgfW5HOTz2OuqpEnuf80_BFQcScKNtTDY3zhJIZ0wJGzN39tKPAg9-A6ZzrGVvWp8VUl5RB7-4UpL19UsdQ.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "scheduleCorrection": true,
-          "correctionKind": "schedule_updated",
-          "affectedQueues": [],
-          "emergencyIntervals": [],
-          "relevant": true
-        },
         {
           "id": "78728",
           "url": "https://t.me/truexapoltava/78728",
@@ -25270,26 +25243,26 @@
           "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
-        }
-      ],
-      "relevantPosts": [
+        },
         {
-          "id": "78727",
-          "url": "https://t.me/truexapoltava/78727",
-          "text": "💡 Оновлено графіки відключень на Полтавщині. О 17:49 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
-          "date": "2026-12-24T15:50:18+00:00",
+          "id": "78748",
+          "url": "https://t.me/truexapoltava/78748",
+          "text": "🍿 Вийшов новий «Гаррі Поттер» – вже доступні дві серії. Їхня загальна тривалість – 2 години 8 хвилин. Третя серія вийде 3 січня, а наступні епізоди виходитимуть щонеділі. ㅤ Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-25T10:40:56+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/qaC591Gbq9v9Og6GDik7dCSo_L1Nh6_d3QwLYjaFkjy4sWXV34HNmedSKZaCMa7M5Zn4PmgxGT6BPz8ZzuPoCRcii44kPVTDZOHDBIxA8jLdD_IEtj5-aDgoNpNZopcu927kKIOpqbt3xaImR6imiJuWST_jVHq6fgnOH2aRniAwKiukdfiivqxa5qHmSwg7lq3AStyqUZRhzRVcrSJl1476DlzZ9PEBjtjRRlBCdJyUdkFbBmzsJDz2_egmR6xsihFi5swEqFsMAsHEyXHY3-AXKdByIa-vJDZupRvI6MGGZnEL2BWSy7kr34ullV5iBgcIzInrAF3DHxBZf6mFgg.jpg",
+            "https://cdn4.telesco.pe/file/VIuteLUswqyFdr69qF3Gx0P2cDb13FBU-0A9eEAK2kr1Bn29XoIANTEoJOW0r3whq_szId8Sh26CThWVT5GyK2pAK8KR9eOr_-J51NQM4s9J5z6AFqFNlMrgSmZbO4edN_lk2M3NLrqcgJP8F6DJ-yDuLjH6E98PZHILjNPkhxrf8gf0_bmxlrXDBkTYeuUAWKyt59PNXPuwpAeTkuWNb_2a58YKbnXs-gDq5ZKGyNY8ylq_k9BmcRN4GFu7RubONKVVKfup5UsaqO1uV6IG68A6hwwPDOIXZWRdP1Oq2rQt2ovrKc5p00m3_BHY532UpSiMHX3rLevnmzeuGXu8aQ",
             "https://cdn4.telesco.pe/file/pHSW07qj66-Cw0uKkSfhFWpFEdlwuwMTkf6adot7q_XafKcf3ipoDM5HlusLwuoMnF_g5m2_bjkLFWjKKqRv3ng29_-XkTXAJnwgSwoY-d_uqCq7_aBuyF0UBWwRYqB1VWsojDhPtEIjDNJmzus_XKILkP6lTMnE4CTUL7k_hgOfuh2JtoC_2FaiTJQy70L0C9RKj1PeDlh1beKb11rcoZSfmU-KBSbhsxpvAGxNboIvz2tQg-43Px_YEL2WCBVCXliTgfW5HOTz2OuqpEnuf80_BFQcScKNtTDY3zhJIZ0wJGzN39tKPAg9-A6ZzrGVvWp8VUl5RB7-4UpL19UsdQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
-          "scheduleCorrection": true,
-          "correctionKind": "schedule_updated",
+          "scheduleCorrection": false,
+          "correctionKind": null,
           "affectedQueues": [],
           "emergencyIntervals": [],
-          "relevant": true
-        },
+          "relevant": false
+        }
+      ],
+      "relevantPosts": [
         {
           "id": "78729",
           "url": "https://t.me/truexapoltava/78729",
@@ -25380,7 +25353,7 @@
     {
       "name": "Головні новини Полтави",
       "channel": "https://t.me/s/poltava_tg1",
-      "checkedAt": "2026-12-25T12:08:17.182436+02:00",
+      "checkedAt": "2026-12-25T12:42:39.317025+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -25492,7 +25465,7 @@
           "text": "🪦 У Миргороді жінку засудили за крадіжки речей із могил, які тривали два роки У період із квітня 2024-го до квітня 2026 року жінка скоїла щонайменше 8 крадіжок із місцевого кладовища. Вона забирала статуетки, декоративні янголи, ліхтарики, іграшки та інші прикраси з місць поховань. Під час обшуку вдома вилучили викрадені речі, які впізнали родичі померлих. У суді жінка визнала провину та пояснила, що збирала предмети для власної колекції. Суд призначив їй 4 роки обмеження волі без звільнення від відбування покарання з випробуванням. Полтава | Підписатися",
           "date": "2026-12-24T10:23:11+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/bWpNSp6j2e6FiRcMCEdOUTc1CFKrhKPAKatzyFGvjU9SNaEKR8Imqald6HOzd-CReyAkq0n2lKhvzqPdmIbwMQy1RAafKrKvX_ygqbusLFGtksFkcsXuFzeD20C2fVV4Z9yd_g-vFW8nTmHq336_jCs_TXgmrqlYJqW6DrYhsnpY2ZSzY5XtH99r4SuZ6ieKkcHFSkOE3vNXcXNJWRxx0J-ceCPfBeqo1asoufH1caq34gZ7MaOB4Ok0guBotwKHOtlaVmapNrWMEQpPVY0FroiM49KtTBZ-ifMLsY41cUk8o8qBDBXdB8cdQbQegfmZ0X9vNbUzUvKZgJRcImmnUA.jpg",
+            "https://cdn4.telesco.pe/file/tf-vtfxqyAvdYGid18DtBCJnHAkDR0TL8TTWMpYhHkrOJRwkliM4fgpmseTLhhTkjX7LHgBEgpC3Q4h0bswSH7qMiRcFRUPTSYLHMfHP7k4eFK6eyBGzLe2aZE4bQLPxwv3pK7ZlTMFRt_aHn_-4Qjwt730inQXYnKqzzv8erZl1fLMFGsNUMsY7N0ZUt1GdcC8W20G3SSkxlPdCXgrDdJnJ7lsegnO4oCfEKDo0V8hCfyLzXxyA57BGiZ_zvcl4_AyYhA9q68ZDTDmC6fOE4R7I1uZp1bCVjS4tOYtVRoJbxnrMYZ_T3G0JUk5x7wXnDUiyYT0h61y4LZntqukC3Q.jpg",
             "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
           ],
           "emergency": false,
@@ -25922,7 +25895,7 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-25T12:08:17.182436+02:00",
+  "fetchedAt": "2026-12-25T12:42:39.317025+02:00",
   "scheduleHash": "7feb118939e810d63da593b5d2a138bdfaf74a72f11ee782c5343c9c5f069bab",
   "scheduleChangedAt": "2026-12-25T12:08:17.182436+02:00",
   "confirmed": true,
