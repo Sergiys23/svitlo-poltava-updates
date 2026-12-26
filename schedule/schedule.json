@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "region": "Полтава",
-  "date": "2026-12-25",
-  "tomorrowDate": "2026-12-26",
-  "tomorrowConfirmed": true,
+  "date": "2026-12-26",
+  "tomorrowDate": null,
+  "tomorrowConfirmed": false,
   "source": "https://energy.ks.ua/grafik/poltava_obl/",
   "sourceType": "public-queue-schedule-mirror",
   "officialSource": "https://t.me/s/poltavaOE",
   "officialNoticeSeen": true,
   "telegramMonitor": {
     "channel": "https://t.me/s/poltavaOE",
-    "checkedAt": "2026-12-25T22:41:31.422424+02:00",
+    "checkedAt": "2026-12-26T02:40:32.702603+02:00",
     "available": true,
     "recentPosts": [
       {
@@ -596,8 +596,8 @@
     ]
   },
   "imageAnalysis": {
-    "checkedAt": "2026-12-25T22:41:31.422424+02:00",
-    "imagesAnalyzed": 55,
+    "checkedAt": "2026-12-26T02:40:32.702603+02:00",
+    "imagesAnalyzed": 53,
     "results": [
       {
         "type": "radial_or_spiral_chart",
@@ -5733,7 +5733,7 @@
         "intervals": {},
         "status": "radial_detected_needs_semantic_mapping",
         "sourceUrl": "https://t.me/poltava_tg1/26029",
-        "imageUrl": "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg",
+        "imageUrl": "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg",
         "publishedAt": "2026-12-24T15:14:40+00:00"
       },
       {
@@ -8488,7 +8488,7 @@
         "intervals": {},
         "status": "radial_detected_needs_semantic_mapping",
         "sourceUrl": "https://t.me/poltava_tg1/26030",
-        "imageUrl": "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg",
+        "imageUrl": "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg",
         "publishedAt": "2026-12-24T15:51:40+00:00"
       },
       {
@@ -10955,7 +10955,7 @@
         "intervals": {},
         "status": "radial_detected_needs_semantic_mapping",
         "sourceUrl": "https://t.me/poltava_tg1/26031",
-        "imageUrl": "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg",
+        "imageUrl": "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg",
         "publishedAt": "2026-12-24T16:18:41+00:00"
       },
       {
@@ -12375,7 +12375,7 @@
         "intervals": {},
         "status": "radial_detected_needs_semantic_mapping",
         "sourceUrl": "https://t.me/poltava_tg1/26032",
-        "imageUrl": "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg",
+        "imageUrl": "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg",
         "publishedAt": "2026-12-24T17:13:38+00:00"
       },
       {
@@ -15273,7 +15273,7 @@
         "intervals": {},
         "status": "radial_detected_needs_semantic_mapping",
         "sourceUrl": "https://t.me/poltava_tg1/26034",
-        "imageUrl": "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg",
+        "imageUrl": "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg",
         "publishedAt": "2026-12-24T18:30:39+00:00"
       },
       {
@@ -18169,7 +18169,7 @@
         "intervals": {},
         "status": "radial_detected_needs_semantic_mapping",
         "sourceUrl": "https://t.me/poltava_tg1/26036",
-        "imageUrl": "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg",
+        "imageUrl": "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg",
         "publishedAt": "2026-12-25T07:08:25+00:00"
       },
       {
@@ -20782,7 +20782,7 @@
         "intervals": {},
         "status": "radial_detected_needs_semantic_mapping",
         "sourceUrl": "https://t.me/poltava_tg1/26041",
-        "imageUrl": "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg",
+        "imageUrl": "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg",
         "publishedAt": "2026-12-25T14:00:56+00:00"
       },
       {
@@ -23371,7 +23371,7 @@
         "intervals": {},
         "status": "radial_detected_needs_semantic_mapping",
         "sourceUrl": "https://t.me/poltava_tg1/26044",
-        "imageUrl": "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg",
+        "imageUrl": "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg",
         "publishedAt": "2026-12-25T17:52:55+00:00"
       },
       {
@@ -26124,14 +26124,14 @@
         "intervals": {},
         "status": "radial_detected_needs_semantic_mapping",
         "sourceUrl": "https://t.me/poltava_tg1/26045",
-        "imageUrl": "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg",
+        "imageUrl": "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg",
         "publishedAt": "2026-12-25T18:51:54+00:00"
       }
     ]
   },
   "scheduleCorrections": {
-    "checkedAt": "2026-12-25T22:41:31.422424+02:00",
-    "count": 8,
+    "checkedAt": "2026-12-26T02:40:32.702603+02:00",
+    "count": 7,
     "notices": [
       {
         "channel": "Труха Полтава",
@@ -26158,16 +26158,6 @@
         "url": "https://t.me/truexapoltava/78749",
         "publishedAt": "2026-12-25T10:58:17+00:00",
         "text": "💡 Оновлено графіки відключень на Полтавщині. О 12:57 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
-        "kind": "schedule_updated",
-        "affectedQueues": [],
-        "hasImage": true,
-        "status": "awaiting_ocr"
-      },
-      {
-        "channel": "Труха Полтава",
-        "url": "https://t.me/truexapoltava/78741",
-        "publishedAt": "2026-12-25T07:12:48+00:00",
-        "text": "💡 Оновлено графіки відключень на Полтавщині. О 07:50 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
         "kind": "schedule_updated",
         "affectedQueues": [],
         "hasImage": true,
@@ -26253,7 +26243,7 @@
     ]
   },
   "emergencyOutageMonitoring": {
-    "checkedAt": "2026-12-25T22:41:31.422424+02:00",
+    "checkedAt": "2026-12-26T02:40:32.702603+02:00",
     "count": 2,
     "notices": [
       {
@@ -26282,7 +26272,7 @@
     {
       "name": "Полтаваобленерго",
       "channel": "https://t.me/s/poltavaOE",
-      "checkedAt": "2026-12-25T22:41:31.422424+02:00",
+      "checkedAt": "2026-12-26T02:40:32.702603+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -26870,59 +26860,9 @@
     {
       "name": "Труха Полтава",
       "channel": "https://t.me/s/truexapoltava",
-      "checkedAt": "2026-12-25T22:41:31.422424+02:00",
+      "checkedAt": "2026-12-26T02:40:32.702603+02:00",
       "available": true,
       "recentPosts": [
-        {
-          "id": "78741",
-          "url": "https://t.me/truexapoltava/78741",
-          "text": "💡 Оновлено графіки відключень на Полтавщині. О 07:50 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
-          "date": "2026-12-25T07:12:48+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/dyDyWvZa5--ZnnqsCQGMue3NOEOJX3JADwW7Hf_ausFB_8Z_KqRtObBQJ91sXK1jqEylrTtasxjErKny2jSZXbnDn28N4NR23DlJQXuyfzRwvn-tHV4xdvOahENkJ-3ClCJ1TtsFSeiJrn_4HMRGlZS74SY1DOwpbR94GryCa-EgeVYD4-cfOlS_bm7PlkiZYimNmR80B0kvRaEvnnUTd6_jQQlJKPPAShL1PS1Duhr7fVWhjfLT9cJpB1twpQGnXez8wwasSwFrY144LTpVGDiXrp8P3P2SIGdjYS5ugQUFPdfsO85k2rWQ-4UdXgGinBBgJvdyLTYNZ5f6yVEXtw.jpg",
-            "https://cdn4.telesco.pe/file/pgItVPugQM66nI_SIfpCB7EojxYwijySxeekd31Ix6inmpS2Xi-G6CCdtS9pMt6MskflnEnSl-WQ7SMnLHUv4HRW4QiQYGMEAJxRJmqoxnmnfDMocQcZnvkaFKLN2HXye9Qv3eJAjO8B4l8KdN9UeeiUtZTWtX1-rG8ClMp8V9UopHz1m6wr5C052gmOWhqko5Oe5Ogp0d1wL3AcurlWodrERjX3gEMUalpmfhn_7q34HJ3C_P0OfwMROgvS7krsyOn8wDzu9Uu0zImurKeaBNp6aH0nGRbLxnylGUwaqtRzeeMM6Zg0gLsfVaR4r6yefNQkD_jW8FyfiMF44_9MxA.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "scheduleCorrection": true,
-          "correctionKind": "schedule_updated",
-          "affectedQueues": [],
-          "emergencyIntervals": [],
-          "relevant": true
-        },
-        {
-          "id": "78742",
-          "url": "https://t.me/truexapoltava/78742",
-          "text": "🎄 Різдво у власному домі: мрія, яка стала реальністю для двох українських родин 🏠 Зоя Дмитрівна сама виховує онука-сироту Матвія. Після евакуації з Бахмутчини до Києва майже всі свої кошти бабуся витрачала на оренду житла . Найбільше вона мріяла, щоб у її онука був власний куточок. Ольга та Євген із Лисичанська після втрати домівки знайшли прихисток у колишньому монастирі на Львівщині. Вони роками жили в кімнаті площею лише 12 квадратних метрів, виховували там двох дітей та сподівалися знову мати свій дім. Цього року життя обох родин змінилося. Вперше за довгі роки вони зустрічають Різдво у власних оселях , де діти мають простір для ігор та навчання, де можна будувати плани, створювати нові сімейні традиції та збиратися за святковим столом. Ми щасливі, що змогли здійснити заповітну мрію цих сімей, придбавши для них квартири власним коштом від прибутку «Трухи». Напередодні Різдва ми знову завітали до них у гості. Такі зустрічі нагадують, наскільки важливо робити добро та допомагати одне одному. Дивіться відео та розділіть радість із нами та сімʼями 🫶 Бажаємо всім миру та щасливих свят із найріднішими. Нехай у кожної української родини буде дім, наповнений теплом та затишком. З Різдв",
-          "date": "2026-12-25T07:37:56+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/J8rEW1sscMckCKuZJfa3fF2EvdWVwcR6mojpT_vbUrVsdubrDZhdC1KMq0tDE2wreWdSxpQJrO504WGjbG0P6-8qaYqOTuHPZrfMifjQ2jZVqiGienpIholczp_Gh6Y9h5pbRiklwG56MxT4fuj53wtqY9Hc_P-VaUXdf_fcwtnt8ttGBt6cnnVU-VMxgjqi8o3giL00MSjG5ptN5LPbr43vBN0OiweO9bNy0w3IMCQbyTuf1ct008nk7BX1lmLJ5oDtpV2yqfVEaGNGjou25Y9MB7pZ1U1R57Jfnr5tlcNwia5p5fVH55jVg3Ku06VnrFTH8617lpwIdQ6jCcVtwA",
-            "https://cdn4.telesco.pe/file/pgItVPugQM66nI_SIfpCB7EojxYwijySxeekd31Ix6inmpS2Xi-G6CCdtS9pMt6MskflnEnSl-WQ7SMnLHUv4HRW4QiQYGMEAJxRJmqoxnmnfDMocQcZnvkaFKLN2HXye9Qv3eJAjO8B4l8KdN9UeeiUtZTWtX1-rG8ClMp8V9UopHz1m6wr5C052gmOWhqko5Oe5Ogp0d1wL3AcurlWodrERjX3gEMUalpmfhn_7q34HJ3C_P0OfwMROgvS7krsyOn8wDzu9Uu0zImurKeaBNp6aH0nGRbLxnylGUwaqtRzeeMM6Zg0gLsfVaR4r6yefNQkD_jW8FyfiMF44_9MxA.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
-          "emergencyIntervals": [],
-          "relevant": false
-        },
-        {
-          "id": "78743",
-          "url": "https://t.me/truexapoltava/78743",
-          "text": "⚡️ В Україні з'явився новий тренд — звільнятися з роботи 2026 рік на дворі, а більшість роботодавців досі платять 12-15 тисяч грн — і вважають що це нормально. Через це люди звільняються, не тому що лінуються — а тому що знайшли де платять по-людськи. В телеграм створили канал Роботодавець , куди відомі компанії публікують термінові вакансії, за які платять від 40 000 грн Знайде роботу кожен — студент, мама в декрет, пенсіонери. А головне, беруть без досвіду та всьому навчають Не відкладайте звільнення на потім, перегляньте вакансії і самі захочете звільнитися: @robotaUA #реклама",
-          "date": "2026-12-25T08:00:00+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/pgItVPugQM66nI_SIfpCB7EojxYwijySxeekd31Ix6inmpS2Xi-G6CCdtS9pMt6MskflnEnSl-WQ7SMnLHUv4HRW4QiQYGMEAJxRJmqoxnmnfDMocQcZnvkaFKLN2HXye9Qv3eJAjO8B4l8KdN9UeeiUtZTWtX1-rG8ClMp8V9UopHz1m6wr5C052gmOWhqko5Oe5Ogp0d1wL3AcurlWodrERjX3gEMUalpmfhn_7q34HJ3C_P0OfwMROgvS7krsyOn8wDzu9Uu0zImurKeaBNp6aH0nGRbLxnylGUwaqtRzeeMM6Zg0gLsfVaR4r6yefNQkD_jW8FyfiMF44_9MxA.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
-          "emergencyIntervals": [],
-          "relevant": false
-        },
         {
           "id": "78744",
           "url": "https://t.me/truexapoltava/78744",
@@ -26948,7 +26888,7 @@
           "photos": [
             "https://cdn4.telesco.pe/file/RC8nUkdCQZ3a36-P9Vp0zbvb_fcWLimkAfaaYBSeD1sp2AlUItQ6inYz2stNeqCnAF4Rcj3ObXNLKfnAprRh5AKBwMfpjmnAzBIBHUTDZ9jdfWb5gd73kzweeyQ0dP5-WkCc2sGWMYtqi6624yvQvHlve53ChakDMFxIj-Qwfl0Rlswx1gG6-2jsUGvZktWoCH1_r7AW2WNS3Ucw3ebLcUi4t6lfjIfYO-5N5yAqX4FDlbpoTfetwVZed4RiLnpdfWypFq_a14ABRQRqAgPr7F8q88L6-gk6hhjJGALk2thN-BMahncyk0u9QJozEpJ_vmQxD7yMZ-yhe0BVczQqsg.jpg",
             "https://cdn4.telesco.pe/file/KLuCh2Spvaa_TCFAujf4Rx9xek0w5iRL4mnroAE6bRw2c6bwkwhMMCz5_RhUNuV15BhrrdaMLZaIkig9pysGMiI8GC6mSJvD828__v2IEdGITPAt9AS0Ec6pj3Sj8zf-hFEpixlGxeqk3AGD2H5D__2d4M10Xxq3QD33QuUkwqQ_oTrvefN8P9FCsq63e0aHXnb0Fy5yV86siPs-IhHaTs9jMYCMK-ar5pqw0SUkO1oZl0k4wq5DVoL1nsjLwG_OQ7Rl1TAQJnHrjz_5HqctpjhTS-MFiLQmRCa6Umr9f1GjxJgMSlR9MXj2UJpTQrAHFEL9_6ae6DJ8rXPzUvfMJQ.jpg",
-            "https://cdn4.telesco.pe/file/dHlDDAB0Jp3eo_xHddmdHfyTFyTkkEnnTPoRwVXgwQYNc9Cmo0Tqdh7OwlEo19uSreNUivQpzMXn4yUhLvknzZDzAPcg7mwjbtYrcmQ3uEBqa5YUMIh0myjf_FyvnLgcCmQYkmD1TcOt0pE4qNRZTMNIpyBn55fC4V5Ilm2_rTJRYwraTJ1f4uFj8z8-TPmw-VxgKnuPrCKrOslLHQ8F4QDsyO7ZakIkuTseLCMO_NoBIp-IBykYHRX0B6nmNsUj07xc4gPLBn6iExzCq8FjSLTr8XC9-KWYUFsRll-2bDaaTVc9DJS4ZnM_w8gQm2X0EPRkssTG5R5YAfKopeJEOg.jpg",
+            "https://cdn4.telesco.pe/file/P7D8kckweOCooUGD4nLoeIhMbALUDh7-Ut3enDtcKQ9RP9zwvKStQ0Qe-BzM50x3DggCjayMTtMuxApHT60gmNzTezpVIv2nlxuNndlt0qFsXgmgVa0PGAIZJ6jswLcneygvcZbyNUZ_x12sxtyAEgsIiceZ-9ch531dNB2pZuIkab4oJsuZQ-bDXcCmUHTxGOga0kbaJFS8D10VGeRC8qSXNAVSMsJodZM1iguUPaqJpyO8ETdb4KzzdLfjKhKDG92bdcLjxTU24RkqIDHT_dhC6LDazJNbN12bvIwjUxjeyGPHoSk7RQhzxsEVDscvXHXdmNirznrvSS2gDYr9aw.jpg",
             "https://cdn4.telesco.pe/file/pgItVPugQM66nI_SIfpCB7EojxYwijySxeekd31Ix6inmpS2Xi-G6CCdtS9pMt6MskflnEnSl-WQ7SMnLHUv4HRW4QiQYGMEAJxRJmqoxnmnfDMocQcZnvkaFKLN2HXye9Qv3eJAjO8B4l8KdN9UeeiUtZTWtX1-rG8ClMp8V9UopHz1m6wr5C052gmOWhqko5Oe5Ogp0d1wL3AcurlWodrERjX3gEMUalpmfhn_7q34HJ3C_P0OfwMROgvS7krsyOn8wDzu9Uu0zImurKeaBNp6aH0nGRbLxnylGUwaqtRzeeMM6Zg0gLsfVaR4r6yefNQkD_jW8FyfiMF44_9MxA.jpg"
           ],
           "emergency": false,
@@ -27180,26 +27120,58 @@
           "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": false
-        }
-      ],
-      "relevantPosts": [
+        },
         {
-          "id": "78741",
-          "url": "https://t.me/truexapoltava/78741",
-          "text": "💡 Оновлено графіки відключень на Полтавщині. О 07:50 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
-          "date": "2026-12-25T07:12:48+00:00",
+          "id": "78762",
+          "url": "https://t.me/truexapoltava/78762",
+          "text": "Полтавці, давайте колядувати у коментарях 🥂 За найзалайканішу колядку – кину заслужені грошики 💰 ㅤ Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-25T20:50:17+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/dyDyWvZa5--ZnnqsCQGMue3NOEOJX3JADwW7Hf_ausFB_8Z_KqRtObBQJ91sXK1jqEylrTtasxjErKny2jSZXbnDn28N4NR23DlJQXuyfzRwvn-tHV4xdvOahENkJ-3ClCJ1TtsFSeiJrn_4HMRGlZS74SY1DOwpbR94GryCa-EgeVYD4-cfOlS_bm7PlkiZYimNmR80B0kvRaEvnnUTd6_jQQlJKPPAShL1PS1Duhr7fVWhjfLT9cJpB1twpQGnXez8wwasSwFrY144LTpVGDiXrp8P3P2SIGdjYS5ugQUFPdfsO85k2rWQ-4UdXgGinBBgJvdyLTYNZ5f6yVEXtw.jpg",
+            "https://cdn4.telesco.pe/file/AJh-bqi4WM7gx9FNHA97Ld6u3lRop2AqhSzYWAd2dno2mbVZb0mLgCU4pAsfajO9f4e2qzwug6ItJa9h4xlxCE2NxYHrv-800Hwu8IPP-vB48dMs3X83142zczUDM73xwVRU3s_1jmtpfVSjdDggVuMAO01O2vtJwF_K_4mE4BEjXeD_E9NVxFmLkJF8caguNRFQKRfNMtLbEeLyEKr4usnT9o2JAvxUg6usSrZd4zkZAx2MC6MVrDnu5ju1cBQYuCh4m5dkSyhOd0Sl4mQwguPLKq2YtVBsscGmqbpDYb_AU3g1dfFLWCF-_YsgNhW0Jmzi3fkaYKsKIMA7-Lvm6Q",
             "https://cdn4.telesco.pe/file/pgItVPugQM66nI_SIfpCB7EojxYwijySxeekd31Ix6inmpS2Xi-G6CCdtS9pMt6MskflnEnSl-WQ7SMnLHUv4HRW4QiQYGMEAJxRJmqoxnmnfDMocQcZnvkaFKLN2HXye9Qv3eJAjO8B4l8KdN9UeeiUtZTWtX1-rG8ClMp8V9UopHz1m6wr5C052gmOWhqko5Oe5Ogp0d1wL3AcurlWodrERjX3gEMUalpmfhn_7q34HJ3C_P0OfwMROgvS7krsyOn8wDzu9Uu0zImurKeaBNp6aH0nGRbLxnylGUwaqtRzeeMM6Zg0gLsfVaR4r6yefNQkD_jW8FyfiMF44_9MxA.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
-          "scheduleCorrection": true,
-          "correctionKind": "schedule_updated",
+          "scheduleCorrection": false,
+          "correctionKind": null,
           "affectedQueues": [],
           "emergencyIntervals": [],
-          "relevant": true
+          "relevant": false
         },
+        {
+          "id": "78763",
+          "url": "https://t.me/truexapoltava/78763",
+          "text": "Різдвяне п еремир'я офіційно завершено. Наступне заплановане на Новий рік – з 23:01 30 грудня до 23:01 1 січня . Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2026-12-25T21:05:18+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/pgItVPugQM66nI_SIfpCB7EojxYwijySxeekd31Ix6inmpS2Xi-G6CCdtS9pMt6MskflnEnSl-WQ7SMnLHUv4HRW4QiQYGMEAJxRJmqoxnmnfDMocQcZnvkaFKLN2HXye9Qv3eJAjO8B4l8KdN9UeeiUtZTWtX1-rG8ClMp8V9UopHz1m6wr5C052gmOWhqko5Oe5Ogp0d1wL3AcurlWodrERjX3gEMUalpmfhn_7q34HJ3C_P0OfwMROgvS7krsyOn8wDzu9Uu0zImurKeaBNp6aH0nGRbLxnylGUwaqtRzeeMM6Zg0gLsfVaR4r6yefNQkD_jW8FyfiMF44_9MxA.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
+        {
+          "id": "78766",
+          "url": "https://t.me/truexapoltava/78766",
+          "text": "❗️ Повітряна тривога. Запусти радар загроз для Полтави та області 👉 [ ЗАПУСТИТИ ]",
+          "date": "2026-12-26T00:10:53+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/pgItVPugQM66nI_SIfpCB7EojxYwijySxeekd31Ix6inmpS2Xi-G6CCdtS9pMt6MskflnEnSl-WQ7SMnLHUv4HRW4QiQYGMEAJxRJmqoxnmnfDMocQcZnvkaFKLN2HXye9Qv3eJAjO8B4l8KdN9UeeiUtZTWtX1-rG8ClMp8V9UopHz1m6wr5C052gmOWhqko5Oe5Ogp0d1wL3AcurlWodrERjX3gEMUalpmfhn_7q34HJ3C_P0OfwMROgvS7krsyOn8wDzu9Uu0zImurKeaBNp6aH0nGRbLxnylGUwaqtRzeeMM6Zg0gLsfVaR4r6yefNQkD_jW8FyfiMF44_9MxA.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        }
+      ],
+      "relevantPosts": [
         {
           "id": "78749",
           "url": "https://t.me/truexapoltava/78749",
@@ -27273,7 +27245,7 @@
     {
       "name": "Головні новини Полтави",
       "channel": "https://t.me/s/poltava_tg1",
-      "checkedAt": "2026-12-25T22:41:31.422424+02:00",
+      "checkedAt": "2026-12-26T02:40:32.702603+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -27282,7 +27254,7 @@
           "text": "У Полтаві три підземні переходи планують взяти під охорону: на це хочуть витратити майже 4 млн грн Йдеться про переходи за адресами: ▪️ вул. Європейська, 108-Б; ▪️ вул. Європейська, 128-Б; ▪️ вул. Решетилівська, 64-Д. Охорону планують запровадити з початку 2027 року. У КАТП-1628 пояснюють, що це необхідно для безпеки людей, адже підземні переходи також використовують як тимчасові укриття. Полтава | Підписатися",
           "date": "2026-12-24T14:04:22+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27299,7 +27271,7 @@
           "date": "2026-12-24T14:37:42+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/emQYocAunSOwgV4mWdezg-vsrfcVFLwWrYOQkOFdIevNF9oCBpCGX_Yo7KiYh6YI_CSLM8vOlQW2qx78PduY7mikUlD7dLDliCdJJq6TdPEthWdRDzV-EucRQM3qmve6nQrHNBGKVHdw-wpCR7NhsI2Tra068i9WzLBpot5JBf_gSrjSg9mXSn2M-vp1pxzgCR6qiaB7koSKvOVjItcguZcWidio67JGfOwpexFdBbLiTGcPmm1XyUXZOVZeXCJCFEkg673H17sO8D8jByipZ_YMutqWAltFukyXrncRJzIFxPCj_pKyXx4EQhUeWZ_INlIhFhntSSfB5QiIR-CKKQ",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27316,7 +27288,7 @@
           "date": "2026-12-24T15:14:40+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/d-2agFghpa3XyOaCp6Hr-zNdX_fzt_18fxRkhEGVnTe6wzZdeNzjLvvFgKwfH3_tP1Dvqk89TnGWTueoW-WnomooMDCDHwKZ2PBDUdd7Sb8l84yXWtDe7MaglyeQF4uVfXUYN_A5q_s2IwU2xKpEc3lbkKxTim459yCl6gyJrfS7LB-9a050N10QbSC1xVA81MlKugNOKuXVWX7IixBhSV6uJDPYI4_w0yKff3RpxupmOY5snZ-D3_GR0KGKBTPvr-YCO5k-fLm1-HAbIGjqpwcRv2FwmHIedS9EeEO7O4UzrKn7Fry_eHl2Sk2zO5PmM0AjnpjqvF-Uf1miXIu5Eg.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27340,7 +27312,7 @@
           "date": "2026-12-24T15:51:40+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/NDlpcRAwZLfwx11HFVYuDIBnMZtLUgLSbTtUVUEPFFJv6kBpRR3AZVwPh_aHgAJeqs_Xg3g-VqiwurS_e-FPQtaU7hzQvpaZnfM2uHykRqhp3XQPIZZBF8bVyVIW0wotpPluH7vhYEzkWGuuPS8FYd9cBzqUX1maELjveLY1pYiIkFo97rMC4vvYDvpcsQOSzO31ROE9470ncc9QXDdSlIAsawthMWRvoG6ipngwQFq-p7yBQZxMcCI_XQAqCz_QOAF_n4YWwApI083LQOBYpv17wTqpGF7ygf3oaRMqGQ4VRwvLQ3GQGPcyJBLugYFr9uCxPIb2rC6R7bB8GOnGcQ.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27363,7 +27335,7 @@
           "date": "2026-12-24T16:18:41+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/YEawEE_vZBwAe28HRAei1TrF_jfKN_zFdPY1Z7NJtBoc7ZkqISw6fKjMR1k7PqxaIut-y_Wuyufo8OiKQeNC1_nGzm70jmLSx9qTRpbiSPwe76AnYv_8gvF5VlLZIbFsaApQZwAYU9P0-eyGceSJ1bdbhVOD1WllDfu6znBRFbgvmVdZhqP-xaa2-A0MtuvJmKkrXxu62_i9qtuhy8KSv2a3ZYcIbT71PIZeokJF-gl0XKpzk8yWDVZMHbzUQhf4wx6AfdAfB9sV7jXcln_S0i0hQE_GreZRfApXshml1359_JXGN5tBOHkZB2S8uWP_qh0X_M-5pY-vCvb3t-fOJg.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27392,7 +27364,7 @@
           "text": "⚡️ До кінця доби без відключень на Полтавщині, – обленерго Полтава | Підписатися",
           "date": "2026-12-24T17:13:38+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27408,7 +27380,7 @@
           "text": "Колядники створюють різдвяний настрій на вулицях Полтави Містом ходять колядники з різдвяною зіркою та співають традиційні українські пісні. Відео святкової атмосфери публікують у соцмережах. 🎄 Полтава | Підписатися",
           "date": "2026-12-24T17:50:35+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27425,7 +27397,7 @@
           "date": "2026-12-24T18:30:39+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/CE5jqQ9iHuwYAqAk8-hjdEwc_EpffcH_fdBuzcqeiNIN9Tw_yzep7aAHIMxiUS3y3Dzgo7o1B8UW3u760BwbRG4rvWqblxcHom40bPp_pTkKPC2pQcpilyJkr6HBQPLBEi-kqcRM4SlBjn1qWrUWN_2EHvU_Tztl1PnEOJng52LjQWC9dLtulemcGA3TU_s3Ws6VGmY1qK7dHoTTJLepa9Qy-nxtDQiTb1Zuan7-1yOrOr4szrNb22UaCXvxf2-NcI8FONK3SHNRkIcyI1yuqQAA-BHvoIVH3wU1HpaDdISnS-qVE9BNHf0fr6BBOJ18T9iu1t0gygTMmpoHfUDFAg.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27442,7 +27414,7 @@
           "date": "2026-12-24T19:59:41+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/emCXnI_QqEcRqFHn9wwI6xkEkuoeZNlhnyoRifMP-0RMf457zJWk4E9HST37JKd4n2-UJTuPxZbVbsS1YZpDeiF8f8oHB6RpfnE8ol67QjOPuNGiTquEmr52lUhGW1e_ZfP77ClJcYJ4SXP6x5ozS_BvdHSEX3V5Expf34v4bRV7m_62KSjOhUXjoXKMMmdIGH8V1IzJBo3xlXNk0DhaN_huv7-AhhMDabFUuo8OG6SA7x6nMQMW6q9z42dLdwZnFfl4JbEtMJO3a-NTL0406DUEzb9icLFBNDr99FAsIU7Ci1KgOECh4PZsQqYROqE0IYwv--kjgW0kFEnhx9pORw.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27459,7 +27431,7 @@
           "date": "2026-12-25T07:08:25+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/j37JLp2P_wB1eMkjSO_pincAtaU9Cp8cdEJvL4MYVsJ2VO735CB-9lbwd4UvhUU0VzMltMYJc1z2O5MxA71LJJzc_nJsUf52TLFoQY5hcU86z5hxEdSHXFxhK67Ja0uzzM6gIayc9OxJrCn3oRIe_qRmQWofYQvkaUs17Y2eqLgN_QUUBMYnU3ErtlaOxRoTIVqdFJAgyjWjeWcEiKur1pFSHy2LSwLYE1A6b0iNCIChsWSuxzgUks_O7SqjucUZp-dfogUNSuMhoFRYMrzGVFNlLBs6C-JJXMAw97riSoycyKcpU_BJKUFLlWOM6yM4p4UsnwICIWn_5NmaIOF-jA.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27487,7 +27459,7 @@
           "date": "2026-12-25T09:27:56+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/BsJnX5zZxRspIgl1LaG2AHrYx67KMN3WRHC7byP_fXo7-DTbvFH8peSW_jI7jTngcQ0GTjZp0dfSuKlPLvQuAvegdtbnW8s5-Ju-F7XANfpYPGsAGE7rjLT99mHhSG4PHQ-RiweYBwu5kAgMr9QNQCbiNefbAKzdu1fqceCKm2p3od2-SQSBOxgi-sPIMKBZB-1k0v6Q1xyvZ2I6S2VBDBDyNJOa2Yajq9dMt06vBVNu4cfyD6xp38QvEaGvV0U0OPsURc0bup8KwIN6vckzaTwrjUsndK6iQrg6YgHvEEijS7oyeHhH_dalakcXV7zKs3iyFj3I0Yq-gfUg7S9Lqw.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27504,7 +27476,7 @@
           "date": "2026-12-25T10:48:28+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/m27oytCmV0FFKIbA2rg8b-8erLSOk9JT1BRZ-rtVTK_ZrcSpfKwQC8_JfyRQrfPUptYuLaDi-169AmiVuafIqHRRMlH-ffnvW8oq2I0RN4rda9bJV8WVTrPcGZD5_a9wg23z-ZFuY_KmCcPjCBWcQ0GmYN_LdCZ3Xh_3ORTKih5ZYJXqroLqpVXV4xj7N-hZ2ouCHkpm8P7vS_afntxvPJAUi4eFfntDZqSWuq6CIDOZ1jOEFQ8ncuusUKQRbBCrS1kJTlzdr0KDjNpgzCDW5rZcQInlFZJREO6rQsu0FvfqlB6GJX02xwcSJvZkp9fqc3JyHo0Au0XoTL8e5qGLcA",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27521,7 +27493,7 @@
           "date": "2026-12-25T11:13:28+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/mAiY3WJRrnMCnK22jPGFhOCSk_z3oRjdslylQuMTJXH5FZ79lCFfWU-o1ARLGVHNfn2bX7ITPB9UkRRyeocXAf1kNcQHkCjA-Pk6QbCp-aIor89b_WG1h372zj-mCGyJM1tCjwD8tre9tpRe5KpMF03lu3DliWqJDUHMiood59HHwSCUOKVrf-VWx9G5In-OfN6WrDVBKbayge_OkimxlWDKaBcd76D7Wqlgswu7tHfOHI3y87OiatuRKS9hdQA8jLDKak0B6-TAvmZxMK_0P_2UPApjJmiQzpq-HEpoe-dzwBblSXUjH3vBnsdCoGvW0QPvLxGRDEYPgRKGxvtgYw.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27538,7 +27510,7 @@
           "date": "2026-12-25T12:57:30+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/srdM0gxtIsJsXf2lLxVN7hZ4U8hOj0z-NAzWHF13BexD3pa7GsqRjdpkgcTGguTF4lqrfaH8g69gH86TWbWsXqN_QOWM6eG0WgJj2PTcvSht66U8sU5zAxYL3CT4ORm9UcJJ715Rxsy3YJjrZ2bXiV38gBGAQjOgaow5oFTgJ6PxSCHcgt-p3bK_nUD0gWcRwr5Ubue62TQITNm8A3vW0CjVoF1bOto44duuX4w_XFHUZx3A_I0atp080iv_5adOi7g8f2AJ1QKSLpu6M8FXasOWjQmVTBukClVMff0i_qDxMw2GkWPcrqSiiB0ORLWl29qkbCI6sMwUOo-Sp6a1qA.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27555,7 +27527,7 @@
           "date": "2026-12-25T14:00:56+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/nxN6BwhT1TIeJehpja3eZ5xm-yeUbBkWhcNFyAhZwsgXKo_r_KLSGUQjneQm-XifsWVSLOFnDI20oYzVQ_wHbyDisNnjWFhhaYZiHf_dRpSbp8Rw1Wcnn2R6Ry58FBP0tOWm3TA_aJCjQ-EmWhoGxEkH-wYtevchHzW8GVx8Bs5MVG04k6JLFdUhw9fP37F4xYxyrydzPO8wiCIX74FKme0DweljPBYYzFGnjw-HUtz1dF0P36ezhG8bh5cDRypkVsoCyZldHZKle2kiB-Cf4mF0j80sT19oWS6teXmQPBTPeFgZBq8N9DCnAnla7cyVBsvQB8h1gcf9Dsc6RaOqvA.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27572,7 +27544,7 @@
           "date": "2026-12-25T15:58:27+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/FsriLuAMn1Xr1O2j8sq7sYq8HCX477xWrOsGyzA3xY27NdOK7GxuXAyN3iiLIh5EngO-S42Tyi4sxrkLr_-D391BMNGNnyndEjRuK0XHdbkhZK_kdGyNuxSn853l5GNItP2yQDADf17L-xvtcCACmYx8e7-NSG43Z5dm_WeBnQkj40Rea0GzBQj89IkkD2gCzrN5IPqW5CQDnZY19mTZOpjSqcR8jjJA9QO4zdp40kBn8M6OPU_bCgbiqTALYRKenqbFmDApER1v5IDzncISMn3fGee5HIjAISFQONy813CCO5i9P93SPBYzIfIWujCmiDnnVKMOxJ33NTcUrliMuQ.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27589,7 +27561,7 @@
           "date": "2026-12-25T17:39:29+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/YhabWtEBCVaqeH8kBmQhISN-jE4NcOGcfZqUeUgQKCjdLkleNID-HfFJ8tnBfvF3kacMWeVo_cICkTcDfkmMdjT8yRLT3nNE8_XdQWwuVX4k3QQaFEOJOvYr7MZcDoHTPV07SMndMKjAtiqMq95U48Nfcok7P1SWWUQY6mbAvppIIL7HqrnuZ6RnQ7aCcA6QbRGB5egB81i1C2QOJe_sUKrtTu_RhZ5Ui07vdzUOOh5Pa4luTAthKEe9BX73JkvCHhkMV5EX11lExIWTmA4NOiBhkGPv0yR2n3YZo3vZuenELHD_PuRkJABYh8JLshpNnNt9lMbm611Jgu1Nfx5n9w",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27606,7 +27578,7 @@
           "date": "2026-12-25T17:52:55+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/fQetDgeSSA-B9vcy44vSq2TbgX7PlDkkij79ea8kJ10HjcMTc5b5ykAV54-P4wuO_LTqbi9Oh01SGxfD-hrbaDXKNQkZaOQ33ZQYmhvNoZEp_mnoAzhqlnK1sJsjB7HVXERTjDHRnqt2_kBHKXLCP_gzO3oSMzqGEY-75IxtaWfZgp58Vd82VxP2xqJavVieZ3QgGPKZ6mkntJwkVl8DooG1UE0lPIKMv2hOVUswDVuFG2IbFnrukdSUOLJkb9JxTTcriQ15S-XP4sEYTANwpCoCRFkDY6Q3FezJRIilbLRqw6DGPB8farHfi8EZ0xjXcCBjx7Wzyq6mVezknuoVqg.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27623,7 +27595,7 @@
           "date": "2026-12-25T18:51:54+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/WJyvY2BRETJkNtRd4pN_X2aJvE1YLN6nVHOhhcVb2enVUQVSap0ogG3J4a-iOQQh37EP0sUZmW58c2ivS96SZkr2GqPABPCv4FHSE7h6GoWv42389AWkj0tSzWsK5L5vC5g30v1RWk83pSmiJk519vwO_U20_xlMRtuUV32lp3fC0R5raBnG6BgZ7nS3M62ONfoR3Z_MJ2BbogI7pveUrve0j4mpn1MoQAbRD2byqLvWwWZs-nFN8WkFoo_S-k1ouELG-WpVs8jfs68yQPZTEV9z16Jye6qDy3XsZ-5Dys6Tvnbi6-gMms4zSOrap2lg__dVgmUVFZ2Jx79-cA7vWA.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27640,7 +27612,7 @@
           "date": "2026-12-25T20:01:26+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/MKpNT3uaIGXxOP1HblaIpEOUs61Ijuuh4GcYZg_b0GzDWhJt4J30tmMzwakl_-A7ZTCqr39defXdkhI0UzPlJlHJS04MJXJcxlInvOWO6U_ax7suap2QdELbR9WDjWnrEgK6NXDLhQ__9DcKXUDveTGiK8WILMYc-AtzgCKERx--HvwNbENpESAxb_UKctlwGBYkO5xSgxhAeYUe9iOahU_FdcJsTPnkp99JD4RvJv3QAKouP_HxHPrWvP33yEkSd4sXP7A_hYl0UmeCbKYDqj4kSdjICiSQ9SfZsyT7ZrIFsIbmQgERBkK-bjvYbmuEb5O0qLO3foAF6JFq-UcPKw.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27659,7 +27631,7 @@
           "date": "2026-12-24T15:14:40+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/d-2agFghpa3XyOaCp6Hr-zNdX_fzt_18fxRkhEGVnTe6wzZdeNzjLvvFgKwfH3_tP1Dvqk89TnGWTueoW-WnomooMDCDHwKZ2PBDUdd7Sb8l84yXWtDe7MaglyeQF4uVfXUYN_A5q_s2IwU2xKpEc3lbkKxTim459yCl6gyJrfS7LB-9a050N10QbSC1xVA81MlKugNOKuXVWX7IixBhSV6uJDPYI4_w0yKff3RpxupmOY5snZ-D3_GR0KGKBTPvr-YCO5k-fLm1-HAbIGjqpwcRv2FwmHIedS9EeEO7O4UzrKn7Fry_eHl2Sk2zO5PmM0AjnpjqvF-Uf1miXIu5Eg.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27683,7 +27655,7 @@
           "date": "2026-12-24T15:51:40+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/NDlpcRAwZLfwx11HFVYuDIBnMZtLUgLSbTtUVUEPFFJv6kBpRR3AZVwPh_aHgAJeqs_Xg3g-VqiwurS_e-FPQtaU7hzQvpaZnfM2uHykRqhp3XQPIZZBF8bVyVIW0wotpPluH7vhYEzkWGuuPS8FYd9cBzqUX1maELjveLY1pYiIkFo97rMC4vvYDvpcsQOSzO31ROE9470ncc9QXDdSlIAsawthMWRvoG6ipngwQFq-p7yBQZxMcCI_XQAqCz_QOAF_n4YWwApI083LQOBYpv17wTqpGF7ygf3oaRMqGQ4VRwvLQ3GQGPcyJBLugYFr9uCxPIb2rC6R7bB8GOnGcQ.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27706,7 +27678,7 @@
           "date": "2026-12-24T16:18:41+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/YEawEE_vZBwAe28HRAei1TrF_jfKN_zFdPY1Z7NJtBoc7ZkqISw6fKjMR1k7PqxaIut-y_Wuyufo8OiKQeNC1_nGzm70jmLSx9qTRpbiSPwe76AnYv_8gvF5VlLZIbFsaApQZwAYU9P0-eyGceSJ1bdbhVOD1WllDfu6znBRFbgvmVdZhqP-xaa2-A0MtuvJmKkrXxu62_i9qtuhy8KSv2a3ZYcIbT71PIZeokJF-gl0XKpzk8yWDVZMHbzUQhf4wx6AfdAfB9sV7jXcln_S0i0hQE_GreZRfApXshml1359_JXGN5tBOHkZB2S8uWP_qh0X_M-5pY-vCvb3t-fOJg.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27735,7 +27707,7 @@
           "text": "⚡️ До кінця доби без відключень на Полтавщині, – обленерго Полтава | Підписатися",
           "date": "2026-12-24T17:13:38+00:00",
           "photos": [
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27752,7 +27724,7 @@
           "date": "2026-12-24T18:30:39+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/CE5jqQ9iHuwYAqAk8-hjdEwc_EpffcH_fdBuzcqeiNIN9Tw_yzep7aAHIMxiUS3y3Dzgo7o1B8UW3u760BwbRG4rvWqblxcHom40bPp_pTkKPC2pQcpilyJkr6HBQPLBEi-kqcRM4SlBjn1qWrUWN_2EHvU_Tztl1PnEOJng52LjQWC9dLtulemcGA3TU_s3Ws6VGmY1qK7dHoTTJLepa9Qy-nxtDQiTb1Zuan7-1yOrOr4szrNb22UaCXvxf2-NcI8FONK3SHNRkIcyI1yuqQAA-BHvoIVH3wU1HpaDdISnS-qVE9BNHf0fr6BBOJ18T9iu1t0gygTMmpoHfUDFAg.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27769,7 +27741,7 @@
           "date": "2026-12-25T07:08:25+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/j37JLp2P_wB1eMkjSO_pincAtaU9Cp8cdEJvL4MYVsJ2VO735CB-9lbwd4UvhUU0VzMltMYJc1z2O5MxA71LJJzc_nJsUf52TLFoQY5hcU86z5hxEdSHXFxhK67Ja0uzzM6gIayc9OxJrCn3oRIe_qRmQWofYQvkaUs17Y2eqLgN_QUUBMYnU3ErtlaOxRoTIVqdFJAgyjWjeWcEiKur1pFSHy2LSwLYE1A6b0iNCIChsWSuxzgUks_O7SqjucUZp-dfogUNSuMhoFRYMrzGVFNlLBs6C-JJXMAw97riSoycyKcpU_BJKUFLlWOM6yM4p4UsnwICIWn_5NmaIOF-jA.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27797,7 +27769,7 @@
           "date": "2026-12-25T14:00:56+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/nxN6BwhT1TIeJehpja3eZ5xm-yeUbBkWhcNFyAhZwsgXKo_r_KLSGUQjneQm-XifsWVSLOFnDI20oYzVQ_wHbyDisNnjWFhhaYZiHf_dRpSbp8Rw1Wcnn2R6Ry58FBP0tOWm3TA_aJCjQ-EmWhoGxEkH-wYtevchHzW8GVx8Bs5MVG04k6JLFdUhw9fP37F4xYxyrydzPO8wiCIX74FKme0DweljPBYYzFGnjw-HUtz1dF0P36ezhG8bh5cDRypkVsoCyZldHZKle2kiB-Cf4mF0j80sT19oWS6teXmQPBTPeFgZBq8N9DCnAnla7cyVBsvQB8h1gcf9Dsc6RaOqvA.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27814,7 +27786,7 @@
           "date": "2026-12-25T17:52:55+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/fQetDgeSSA-B9vcy44vSq2TbgX7PlDkkij79ea8kJ10HjcMTc5b5ykAV54-P4wuO_LTqbi9Oh01SGxfD-hrbaDXKNQkZaOQ33ZQYmhvNoZEp_mnoAzhqlnK1sJsjB7HVXERTjDHRnqt2_kBHKXLCP_gzO3oSMzqGEY-75IxtaWfZgp58Vd82VxP2xqJavVieZ3QgGPKZ6mkntJwkVl8DooG1UE0lPIKMv2hOVUswDVuFG2IbFnrukdSUOLJkb9JxTTcriQ15S-XP4sEYTANwpCoCRFkDY6Q3FezJRIilbLRqw6DGPB8farHfi8EZ0xjXcCBjx7Wzyq6mVezknuoVqg.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27831,7 +27803,7 @@
           "date": "2026-12-25T18:51:54+00:00",
           "photos": [
             "https://cdn4.telesco.pe/file/WJyvY2BRETJkNtRd4pN_X2aJvE1YLN6nVHOhhcVb2enVUQVSap0ogG3J4a-iOQQh37EP0sUZmW58c2ivS96SZkr2GqPABPCv4FHSE7h6GoWv42389AWkj0tSzWsK5L5vC5g30v1RWk83pSmiJk519vwO_U20_xlMRtuUV32lp3fC0R5raBnG6BgZ7nS3M62ONfoR3Z_MJ2BbogI7pveUrve0j4mpn1MoQAbRD2byqLvWwWZs-nFN8WkFoo_S-k1ouELG-WpVs8jfs68yQPZTEV9z16Jye6qDy3XsZ-5Dys6Tvnbi6-gMms4zSOrap2lg__dVgmUVFZ2Jx79-cA7vWA.jpg",
-            "https://cdn4.telesco.pe/file/mR0PijNasIPfGWaQh14rSgNamX2p_HLshN7Cboa87TsvjBUXY3tpPHNc6snhs5oxWRQ9BfK_YV5xgoGlOb-6r2GbyJVrTwLSzrXbuRWL700uAPgaxnSV3akoO5aYyAm8lflthVgeDaeOY52-RYXT0eRkWq0mPiOhoRgG3DPoQoyyc9kKPVqeVjSrN9e5Zyz2UqfIZ3-ChFSNFCkZOsLWU-o6eq1eIdHtjM5FsgIK5TGHpavE0VdTL-6W_4frXCHjwZM2ovinzAzXz0ub24KusDqattRkW6Q_leNIyyMDI5XDq-5TjHGWkaIfKgtsP8jbomQDk_cAg04E54xfYda3IA.jpg"
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
           ],
           "emergency": false,
           "emergencyQueues": [],
@@ -27844,21 +27816,14 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-25T22:41:31.422424+02:00",
-  "scheduleHash": "7f0bdd0c56b38b6eae03feaa284fa61b6314fce1e3b835f99a2cc8c54317122d",
-  "scheduleChangedAt": "2026-12-25T22:41:31.422424+02:00",
+  "fetchedAt": "2026-12-26T02:40:32.702603+02:00",
+  "scheduleHash": "84f40d88dc46727b48437675a52af7ad6736dbe652bf6d414483c9309183b789",
+  "scheduleChangedAt": "2026-12-26T02:40:32.702603+02:00",
   "confirmed": true,
   "queues": {
     "1.1": {
       "confirmed": true,
       "outages": [
-        {
-          "start": 780,
-          "end": 870
-        }
-      ],
-      "tomorrowConfirmed": true,
-      "tomorrowOutages": [
         {
           "start": 480,
           "end": 540
@@ -27871,22 +27836,13 @@
           "start": 1200,
           "end": 1230
         }
-      ]
+      ],
+      "tomorrowConfirmed": false,
+      "tomorrowOutages": []
     },
     "1.2": {
       "confirmed": true,
       "outages": [
-        {
-          "start": 480,
-          "end": 540
-        },
-        {
-          "start": 810,
-          "end": 900
-        }
-      ],
-      "tomorrowConfirmed": true,
-      "tomorrowOutages": [
         {
           "start": 510,
           "end": 570
@@ -27899,22 +27855,13 @@
           "start": 1230,
           "end": 1260
         }
-      ]
+      ],
+      "tomorrowConfirmed": false,
+      "tomorrowOutages": []
     },
     "2.1": {
       "confirmed": true,
       "outages": [
-        {
-          "start": 480,
-          "end": 570
-        },
-        {
-          "start": 840,
-          "end": 930
-        }
-      ],
-      "tomorrowConfirmed": true,
-      "tomorrowOutages": [
         {
           "start": 540,
           "end": 600
@@ -27927,22 +27874,13 @@
           "start": 1260,
           "end": 1290
         }
-      ]
+      ],
+      "tomorrowConfirmed": false,
+      "tomorrowOutages": []
     },
     "2.2": {
       "confirmed": true,
       "outages": [
-        {
-          "start": 510,
-          "end": 600
-        },
-        {
-          "start": 870,
-          "end": 960
-        }
-      ],
-      "tomorrowConfirmed": true,
-      "tomorrowOutages": [
         {
           "start": 570,
           "end": 630
@@ -27955,22 +27893,13 @@
           "start": 1290,
           "end": 1320
         }
-      ]
+      ],
+      "tomorrowConfirmed": false,
+      "tomorrowOutages": []
     },
     "3.1": {
       "confirmed": true,
       "outages": [
-        {
-          "start": 540,
-          "end": 630
-        },
-        {
-          "start": 900,
-          "end": 990
-        }
-      ],
-      "tomorrowConfirmed": true,
-      "tomorrowOutages": [
         {
           "start": 600,
           "end": 660
@@ -27983,22 +27912,13 @@
           "start": 1320,
           "end": 1350
         }
-      ]
+      ],
+      "tomorrowConfirmed": false,
+      "tomorrowOutages": []
     },
     "3.2": {
       "confirmed": true,
       "outages": [
-        {
-          "start": 570,
-          "end": 660
-        },
-        {
-          "start": 930,
-          "end": 990
-        }
-      ],
-      "tomorrowConfirmed": true,
-      "tomorrowOutages": [
         {
           "start": 630,
           "end": 690
@@ -28011,18 +27931,13 @@
           "start": 1350,
           "end": 1380
         }
-      ]
+      ],
+      "tomorrowConfirmed": false,
+      "tomorrowOutages": []
     },
     "4.1": {
       "confirmed": true,
       "outages": [
-        {
-          "start": 600,
-          "end": 690
-        }
-      ],
-      "tomorrowConfirmed": true,
-      "tomorrowOutages": [
         {
           "start": 660,
           "end": 720
@@ -28035,18 +27950,13 @@
           "start": 1380,
           "end": 1410
         }
-      ]
+      ],
+      "tomorrowConfirmed": false,
+      "tomorrowOutages": []
     },
     "4.2": {
       "confirmed": true,
       "outages": [
-        {
-          "start": 630,
-          "end": 720
-        }
-      ],
-      "tomorrowConfirmed": true,
-      "tomorrowOutages": [
         {
           "start": 690,
           "end": 750
@@ -28059,18 +27969,13 @@
           "start": 1410,
           "end": 1440
         }
-      ]
+      ],
+      "tomorrowConfirmed": false,
+      "tomorrowOutages": []
     },
     "5.1": {
       "confirmed": true,
       "outages": [
-        {
-          "start": 660,
-          "end": 750
-        }
-      ],
-      "tomorrowConfirmed": true,
-      "tomorrowOutages": [
         {
           "start": 720,
           "end": 780
@@ -28079,18 +27984,13 @@
           "start": 1080,
           "end": 1140
         }
-      ]
+      ],
+      "tomorrowConfirmed": false,
+      "tomorrowOutages": []
     },
     "5.2": {
       "confirmed": true,
       "outages": [
-        {
-          "start": 690,
-          "end": 780
-        }
-      ],
-      "tomorrowConfirmed": true,
-      "tomorrowOutages": [
         {
           "start": 750,
           "end": 810
@@ -28099,18 +27999,13 @@
           "start": 1110,
           "end": 1170
         }
-      ]
+      ],
+      "tomorrowConfirmed": false,
+      "tomorrowOutages": []
     },
     "6.1": {
       "confirmed": true,
       "outages": [
-        {
-          "start": 720,
-          "end": 810
-        }
-      ],
-      "tomorrowConfirmed": true,
-      "tomorrowOutages": [
         {
           "start": 780,
           "end": 840
@@ -28119,18 +28014,13 @@
           "start": 1140,
           "end": 1200
         }
-      ]
+      ],
+      "tomorrowConfirmed": false,
+      "tomorrowOutages": []
     },
     "6.2": {
       "confirmed": true,
       "outages": [
-        {
-          "start": 750,
-          "end": 810
-        }
-      ],
-      "tomorrowConfirmed": true,
-      "tomorrowOutages": [
         {
           "start": 480,
           "end": 510
@@ -28143,17 +28033,13 @@
           "start": 1170,
           "end": 1200
         }
-      ]
+      ],
+      "tomorrowConfirmed": false,
+      "tomorrowOutages": []
     }
   },
   "queue": "1.1",
   "outages": [
-    {
-      "start": 780,
-      "end": 870
-    }
-  ],
-  "tomorrowOutages": [
     {
       "start": 480,
       "end": 540
@@ -28166,5 +28052,6 @@
       "start": 1200,
       "end": 1230
     }
-  ]
+  ],
+  "tomorrowOutages": []
 }
