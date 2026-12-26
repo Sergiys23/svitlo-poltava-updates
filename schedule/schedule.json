@@ -10,7 +10,7 @@
   "officialNoticeSeen": true,
   "telegramMonitor": {
     "channel": "https://t.me/s/poltavaOE",
-    "checkedAt": "2026-12-26T16:04:49.566517+02:00",
+    "checkedAt": "2026-12-26T17:04:16.273236+02:00",
     "available": true,
     "recentPosts": [
       {
@@ -596,7 +596,7 @@
     ]
   },
   "imageAnalysis": {
-    "checkedAt": "2026-12-26T16:04:49.566517+02:00",
+    "checkedAt": "2026-12-26T17:04:16.273236+02:00",
     "imagesAnalyzed": 45,
     "results": [
       {
@@ -15639,7 +15639,7 @@
     ]
   },
   "scheduleCorrections": {
-    "checkedAt": "2026-12-26T16:04:49.566517+02:00",
+    "checkedAt": "2026-12-26T17:04:16.273236+02:00",
     "count": 8,
     "notices": [
       {
@@ -15725,7 +15725,7 @@
     ]
   },
   "emergencyOutageMonitoring": {
-    "checkedAt": "2026-12-26T16:04:49.566517+02:00",
+    "checkedAt": "2026-12-26T17:04:16.273236+02:00",
     "count": 2,
     "notices": [
       {
@@ -15754,7 +15754,7 @@
     {
       "name": "Полтаваобленерго",
       "channel": "https://t.me/s/poltavaOE",
-      "checkedAt": "2026-12-26T16:04:49.566517+02:00",
+      "checkedAt": "2026-12-26T17:04:16.273236+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -16342,9 +16342,26 @@
     {
       "name": "Труха Полтава",
       "channel": "https://t.me/s/truexapoltava",
-      "checkedAt": "2026-12-26T16:04:49.566517+02:00",
+      "checkedAt": "2026-12-26T17:04:16.273236+02:00",
       "available": true,
       "recentPosts": [
+        {
+          "id": "78761",
+          "url": "https://t.me/truexapoltava/78761",
+          "text": "❗ ❗ ❗ Висока загроза ракетного обстрілу після 23:00 , тому радимо заздалегідь підписатися на систему сповіщення про загрози. 🟢 Це оновлена система моніторингу ракет та БПЛА в режимі LIVE. Програма автоматично визначає ваше місто , а якщо ціль летить у вашому напрямку, ви її побачите у смартфоні. 🚨 Підключення займає 2 секунди, для цього натисніть на кнопку підключитись — ПІДКЛЮЧИТИСЬ *понад 900 000 українців вже підключились #реклама Не ігноруйте офіційні сигнали повітряної тривоги.",
+          "date": "2026-12-25T20:31:36+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/WBn_Io0hKH8Zp-vKBeBW7cQRJopK9Hyrkvl0Ws_FBjw5vg4A2estkUJPbx1fE-X0oDVhmqvquaFsqPw5LRBxiR_BGD7IX7CGohySxS5mJW6JXiRw7ZZ7QJfWbsv3yTkRHXvnJT3YFaqAP0VtJrlMoUlgTLTCzcZ4WL2LjsEDM_kQkn0-bXFrYiC5vfWeKWR5Sj0sxMjc6jNktQN51k291lBe_e3x64XRpiZgH4Q0S98rPsKCSxblerv4T7-nHAbrxS9mExAGxwfKK4rDRp_8CydzF4n_9etlJIVTKyMmcettLQ3U604iL3NJBpnX16MKdM3L6kmhuQ9msKKsGqwpcQ",
+            "https://cdn4.telesco.pe/file/pgItVPugQM66nI_SIfpCB7EojxYwijySxeekd31Ix6inmpS2Xi-G6CCdtS9pMt6MskflnEnSl-WQ7SMnLHUv4HRW4QiQYGMEAJxRJmqoxnmnfDMocQcZnvkaFKLN2HXye9Qv3eJAjO8B4l8KdN9UeeiUtZTWtX1-rG8ClMp8V9UopHz1m6wr5C052gmOWhqko5Oe5Ogp0d1wL3AcurlWodrERjX3gEMUalpmfhn_7q34HJ3C_P0OfwMROgvS7krsyOn8wDzu9Uu0zImurKeaBNp6aH0nGRbLxnylGUwaqtRzeeMM6Zg0gLsfVaR4r6yefNQkD_jW8FyfiMF44_9MxA.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
+        },
         {
           "id": "78762",
           "url": "https://t.me/truexapoltava/78762",
@@ -16647,22 +16664,6 @@
           "relevant": false
         },
         {
-          "id": "78794",
-          "url": "https://t.me/truexapoltava/78794",
-          "text": "Відбій ✅",
-          "date": "2026-12-26T13:57:32+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/pgItVPugQM66nI_SIfpCB7EojxYwijySxeekd31Ix6inmpS2Xi-G6CCdtS9pMt6MskflnEnSl-WQ7SMnLHUv4HRW4QiQYGMEAJxRJmqoxnmnfDMocQcZnvkaFKLN2HXye9Qv3eJAjO8B4l8KdN9UeeiUtZTWtX1-rG8ClMp8V9UopHz1m6wr5C052gmOWhqko5Oe5Ogp0d1wL3AcurlWodrERjX3gEMUalpmfhn_7q34HJ3C_P0OfwMROgvS7krsyOn8wDzu9Uu0zImurKeaBNp6aH0nGRbLxnylGUwaqtRzeeMM6Zg0gLsfVaR4r6yefNQkD_jW8FyfiMF44_9MxA.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
-          "emergencyIntervals": [],
-          "relevant": false
-        },
-        {
           "id": "78795",
           "url": "https://t.me/truexapoltava/78795",
           "text": "💡 Оновлено графіки відключень на Полтавщині. О 16:02 «Полтаваобленерго» оновили графіки на сьогодні. Труха ⚡️ Полтава | Надіслати новину",
@@ -16804,26 +16805,9 @@
     {
       "name": "Головні новини Полтави",
       "channel": "https://t.me/s/poltava_tg1",
-      "checkedAt": "2026-12-26T16:04:49.566517+02:00",
+      "checkedAt": "2026-12-26T17:04:16.273236+02:00",
       "available": true,
       "recentPosts": [
-        {
-          "id": "26049",
-          "url": "https://t.me/poltava_tg1/26049",
-          "text": "❗ На Полтавщині водій збив пішохода ДТП сталася у селі Мачухи. 69-річний водій наїхав на 64-річного чоловіка, який переходив дорогу поза пішохідним переходом. Потерпілого з травмами госпіталізували. Поліція з'ясовує обставини аварії. Полтава | Підписатися",
-          "date": "2026-12-26T07:48:57+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/uuWmwbPMnoWgk4crolhmJG0yV2eE37To4ZB1vr7JeBBtebF_51YPNPSBk2l_ti2n00eYcyCEmDpbLhaD7PlN8kXjANq6uo_fo9ZIePjl4puvL0OpDEBxkL7OqA8yTzzhusQQ1ecs9LcgxlgunaqmsAoMW8Mf779EhQQyMF2r_Vmn7Qd3IReU4l7gn6kp-YlqaWdoXYnQyqPzYOjgIGYKN6-EcE7PIEpGkMrpm-xTVoyJdIKQ-9Z8Z2vQOdfa6xEowCSvMEIThvhL5mFcJv5f7A6C6wRiulhFZXLc62CHlkG4_XD9-in5ToGNHs1XXroPXsTD5bg8-ZrXf_exWhaXLg.jpg",
-            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
-          "emergencyIntervals": [],
-          "relevant": false
-        },
         {
           "id": "26050",
           "url": "https://t.me/poltava_tg1/26050",
@@ -17132,6 +17116,22 @@
           "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
+        },
+        {
+          "id": "26069",
+          "url": "https://t.me/poltava_tg1/26069",
+          "text": "🚨 Полтавська область — повітряна тривога Полтава | Підписатися",
+          "date": "2026-12-26T14:06:55+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/BZJbuMaiRdE3xuhYA76qskF1mjFw_DY7KmKOAHCG3-zYHwRLYuHlfizl89DGvyTwIzu9yhCs0XLXQkUMpJdeJ8jJWTxdSBNrvHkQaI0wHr5E673SxVYSQpGBTlO2rDaZD6Tt4KQIpaSALYcpHnNrSh-517RJ3v_vAkaEjucIxjq5Qn5wm-4igg8y6PhaZxEFDTecmTtl9ajWgFt10mksyIfLEZtAjGsqH3D530gLrShnCQK-dOCED_mSN2yoGU0QTfbqPtv-l-XNOoicG0OXa1J8UyNU4owlPWsv5k715Z_-OAep0_qulJUWj2hMxBmSKypDuthjxBuxUwTYbFj_gQ.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
         }
       ],
       "relevantPosts": [
@@ -17172,9 +17172,9 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-26T16:04:49.566517+02:00",
-  "scheduleHash": "15e557e7df2148d0afa25cc347cd17f043649177d8d20183fce6b93d8d903c33",
-  "scheduleChangedAt": "2026-12-26T16:04:49.566517+02:00",
+  "fetchedAt": "2026-12-26T17:04:16.273236+02:00",
+  "scheduleHash": "997ff6a4a1eebba50c7a7a35395cdf517660a5a80c432f8da9ad46aac5d59a88",
+  "scheduleChangedAt": "2026-12-26T17:04:16.273236+02:00",
   "confirmed": true,
   "queues": {
     "1.1": {
@@ -17182,11 +17182,7 @@
       "outages": [
         {
           "start": 840,
-          "end": 900
-        },
-        {
-          "start": 1200,
-          "end": 1230
+          "end": 930
         }
       ],
       "tomorrowConfirmed": false,
@@ -17197,11 +17193,7 @@
       "outages": [
         {
           "start": 870,
-          "end": 930
-        },
-        {
-          "start": 1230,
-          "end": 1260
+          "end": 960
         }
       ],
       "tomorrowConfirmed": false,
@@ -17212,11 +17204,7 @@
       "outages": [
         {
           "start": 900,
-          "end": 960
-        },
-        {
-          "start": 1260,
-          "end": 1290
+          "end": 990
         }
       ],
       "tomorrowConfirmed": false,
@@ -17228,10 +17216,6 @@
         {
           "start": 930,
           "end": 990
-        },
-        {
-          "start": 1290,
-          "end": 1320
         }
       ],
       "tomorrowConfirmed": false,
@@ -17242,11 +17226,11 @@
       "outages": [
         {
           "start": 960,
-          "end": 1020
+          "end": 1050
         },
         {
           "start": 1320,
-          "end": 1350
+          "end": 1380
         }
       ],
       "tomorrowConfirmed": false,
@@ -17257,11 +17241,11 @@
       "outages": [
         {
           "start": 990,
-          "end": 1050
+          "end": 1080
         },
         {
           "start": 1350,
-          "end": 1380
+          "end": 1410
         }
       ],
       "tomorrowConfirmed": false,
@@ -17272,11 +17256,11 @@
       "outages": [
         {
           "start": 1020,
-          "end": 1080
+          "end": 1110
         },
         {
           "start": 1380,
-          "end": 1410
+          "end": 1440
         }
       ],
       "tomorrowConfirmed": false,
@@ -17287,7 +17271,7 @@
       "outages": [
         {
           "start": 1050,
-          "end": 1110
+          "end": 1140
         },
         {
           "start": 1410,
@@ -17302,7 +17286,7 @@
       "outages": [
         {
           "start": 1080,
-          "end": 1140
+          "end": 1170
         }
       ],
       "tomorrowConfirmed": false,
@@ -17313,11 +17297,7 @@
       "outages": [
         {
           "start": 780,
-          "end": 810
-        },
-        {
-          "start": 1110,
-          "end": 1170
+          "end": 840
         }
       ],
       "tomorrowConfirmed": false,
@@ -17328,11 +17308,7 @@
       "outages": [
         {
           "start": 780,
-          "end": 840
-        },
-        {
-          "start": 1140,
-          "end": 1200
+          "end": 870
         }
       ],
       "tomorrowConfirmed": false,
@@ -17344,10 +17320,6 @@
         {
           "start": 810,
           "end": 870
-        },
-        {
-          "start": 1170,
-          "end": 1200
         }
       ],
       "tomorrowConfirmed": false,
@@ -17358,11 +17330,7 @@
   "outages": [
     {
       "start": 840,
-      "end": 900
-    },
-    {
-      "start": 1200,
-      "end": 1230
+      "end": 930
     }
   ],
   "tomorrowOutages": []
