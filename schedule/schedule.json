@@ -10,7 +10,7 @@
   "officialNoticeSeen": true,
   "telegramMonitor": {
     "channel": "https://t.me/s/poltavaOE",
-    "checkedAt": "2027-01-01T19:16:01.973560+02:00",
+    "checkedAt": "2027-01-01T19:35:06.533785+02:00",
     "available": true,
     "recentPosts": [
       {
@@ -626,7 +626,7 @@
     ]
   },
   "imageAnalysis": {
-    "checkedAt": "2027-01-01T19:16:01.973560+02:00",
+    "checkedAt": "2027-01-01T19:35:06.533785+02:00",
     "imagesAnalyzed": 67,
     "results": [
       {
@@ -23208,7 +23208,7 @@
     ]
   },
   "scheduleCorrections": {
-    "checkedAt": "2027-01-01T19:16:01.973560+02:00",
+    "checkedAt": "2027-01-01T19:35:06.533785+02:00",
     "count": 12,
     "notices": [
       {
@@ -23342,7 +23342,7 @@
     ]
   },
   "emergencyOutageMonitoring": {
-    "checkedAt": "2027-01-01T19:16:01.973560+02:00",
+    "checkedAt": "2027-01-01T19:35:06.533785+02:00",
     "count": 4,
     "notices": [
       {
@@ -23391,7 +23391,7 @@
     {
       "name": "Полтаваобленерго",
       "channel": "https://t.me/s/poltavaOE",
-      "checkedAt": "2027-01-01T19:16:01.973560+02:00",
+      "checkedAt": "2027-01-01T19:35:06.533785+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -24009,26 +24009,9 @@
     {
       "name": "Труха Полтава",
       "channel": "https://t.me/s/truexapoltava",
-      "checkedAt": "2027-01-01T19:16:01.973560+02:00",
+      "checkedAt": "2027-01-01T19:35:06.533785+02:00",
       "available": true,
       "recentPosts": [
-        {
-          "id": "79078",
-          "url": "https://t.me/truexapoltava/79078",
-          "text": "🍾 Полтавці, у кого сьогодні найкрутіший новорічний стіл? Влаштовуємо святковий конкурс! Кидайте в коментарі фото своїх застіль, кулінарних шедеврів та традиційних новорічних смаколиків. За фото з найбільшою кількістю лайків – 100 гривень від адміна! Покажіть, чим багата Полтава сьогодні ввечері 😍 👇 ㅤ Труха ⚡️ Полтава | Надіслати новину",
-          "date": "2026-12-31T19:20:40+00:00",
-          "photos": [
-            "https://cdn4.telesco.pe/file/QwRjY7wRXmQSN-bjGlK4gCYREnfvXpIRppRHzawm1ikT2ddMs8n9TouUh-zLZ1nJS5avSV1JW_BX5nf9oK5DTlk2BSlJx1N3k8DX2prXdXurDjGzksh29Y0Q6z7NX437cyE4h0_CqSO3YXWrna6Ll2Lttzz-Q93nZ92tPeJl3DXnfPTz0u1jmaJ01rUFemzN-47wLR3C86Z6Qbba5_0xjR6esfQrn-3b2tW3tJAVYV7FbuzHwNaPKhAagoUSkW2HdK4IldYWPOhpgA0MKZgY7m5AzRn3vAd2mDSArpmwClQuerEqIl8OxqQ3FgEfCtCtlNlD4wiz3W-y0qhCeuZ3NA.jpg",
-            "https://cdn4.telesco.pe/file/A_ujtBrIdu5E-vGmq4cCFYwCn2eeRq_Au9DDzANM5eI6r_PoydUFinX8iC96lolNTtGIQtnyJHwTgU0_gwBOMogdGgd0_WwBBHaQgl3AI1TweQrGi9WkEitsuKko5ZoWg-e6NchLyef5QWWx-OPruRwIpx_B1eajOyFfnurh1KaAfoUIdzwEc9PMPuGm415__s2BwP3rIGOfZbVMQiBFv1c2SL8c1bCrgPLBbkKKGz57RMLh-765AZ8ygSDiMSqKKH5hjvo6qnoVDafAgdCX7LSLxEoz0DTw-pMFD2_D-Btdn1eenwvVeHyGal8zSpg2tAZ6X9b25JOE2T5Dj3YR5A.jpg"
-          ],
-          "emergency": false,
-          "emergencyQueues": [],
-          "scheduleCorrection": false,
-          "correctionKind": null,
-          "affectedQueues": [],
-          "emergencyIntervals": [],
-          "relevant": false
-        },
         {
           "id": "79079",
           "url": "https://t.me/truexapoltava/79079",
@@ -24353,6 +24336,23 @@
           "affectedQueues": [],
           "emergencyIntervals": [],
           "relevant": true
+        },
+        {
+          "id": "79103",
+          "url": "https://t.me/truexapoltava/79103",
+          "text": "🤬 Вандали розбили вікно тролейбуса на Зигіна. Невідомі жбурнули пляшку в громадський транспорт. Внаслідок цього пошкоджено одне з вікон. Труха ⚡️ Полтава | Надіслати новину",
+          "date": "2027-01-01T17:29:34+00:00",
+          "photos": [
+            "https://cdn4.telesco.pe/file/a3DjKc0-TTHSq85PQaX6CuiDH6XnwJGCUM8kCG7OVdLbHqhmkF-xHEk7I5xh9i0V5Gz2qPwmMT-lBXj-1X2it4xmS1VYiPW-0TBWZVU7CJar1QnmwPOOcsVbF3uod1-Pz2IriNo7j9Nn8ysn0jSUyefsTQaqGIvyQLcHvwtqh_RVHUZbF5U7EbyTWGPSsnyqK5KD21zUywWBdssDl_NSv-GTBG5TePYwP3csZbHq5OaGRp5S9LWtMherpIYVjGksqiv2lESPREF9405ihrdCYrrFQ6ijukCuQqeRl9v4Q8Ibg7wiZhe0GCOH9EgxJfAtZEvrrQLu4UjUh2f50S6nGw.jpg",
+            "https://cdn4.telesco.pe/file/A_ujtBrIdu5E-vGmq4cCFYwCn2eeRq_Au9DDzANM5eI6r_PoydUFinX8iC96lolNTtGIQtnyJHwTgU0_gwBOMogdGgd0_WwBBHaQgl3AI1TweQrGi9WkEitsuKko5ZoWg-e6NchLyef5QWWx-OPruRwIpx_B1eajOyFfnurh1KaAfoUIdzwEc9PMPuGm415__s2BwP3rIGOfZbVMQiBFv1c2SL8c1bCrgPLBbkKKGz57RMLh-765AZ8ygSDiMSqKKH5hjvo6qnoVDafAgdCX7LSLxEoz0DTw-pMFD2_D-Btdn1eenwvVeHyGal8zSpg2tAZ6X9b25JOE2T5Dj3YR5A.jpg"
+          ],
+          "emergency": false,
+          "emergencyQueues": [],
+          "scheduleCorrection": false,
+          "correctionKind": null,
+          "affectedQueues": [],
+          "emergencyIntervals": [],
+          "relevant": false
         }
       ],
       "relevantPosts": [
@@ -24600,7 +24600,7 @@
     {
       "name": "Головні новини Полтави",
       "channel": "https://t.me/s/poltava_tg1",
-      "checkedAt": "2027-01-01T19:16:01.973560+02:00",
+      "checkedAt": "2027-01-01T19:35:06.533785+02:00",
       "available": true,
       "recentPosts": [
         {
@@ -24996,9 +24996,9 @@
       ]
     }
   ],
-  "fetchedAt": "2027-01-01T19:16:01.973560+02:00",
-  "scheduleHash": "294b72d4893d78d6a661c1d2ded1a54218d6a47e730190178d798e414e58a895",
-  "scheduleChangedAt": "2027-01-01T19:16:01.973560+02:00",
+  "fetchedAt": "2027-01-01T19:35:06.533785+02:00",
+  "scheduleHash": "7a6040a02f1ea6f78548a7d502fbe436d82f3188ab107b76b399e782e55d5f6d",
+  "scheduleChangedAt": "2027-01-01T19:35:06.533785+02:00",
   "confirmed": true,
   "queues": {
     "1.1": {
@@ -25006,11 +25006,11 @@
       "outages": [
         {
           "start": 840,
-          "end": 930
+          "end": 900
         },
         {
           "start": 1200,
-          "end": 1410
+          "end": 1380
         }
       ],
       "tomorrowConfirmed": true,
@@ -25038,11 +25038,11 @@
       "outages": [
         {
           "start": 870,
-          "end": 960
+          "end": 930
         },
         {
           "start": 1260,
-          "end": 1440
+          "end": 1410
         }
       ],
       "tomorrowConfirmed": true,
@@ -25070,7 +25070,7 @@
       "outages": [
         {
           "start": 900,
-          "end": 990
+          "end": 960
         },
         {
           "start": 1260,
@@ -25102,7 +25102,7 @@
       "outages": [
         {
           "start": 930,
-          "end": 1020
+          "end": 990
         },
         {
           "start": 1290,
@@ -25134,7 +25134,7 @@
       "outages": [
         {
           "start": 960,
-          "end": 1050
+          "end": 1020
         },
         {
           "start": 1320,
@@ -25166,7 +25166,7 @@
       "outages": [
         {
           "start": 990,
-          "end": 1080
+          "end": 1050
         },
         {
           "start": 1350,
@@ -25198,7 +25198,7 @@
       "outages": [
         {
           "start": 1020,
-          "end": 1110
+          "end": 1080
         },
         {
           "start": 1380,
@@ -25226,11 +25226,11 @@
       "outages": [
         {
           "start": 720,
-          "end": 780
+          "end": 750
         },
         {
           "start": 1050,
-          "end": 1140
+          "end": 1110
         },
         {
           "start": 1410,
@@ -25261,20 +25261,16 @@
       "confirmed": true,
       "outages": [
         {
-          "start": 0,
-          "end": 30
-        },
-        {
           "start": 720,
-          "end": 810
+          "end": 780
         },
         {
           "start": 1080,
-          "end": 1170
+          "end": 1140
         },
         {
           "start": 1260,
-          "end": 1320
+          "end": 1290
         }
       ],
       "tomorrowConfirmed": true,
@@ -25302,19 +25298,19 @@
       "outages": [
         {
           "start": 0,
-          "end": 60
+          "end": 30
         },
         {
           "start": 750,
-          "end": 840
+          "end": 810
         },
         {
           "start": 1110,
-          "end": 1200
+          "end": 1170
         },
         {
           "start": 1260,
-          "end": 1350
+          "end": 1320
         }
       ],
       "tomorrowConfirmed": true,
@@ -25342,19 +25338,19 @@
       "outages": [
         {
           "start": 0,
-          "end": 90
+          "end": 60
         },
         {
           "start": 780,
-          "end": 870
+          "end": 840
         },
         {
           "start": 1140,
-          "end": 1230
+          "end": 1200
         },
         {
           "start": 1260,
-          "end": 1350
+          "end": 1320
         }
       ],
       "tomorrowConfirmed": true,
@@ -25418,11 +25414,11 @@
   "outages": [
     {
       "start": 840,
-      "end": 930
+      "end": 900
     },
     {
       "start": 1200,
-      "end": 1410
+      "end": 1380
     }
   ],
   "tomorrowOutages": [
